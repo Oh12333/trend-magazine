@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
-  "weekday": "화",
-  "date_label": "2026년 12월 1일 화요일",
-  "generated_at": "2026-12-01T22:08:38+09:00",
+  "date": "2026-12-02",
+  "weekday": "수",
+  "date_label": "2026년 12월 2일 수요일",
+  "generated_at": "2026-12-02T07:02:37+09:00",
   "timezone": "Asia/Seoul",
-  "title": "12월 1일 통합 트렌드 Top 10",
+  "title": "12월 2일 통합 트렌드 Top 10",
   "sources": [
     {
       "id": "google_trends",
@@ -17,7 +17,7 @@
       "items": 10,
       "note": "10개 급상승 검색어",
       "error": null,
-      "elapsed_ms": 153
+      "elapsed_ms": 167
     },
     {
       "id": "daum_trend",
@@ -30,7 +30,7 @@
       "items": 10,
       "note": "10개 키워드",
       "error": null,
-      "elapsed_ms": 1656
+      "elapsed_ms": 1922
     },
     {
       "id": "nate_issue",
@@ -41,9 +41,9 @@
       "weight": 0.95,
       "status": "ok",
       "items": 10,
-      "note": "10개 이슈 키워드 (확인 2회)",
+      "note": "10개 이슈 키워드 (확인 3회)",
       "error": null,
-      "elapsed_ms": 5523
+      "elapsed_ms": 11031
     },
     {
       "id": "signal_realtime",
@@ -54,9 +54,9 @@
       "weight": 0.9,
       "status": "ok",
       "items": 10,
-      "note": "10개 키워드 (기준 22:08)",
+      "note": "10개 키워드 (기준 07:02)",
       "error": null,
-      "elapsed_ms": 640
+      "elapsed_ms": 717
     },
     {
       "id": "nate_news_rank",
@@ -69,7 +69,7 @@
       "items": 5,
       "note": "헤드라인 5건 · 통합 순위 보강에 사용",
       "error": null,
-      "elapsed_ms": 676
+      "elapsed_ms": 1646
     },
     {
       "id": "google_news_top",
@@ -82,110 +82,86 @@
       "items": 34,
       "note": "헤드라인 34건 · 통합 순위 보강에 사용",
       "error": null,
-      "elapsed_ms": 123
+      "elapsed_ms": 89
     }
   ],
   "source_ok": 6,
   "source_total": 6,
   "stats": {
     "candidates": 40,
-    "clusters": 31,
+    "clusters": 34,
     "headline_pool": 39
   },
   "top": [
     {
       "rank": 1,
-      "keyword": "대전 30대 여성 흉기 피습",
+      "keyword": "젠슨 황 앨리스 스파이 아니라고 해",
       "heat": 100,
-      "score": 319.5,
+      "score": 176.0,
       "momentum": "new",
       "category": {
-        "key": "society",
-        "label": "사회"
+        "key": "general",
+        "label": "종합"
       },
       "traffic": "",
-      "source_count": 5,
+      "source_count": 2,
       "sources": [
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 1,
-          "link": "https://signal.bz/"
-        },
         {
           "id": "nate_issue",
           "name": "네이트 실시간 이슈",
-          "rank": 2,
-          "link": "https://news.nate.com/search?q=%EB%8C%80%EC%A0%84%2030%EB%8C%80%20%EC%97%AC%EC%84%B1"
+          "rank": 1,
+          "link": "https://news.nate.com/search?q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%95%A8%EB%A6%AC%EC%8A%A4"
         },
         {
-          "id": "daum_trend",
-          "name": "다음 실시간 트렌드",
-          "rank": 3,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=30%EB%8C%80%20%EC%97%AC%EC%84%B1%20%ED%9D%89%EA%B8%B0%20%EC%82%AC%EB%A7%9D"
-        },
-        {
-          "id": "nate_news_rank",
-          "name": "네이트 많이 본 뉴스",
-          "rank": null,
-          "kind": "headline",
-          "matches": 2,
-          "link": ""
-        },
-        {
-          "id": "google_news_top",
-          "name": "구글 뉴스 헤드라인",
-          "rank": null,
-          "kind": "headline",
-          "matches": 1,
-          "link": ""
+          "id": "signal_realtime",
+          "name": "시그널 실시간",
+          "rank": 4,
+          "link": "https://signal.bz/"
         }
       ],
-      "headline_hits": 3,
+      "headline_hits": 0,
       "variants": [
-        "대전 30대 여성",
-        "30대 여성 흉기 사망"
+        "젠슨 황 앨리스"
       ],
       "summary": [
-        "대전 30대 여성 흉기 피습은 2026년 12월 1일 화요일 국내 포털·커뮤니티의 하루 통합 순위에서 1위를 기록했다. 시그널 실시간·네이트 실시간 이슈·다음 실시간 트렌드 등 3개 소스에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "가장 눈에 띄는 보도는 「대전 도안동서 30대 여성 흉기 피습 사망 피의자 청주서 체포」(충청신문)다.",
-        "관련 보도로는 「대전 도안동서 흉기 피습 30대 여성 사망 30대 남성 긴급체포」(충남일보) 등이 함께 확인된다.",
-        "이날 주요 뉴스 헤드라인에서도 관련 표현이 3건 포착되며 이슈가 뒷받침됐다.",
-        "같은 이슈가 '대전 30대 여성', '30대 여성 흉기 사망' 등 비슷한 표현으로도 함께 검색됐다."
+        "젠슨 황 앨리스 스파이 아니라고 해는 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 1위에 이름을 올렸다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "핵심 보도는 「젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인」(شبكة تواصل الإخبارية)다.",
+        "관련 보도로는 「젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인 : 국제」(재경일보) 등이 함께 확인된다.",
+        "같은 이슈가 '젠슨 황 앨리스' 등 비슷한 표현으로도 함께 검색됐다."
       ],
-      "summary_short": "대전 도안동서 30대 여성 흉기 피습 사망 피의자 청주서 체포",
+      "summary_short": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인",
       "headlines": [
         {
-          "title": "대전 도안동서 30대 여성 흉기 피습 사망 피의자 청주서 체포",
-          "source": "충청신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sWWxPVVgyZ1FlQXVkX0dRMC1BRFFNS2lPOVMwcUkyQ0pPNDFDZHhhQkVzQUdZOE9lMVcwOFU1OVdRZjZhWWNVQTY1SGlfTk42NnhjTFZnR0RoRlN0aHl5U19TQzFrQklvYXfSAW5BVV95cUxNMkNhbk1veGo0ZUJ4ckNfeU5seERpYjJTaWV5T3VGVGozazJDMFBkVVpiYWp2M3JQXzVRV0pEN1FwNXlWWG16aHBOTGRGSTRUWElTMXRvLVVrRUx2bDY1MlRTYU9DSW43bGxnSXEzUQ?oc=5",
-          "published": "2026-12-01T21:40:44+09:00"
+          "title": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인",
+          "source": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PdGFPM0hORXhUNDJNSldvaWNtakxlLXlFX2VCVWFiWUxXdXJMM2tmN1drR2dYNTRRLTFfeC1kNjQyQ1JmbTJxcVJJS2xLYjg3M2NR?oc=5",
+          "published": "2026-12-02T00:20:02+09:00"
         },
         {
-          "title": "대전 도안동서 흉기 피습 30대 여성 사망 30대 남성 긴급체포",
-          "source": "충남일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZ01iRTZCZDdvNWJwU1FJcXZQcWZNazNWRWMtSWZsdXhIM09TeE40Y1hYc3JXaGxDSWRaZmpJM09Ocl9iVzJNZ2lNWFZwempsV1N6TG1IcHNMdnhGSFktM3dHaS10dDM4NTZtcVExbmw1Ymc?oc=5",
-          "published": "2026-12-01T21:40:14+09:00"
+          "title": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인 : 국제",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWnZvVURrVHljeUdfbG9VZENmbThKRHlXb0hjYVhNTTZIdlVGSW9OT1NEWkhBMUhzTl9Ed2tVMzZKZXk3Nks3ajZBOA?oc=5",
+          "published": "2026-12-02T00:14:00+09:00"
         },
         {
-          "title": "대전 도안동 30대 여성 흉기 피습 피해자 끝내 사망 범인 검거",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhMXpiSjJIbGc1SG91Rklxem1uclhMMXM5c05ZY29saGRjZGZzVWxET0M5eDg3OUlNY2lDWGRJOHN6c3oxOTI5WU80MUJtbTZWX0ZsM1hieHdGR1U1b3EyS2FKYl9WRnJYVU5zXzdB?oc=5",
-          "published": "2026-12-01T21:27:29+09:00"
+          "title": "트럼프 젠슨 황 해명 진실 같아 내 개입이 시장붕괴 막아",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rX0gxeGZWczRXWVNKLVRlS05TYVBZS1NFVllJR0dhclItZXJuMjRhVS10U1JPaFlxN0tMZDQ2dVlFRzJWU2hYMl9jSFd6cEJrWU45Z19OQmVQZjNYa1E0SkdBZmIwZ0laRExMal9SMDR6SzhIaWk3ctIBeEFVX3lxTE5rX0gxeGZWczRXWVNKLVRlS05TYVBZS1NFVllJR0dhclItZXJuMjRhVS10U1JPaFlxN0tMZDQ2dVlFRzJWU2hYMl9jSFd6cEJrWU45Z19OQmVQZjNYa1E0SkdBZmIwZ0laRExMal9SMDR6SzhIaWk3cg?oc=5",
+          "published": "2026-12-02T02:48:22+09:00"
         },
         {
-          "title": "대전 서구 도안동 대로변서 30대 여성 흉기 피습 사망 용의자 긴급체포",
-          "source": "스페셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qN3Q2X3B0cHdTdUxzR2FQbllpZkhBNEw3M1BGZzdONXlyS3I4T0V6d1RfZEJJQnZUYXhwVTkxdmo1WjFCTnFyMFBDWkoxellVRWlXVkdqMnVNUGwxYkVpSVlIMFVaaG5ONDMwODZ5dXZYNE0?oc=5",
-          "published": "2026-12-01T21:12:42+09:00"
+          "title": "젠슨 황 11일 만에 복귀 더 나은 CEO 될 것",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XRXNJcTRBYU1FU3NrM3lIXzFveDdkeWFEYkYyQWpkQy1Qdkc4a3ZvcjU1M2RZeFplUGJ2LURYWmZtdmttbUU0VWxnbl9QWGk2eWdGdHRVTmltaU5ya3c?oc=5",
+          "published": "2026-11-24T08:01:00+09:00"
         }
       ]
     },
     {
       "rank": 2,
-      "keyword": "전광훈 구속영장 기각",
-      "heat": 57,
-      "score": 183.0,
+      "keyword": "귀국한 조희대 대법원장",
+      "heat": 99,
+      "score": 174.5,
       "momentum": "falling",
       "category": {
         "key": "society",
@@ -197,75 +173,365 @@
         {
           "id": "signal_realtime",
           "name": "시그널 실시간",
-          "rank": 2,
+          "rank": 1,
           "link": "https://signal.bz/"
         },
         {
           "id": "nate_issue",
           "name": "네이트 실시간 이슈",
-          "rank": 3,
-          "link": "https://news.nate.com/search?q=%EC%A0%84%EA%B4%91%ED%9B%88%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5%20%EA%B8%B0%EA%B0%81"
+          "rank": 4,
+          "link": "https://news.nate.com/search?q=%EA%B7%80%EA%B5%AD%ED%95%9C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5"
         }
       ],
       "headline_hits": 0,
       "variants": [],
       "summary": [
-        "전광훈 구속영장 기각은 2026년 12월 1일 화요일 국내 포털·커뮤니티의 하루 통합 순위에서 2위를 기록했다. 시그널 실시간과 네이트 실시간 이슈에서 동시에 포착됐다. 순위는 전날보다 소폭 내렸다.",
-        "가장 눈에 띄는 보도는 「102억 불법 정치자금 의혹 전광훈 구속영장 기각」(연합뉴스TV)다.",
-        "관련 보도로는 「전광훈 구속영장 기각 취재진 질문엔 너 나한테 죽을래」(내외일보) 등이 함께 확인된다."
+        "귀국한 조희대 대법원장은 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 2위에 이름을 올렸다. 시그널 실시간과 네이트 실시간 이슈에서 동시에 포착됐다. 순위는 전날보다 소폭 내렸다.",
+        "핵심 보도는 「해외 순방 마치고 귀국한 조희대 대법원장」(뉴시스)다.",
+        "관련 보도로는 「대법원장 탄핵 격랑 속 순방 마친 조희대 오늘 일주일만에 출근」(뉴스1) 등이 함께 확인된다."
       ],
-      "summary_short": "102억 불법 정치자금 의혹 전광훈 구속영장 기각",
+      "summary_short": "해외 순방 마치고 귀국한 조희대 대법원장",
       "headlines": [
         {
-          "title": "102억 불법 정치자금 의혹 전광훈 구속영장 기각",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrb0EyUG1hU3BKM1k0cUI3ZlEwVW9PQmxLeWF0YUZsaFlTS1A2MXcxSmJkTmNXTmE4THRKbHh6Z2RwUHN6M3Y4cGc5TTd5Zms2QkZzZ3NHN2YxYm1Mbmk3ZnV2bGxYN3M?oc=5",
-          "published": "2026-12-01T21:55:00+09:00"
+          "title": "해외 순방 마치고 귀국한 조희대 대법원장",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEbEtpRGh6ZWlqNkxFbjh1cjdFQ3hxTFZQQ2dxODFvN2VNZXY4SnVjWFI4QUVORGI1aU0xcnNIZHNJT0ZRNjVXLTh4U2NscGpXQ2FSNXlpNGNxUV9XN25vSw?oc=5",
+          "published": "2026-12-01T23:15:18+09:00"
         },
         {
-          "title": "전광훈 구속영장 기각 취재진 질문엔 너 나한테 죽을래",
-          "source": "내외일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55bEM1M095bzBkTUNweUVGY1JDU3gyejQwUWlqd3c3YUlZOFFZa1ZJS2otNlB1amRoQnpxLXdiQV9HTXJIOVhKNWNLT1RqS2VSYnRBVUx4dk03Q1lRZlV1a0Y5TGI3N1dybFBBbnZTbw?oc=5",
-          "published": "2026-12-01T20:51:46+09:00"
+          "title": "대법원장 탄핵 격랑 속 순방 마친 조희대 오늘 일주일만에 출근",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OXprY09ZQkpQSjN6a3Foam43UVl2V2R5OXlIUFl5WWpSUzkyREl5Tl9FbHRZUzQzTlo4NXVWTnJYTnliTWNzbHNYU2NtX0k1Snl2b3pMTjJERnlyS0NaMHVaRTQ?oc=5",
+          "published": "2026-12-02T06:00:00+09:00"
         },
         {
-          "title": "교회돈 102억 의혹 전광훈 구속영장 기각",
-          "source": "서울동북신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9naW5BLXNQNXdESm9BZVktZXY4V3VOX29tZmF0SVd3WjRlTFZTRFI1ZEExVmhrVkZyanJPWFpwcWJTMV93RkRNOVRGWkxpNzN0Nk9va2F6dmFEYVZIdUI5SW8wYTJlMktUY0V0Vg?oc=5",
-          "published": "2026-12-01T20:11:49+09:00"
+          "title": "대법원장도 해외순방 일주일 자리 비운 조희대 법관회의 `방패` 얻고 싱가포르 일본서 귀국",
+          "source": "매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YV1RDWWxWY0kyVzFHNDhyLUpYdWlHMHAzQUZKMEZMd25rcHhRWWlWSnY5OUxudmxVaUd4Z2FLdFdwOEY4a3FycGRmU0dDNkIxd3lZTmhPQVVfYlJiVWRzUjFR?oc=5",
+          "published": "2026-12-01T23:23:46+09:00"
         },
         {
-          "title": "불법 정치자금 전광훈 구속영장 기각 증거인멸 도주 우려 없어",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGpKUG9wQUl4RzdwOVh0YWxBR2hzM1FST181X1VfNlBmUWZ0eE82VGFQRmQzWGxxd1dKZVRfclZaa09mY3pydXBIV2xIUlBoc0Rac2p1eC1DaEZrTGVPaks5VXM1OWN1LTdONndOV0hLWGlGZERBWU1qcnY0bVlaUFZ2b3Y3cXJoOE9Cdkh4VnY?oc=5",
-          "published": "2026-12-01T20:07:02+09:00"
+          "title": "조희대 대법원장 해외 순방 마치고 귀국",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BOGxxTTRTN0RBYVQ5YnVCUTRQZjFGa1psaWxGQWdSUWNvX0xnVGxMUjU4YlZseDRoSEhtV3JfbTZNb0JZV1dFaHRXNW5leHhQVW9tVHRuZVQtdUtKanZrcw?oc=5",
+          "published": "2026-12-01T23:19:54+09:00"
         }
       ]
     },
     {
       "rank": 3,
-      "keyword": "김정은 시진핑 정상회담",
-      "heat": 56,
-      "score": 179.0,
-      "momentum": "new",
+      "keyword": "강균성 유하진 혼전순결",
+      "heat": 87,
+      "score": 153.5,
+      "momentum": "steady",
       "category": {
-        "key": "world",
-        "label": "국제"
+        "key": "general",
+        "label": "종합"
       },
       "traffic": "",
-      "source_count": 3,
+      "source_count": 2,
+      "sources": [
+        {
+          "id": "nate_issue",
+          "name": "네이트 실시간 이슈",
+          "rank": 2,
+          "link": "https://news.nate.com/search?q=%EA%B0%95%EA%B7%A0%EC%84%B1%20%EC%9C%A0%ED%95%98%EC%A7%84%20%ED%98%BC%EC%A0%84%EC%88%9C%EA%B2%B0"
+        },
+        {
+          "id": "daum_trend",
+          "name": "다음 실시간 트렌드",
+          "rank": 6,
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EA%B0%95%EA%B7%A0%EC%84%B1%20%EC%9C%A0%ED%95%98%EC%A7%84%20%EA%B2%B0%ED%98%BC%EC%8B%9D"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [
+        "강균성 유하진 결혼식"
+      ],
+      "summary": [
+        "강균성 유하진 혼전순결은 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 3위에 이름을 올렸다. 네이트 실시간 이슈와 다음 실시간 트렌드에서 동시에 포착됐다.",
+        "핵심 보도는 「강균성 ♥14살 연하 유하진 공개 혼전순결 가치관 잘 맞아」(머니투데이)다.",
+        "관련 보도로는 「강균성 유하진 혼전순결 가치관 공유하며 14살 차이 극복한 결혼 이야기」(블로그차트) 등이 함께 확인된다.",
+        "같은 이슈가 '강균성 유하진 결혼식' 등 비슷한 표현으로도 함께 검색됐다."
+      ],
+      "summary_short": "강균성 ♥14살 연하 유하진 공개 혼전순결 가치관 잘 맞아",
+      "headlines": [
+        {
+          "title": "강균성 ♥14살 연하 유하진 공개 혼전순결 가치관 잘 맞아",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ib0lGZkplY2g1MHc2V1o3d1NYNUdwTUhQeVN1bG05UUZ1MjBSNlJyRm9rbkZZMjRPU2p5U3duSllrLWNfZHVkOG90Z010NHpMaHBuSllGMnhrNmh6UHRtOXJ0cDRleXl4cG9vWVhmaXNUaGfSAXhBVV95cUxQc3N4Y1ZQT21uZUxVbFFvZDRmSnBPSUhJUDcwLVVKckg0T0VrLXRhZ0tuSWFNamM1bWliU1NueHl4dlFrNk1GdDRUTG5pQnFsS2dXT19qdGVYckRPQWhwNms4emdYRDlCMEh2YjhnMW50MlFIQ2F2TVc?oc=5",
+          "published": "2026-12-02T05:15:00+09:00"
+        },
+        {
+          "title": "강균성 유하진 혼전순결 가치관 공유하며 14살 차이 극복한 결혼 이야기",
+          "source": "블로그차트",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTRnQ2l5VTMyaWVNMV9qcG5aSTRJZXRfT1F3S3JZSEw0eVQ5WTNRNTRrR3JKcWFPdUVmWWhIbm40ZUZvUldEUk9ELXJsTVVRcXBoZUtObllGY05DWlYwbGU4NllCa25zTlRoVFhJdmtVclZSeXpXU1J3NTJpZVlhOXJTY2FPWWJ5akNibGpUQ0t5VG0zUkZSSkptUk5hYzY1OWw3cmZZSEFDYTEySDdkWE02MV9BZFFOSF9NaTZQOXI1alNL?oc=5",
+          "published": "2026-12-02T00:34:23+09:00"
+        },
+        {
+          "title": "혼전순결 결혼 노을 강균성 14살 연하 배우 아내 유하진 최초 공개",
+          "source": "국제뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90WEZYU2xTTDlSLWpXcEJRM04yYjVCckp3YUhONV9HMG5DUkRYcGR5SXVOOUluODBWUXQ2VkpoMEFKbkJwSC1YQ2ZwVG9NRktuTFNZUWxIa01odFF3SGUzZkNSNExheFB2UUNKa1ln?oc=5",
+          "published": "2026-12-01T22:56:59+09:00"
+        },
+        {
+          "title": "혼전순결 전도사 강균성 14살 연하 유하진과 동상이몽2 합류 결혼 가치관 잘 맞아",
+          "source": "SBS연예뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNWxUZ0dmVTRqZm0wTmg4V25yWGtZMzFFQ0EzQU5PalM1blY1SlFBQThJazVsM0JKNVNwSG1yMHVsaGZYZ1lSZldXNG9Kd3F3Rmd4ZTZBaHVaNTZkbEVYc19sTmEzX1RxdjhLbkJR0gFsQVVfeXFMUF9DdUVmS3c3eXRiSE1pXzl1Y0N4Sjg0TGFKcjIyWjE5bDNRVDFPd3BOZ2FRVHhBOFpWQnpuSkhxWGwyQWNFYU1NVnlRc0V1UHpBbHJQYkJqRGQ2VzRjNzJTNWl5bUtCbWNkd2VN?oc=5",
+          "published": "2026-12-01T11:22:18+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "삼성중공업",
+      "heat": 77,
+      "score": 135.0,
+      "momentum": "new",
+      "category": {
+        "key": "economy",
+        "label": "경제"
+      },
+      "traffic": "200+",
+      "source_count": 2,
+      "sources": [
+        {
+          "id": "google_trends",
+          "name": "구글 트렌드",
+          "rank": 2,
+          "link": "https://trends.google.com/trending?geo=KR"
+        },
+        {
+          "id": "signal_realtime",
+          "name": "시그널 실시간",
+          "rank": 8,
+          "link": "https://signal.bz/"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "삼성중공업은 2026년 12월 2일 수요일 국내 포털·커뮤니티 트렌드를 통합한 결과 4위에 올랐다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 200+ 수준이다.",
+        "대표 보도는 「커지는 FLNG 시장 명가 삼성중공업 순풍 달까」(머니투데이)다.",
+        "관련 보도로는 「삼성중공업 LNG운반선 셔틀탱커 5천354억원에 수주」(연합뉴스) 등이 함께 확인된다."
+      ],
+      "summary_short": "커지는 FLNG 시장 명가 삼성중공업 순풍 달까",
+      "headlines": [
+        {
+          "title": "커지는 FLNG 시장 명가 삼성중공업 순풍 달까",
+          "source": "머니투데이",
+          "link": "https://www.mt.co.kr/industry/2026/12/02/2026120115484888273",
+          "published": null
+        },
+        {
+          "title": "삼성중공업 LNG운반선 셔틀탱커 5천354억원에 수주",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261201045500003",
+          "published": null
+        },
+        {
+          "title": "한기평 삼성중공업 신용등급 A 로 상향 실적 재무 개선",
+          "source": "마켓인",
+          "link": "https://marketin.edaily.co.kr/News/Read?newsId=03893366645674256",
+          "published": null
+        },
+        {
+          "title": "16조 호주 FPSO 쟁탈전 HD현대중공업 삼성중공업 기술제안서 제출",
+          "source": "한국신용신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSTVNmVEY2d3l3RHdZRTljX21PRHJfVlY4TlAzSTcxaWNYUWIwSUpkLUlBUEF0MjhwYjcxR3BSeHd5cm1YNGMwNlhxaGlGbENNUThYanFTVnVuZmtiUUxwR1FZbnQ5TkxDbDhF?oc=5",
+          "published": "2026-12-02T06:16:00+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "삼성sdi",
+      "heat": 61,
+      "score": 107.0,
+      "momentum": "new",
+      "category": {
+        "key": "economy",
+        "label": "경제"
+      },
+      "traffic": "2000+",
+      "source_count": 2,
+      "sources": [
+        {
+          "id": "google_trends",
+          "name": "구글 트렌드",
+          "rank": 3,
+          "link": "https://trends.google.com/trending?geo=KR"
+        },
+        {
+          "id": "signal_realtime",
+          "name": "시그널 실시간",
+          "rank": 10,
+          "link": "https://signal.bz/"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "삼성sdi는 2026년 12월 2일 수요일 국내 포털·커뮤니티의 하루 통합 순위에서 5위를 기록했다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 2000+ 수준이다.",
+        "가장 눈에 띄는 보도는 「삼성SDI 소듐 배터리 수명 연장 기술 개발」(전기신문)다.",
+        "관련 보도로는 「삼성SDI 나트륨 전지 기술 장벽 넘는다 수명 18배 늘린 독자 기술 확보」(제민일보) 등이 함께 확인된다."
+      ],
+      "summary_short": "삼성SDI 소듐 배터리 수명 연장 기술 개발",
+      "headlines": [
+        {
+          "title": "삼성SDI 소듐 배터리 수명 연장 기술 개발",
+          "source": "전기신문",
+          "link": "https://www.electimes.com/news/articleView.html?idxno=375538",
+          "published": null
+        },
+        {
+          "title": "삼성SDI 나트륨 전지 기술 장벽 넘는다 수명 18배 늘린 독자 기술 확보",
+          "source": "제민일보",
+          "link": "http://www.jemin.com/news/articleView.html?idxno=849068",
+          "published": null
+        },
+        {
+          "title": "드디어 날아가나요 80만원 간다더니 분위기 심상치 않다",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/2026120108496",
+          "published": null
+        },
+        {
+          "title": "삼성SDI 전기차 배터리 넘어 ESS로 내년 영업익 1 7兆 iM증권",
+          "source": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcFRscnBzQ1lxVXpSbW9KYVZWM055ekFyMllSXzV5U1k2Q1FuTlZYQkdjZjVNWjJ3LVNrQXdGX3BKTWtpTkFEQzJlY2F5SzlhQlkxdXRxaF9qZw?oc=5",
+          "published": "2026-12-02T05:29:00+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "한국은행 기준금리",
+      "heat": 57,
+      "score": 100.0,
+      "momentum": "steady",
+      "category": {
+        "key": "economy",
+        "label": "경제"
+      },
+      "traffic": "500+",
+      "source_count": 1,
+      "sources": [
+        {
+          "id": "google_trends",
+          "name": "구글 트렌드",
+          "rank": 1,
+          "link": "https://trends.google.com/trending?geo=KR"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "한국은행 기준금리는 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 6위에 이름을 올렸다. 구글 트렌드에서 포착됐다. 구글 트렌드 기준 24시간 검색량은 500+ 수준이다.",
+        "핵심 보도는 「AI 거품론에도 금리 올린 한은에 블룸버그 대담한 베팅 통할지도」(세계일보)다.",
+        "관련 보도로는 「반도체만 웃고 골목은 운다 지표 체감경기 괴리 키우는 낙수효과 실종」(뉴시스) 등이 함께 확인된다."
+      ],
+      "summary_short": "AI 거품론에도 금리 올린 한은에 블룸버그 대담한 베팅 통할지도",
+      "headlines": [
+        {
+          "title": "AI 거품론에도 금리 올린 한은에 블룸버그 대담한 베팅 통할지도",
+          "source": "세계일보",
+          "link": "https://www.segye.com/newsView/20261201510930",
+          "published": null
+        },
+        {
+          "title": "반도체만 웃고 골목은 운다 지표 체감경기 괴리 키우는 낙수효과 실종",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890800",
+          "published": null
+        },
+        {
+          "title": "연간 수출 1조 달러 체감 경기는 왜 춥나",
+          "source": "KBS 뉴스",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726412",
+          "published": null
+        },
+        {
+          "title": "이재명 대통령 한국은행 기준금리 인상에 불가피하지만 부정적 파장 최소화 대책 적극 강구해야",
+          "source": "시사뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXRQamc2ZkZOVks5UENWbjBMelQxb0hhbWZYOHhzNVlPcUt4S0ZCa1Q2M3N0LW1iejUteE51bVdBOERqUS1rXy1wZEd3Zy1NR3Npblg3VHhiN0pUNTZ5enNSMA?oc=5",
+          "published": "2026-12-01T20:30:48+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "조운파 별세",
+      "heat": 57,
+      "score": 100.0,
+      "momentum": "steady",
+      "category": {
+        "key": "general",
+        "label": "종합"
+      },
+      "traffic": "",
+      "source_count": 1,
       "sources": [
         {
           "id": "daum_trend",
           "name": "다음 실시간 트렌드",
           "rank": 1,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EA%B9%80%EC%A0%95%EC%9D%80%20%EC%8B%9C%EC%A7%84%ED%95%91%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%A1%B0%EC%9A%B4%ED%8C%8C%20%EB%B3%84%EC%84%B8"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "조운파 별세는 2026년 12월 2일 수요일 국내 포털·커뮤니티의 하루 통합 순위에서 7위를 기록했다. 다음 실시간 트렌드에서 포착됐다.",
+        "가장 눈에 띄는 보도는 「옥경이 작사- 칠갑산 작곡한 조운파 별세 향년 83세」(노컷뉴스)다.",
+        "관련 보도로는 「옥경이 빈 잔 노랫말 쓴 작사가 조운파 별세」(연합뉴스) 등이 함께 확인된다."
+      ],
+      "summary_short": "옥경이 작사- 칠갑산 작곡한 조운파 별세 향년 83세",
+      "headlines": [
+        {
+          "title": "옥경이 작사- 칠갑산 작곡한 조운파 별세 향년 83세",
+          "source": "노컷뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hM0VKVDBQdUhMOGZMVUdwWXEyQmJDOHFENzMxa1NLXy1UQ1JVQ2tlcmpqRkdRSV9fTE1mVnpjelpMUWhWMU1HVUdxcThfYTlNWFE?oc=5",
+          "published": "2026-12-02T06:41:23+09:00"
         },
         {
-          "id": "nate_issue",
-          "name": "네이트 실시간 이슈",
-          "rank": 5,
-          "link": "https://news.nate.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%A2%85%EB%A3%8C"
+          "title": "옥경이 빈 잔 노랫말 쓴 작사가 조운파 별세",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZ2pqbG1PaEhHQjE1TDV4anBOQ01TTTViekpPRmFPOXJpU0xHelpOSmdlQ2V0dnVhd1ZRclF0YjZ0SzREbXZxRG50MUJ3V0hoWWNVTGNva2FsUVXSAWBBVV95cUxOQ3ljYzJvVm1HTlVOWnBYUGZNZEtQeGlkUWJoLTlmWkcxek1WR1ZwTEhQMEJyNHN4aVlaaEZVbFl4UmRfUXVKeml5Nkc1NS1nTnpxQVB5Tm9nUHF2am43Qks?oc=5",
+          "published": "2026-12-02T06:28:09+09:00"
+        },
+        {
+          "title": "조운파 별세 옥경이 원래 나훈아 노래였다 800곡 명곡 뒤에 숨은 비화",
+          "source": "내외일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lN1pNMEFpM0xyMlVuQzBvZHpmY09uOENNVGloQUp1UTU1Y2xsNjNoVm43Y1hCdk1Uc2MtdndrZEw3OWRYX2ctRHhIUGhMekp4alRWcUg4TlJ3VTNVTFBRa3R0eVdrSkhIdWpudF9YSQ?oc=5",
+          "published": "2026-12-02T06:00:57+09:00"
+        },
+        {
+          "title": "칠갑산 옥경이 가요계 거장 조운파 별세 급성 심근경색 향년 83세",
+          "source": "뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIcm9zd3V4UFVmTHJ1TENVWXg3bWZJNUE5cEVZVUxiSDd5c0FUX1dQRzE3ZnpQYjJTRkI0M0p6eDl0ODhJcjZjWVA2dGhYaU92LXZ3alVVYnoxVFdUMWMtbnBBeVlucFdHV2p5dTlOemJzbFJiaEZDYnRJNA?oc=5",
+          "published": "2026-12-02T05:31:08+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "전광훈 구속영장 기각",
+      "heat": 53,
+      "score": 94.0,
+      "momentum": "new",
+      "category": {
+        "key": "society",
+        "label": "사회"
+      },
+      "traffic": "",
+      "source_count": 2,
+      "sources": [
+        {
+          "id": "daum_trend",
+          "name": "다음 실시간 트렌드",
+          "rank": 2,
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%A0%84%EA%B4%91%ED%9B%88%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5%20%EA%B8%B0%EA%B0%81"
         },
         {
           "id": "google_news_top",
@@ -277,401 +543,50 @@
         }
       ],
       "headline_hits": 1,
-      "variants": [
-        "김정은 정상회담 종료"
-      ],
-      "summary": [
-        "김정은 시진핑 정상회담은 2026년 12월 1일 화요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 3위에 이름을 올렸다. 다음 실시간 트렌드와 네이트 실시간 이슈에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "핵심 보도는 「김정은 첫 中 국빈방문 인민대회당서 시진핑과 정상회담」(머니투데이)다.",
-        "관련 보도로는 「김정은 시진핑 베이징서 6개월 만 정상회담 북중 밀착 재확인」(천지일보) 등이 함께 확인된다.",
-        "이날 주요 뉴스 헤드라인에서도 관련 표현이 1건 포착되며 이슈가 뒷받침됐다.",
-        "같은 이슈가 '김정은 정상회담 종료' 등 비슷한 표현으로도 함께 검색됐다."
-      ],
-      "summary_short": "김정은 첫 中 국빈방문 인민대회당서 시진핑과 정상회담",
-      "headlines": [
-        {
-          "title": "김정은 첫 中 국빈방문 인민대회당서 시진핑과 정상회담",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ONjZsZnZsT3V1aGVfamUwM052RGU1Ny1aallmSjRqYTFoUDNTcHU3UTlYLXFESzJPZGNjQ0hmaUJRM3dlSXhwN2ZJdVFTYlBqUnN1TTR3QTN1R1dnNGJfNGwwcG40RjMy0gFuQVVfeXFMUHhZWmZ5Rm5wMmNNeUs3Ri1Yeks4WUVmR1JkN0Y4RS1UZkhRalFHZkV0X0NkUXNmYnZXd1NqeXJFVXZJUlZDblVHSFY3WHh4QmJ6TlM0OUlOZmZITGVQR3NtUmZjbWpxZlFJZy1yc1E?oc=5",
-          "published": "2026-12-01T19:51:53+09:00"
-        },
-        {
-          "title": "김정은 시진핑 베이징서 6개월 만 정상회담 북중 밀착 재확인",
-          "source": "천지일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYU1zWEN5UC1QOUE4Ty1fYi1jRlltNm5DVVFnSnp2eDJzRWVCblNsd3NBZ2N4TWJkcGFGbktYWmRqbUE3cTV2cnhUUGYxdFJScmxUNG96UmtYYXhrUm9HZno1QkpORk9OZnc?oc=5",
-          "published": "2026-12-01T19:16:09+09:00"
-        },
-        {
-          "title": "김정은 베이징 도착해 첫 국빈 방중 시작 시진핑과 정상회담",
-          "source": "채널A",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXcWU4dDh4OV9KY3l2cWJfajJTb2ZWT3FYSzlSSm1zbEVjRlluUmk3d01MN1NoUWFfVlBDQjItYTJDbUVpdTBPQ2R4UzlNNm1oVUkwRU93S29SRDcySmc?oc=5",
-          "published": "2026-12-01T15:07:00+09:00"
-        },
-        {
-          "title": "김정은 시진핑 정상회담의 의미와 한국의 대응 전략 44년 만의 국빈 방중 한반도 안보질서 흔드나",
-          "source": "창업일보",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VSVNiNzIyTkZXVURIbkd2LXJ0R0hqQXZ4N0pKLXNrZEx2LTJiVHZYUUtZMjNlcGdqUnpPOG1XM01CRTVTWUNGbldnWHFpam5nSlpNX2pfY0NfRkdmblBmYkgzVnBnUlV5?oc=5",
-          "published": "2026-12-01T10:19:33+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "박진영",
-      "heat": 51,
-      "score": 163.0,
-      "momentum": "new",
-      "category": {
-        "key": "entertainment",
-        "label": "연예·방송"
-      },
-      "traffic": "500+",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "google_trends",
-          "name": "구글 트렌드",
-          "rank": 1,
-          "link": "https://trends.google.com/trending?geo=KR"
-        },
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 6,
-          "link": "https://signal.bz/"
-        }
-      ],
-      "headline_hits": 0,
       "variants": [],
       "summary": [
-        "박진영은 2026년 12월 1일 화요일 국내 포털·커뮤니티 트렌드를 통합한 결과 4위에 올랐다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 500+ 수준이다.",
-        "대표 보도는 「매일유업 매일두유 모델로 배우 박진영 발탁」(연합뉴스)다.",
-        "관련 보도로는 「매일유업 매일두유 광고모델에 배우 박진영 발탁」(비즈니스포스트) 등이 함께 확인된다."
+        "전광훈 구속영장 기각은 2026년 12월 2일 수요일 국내 포털·커뮤니티의 하루 통합 순위에서 8위를 기록했다. 다음 실시간 트렌드에서 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "가장 눈에 띄는 보도는 「불법 정치자금 기부 혐의 전광훈 구속영장 기각」(굿모닝충청)다.",
+        "관련 보도로는 「102억 불법 정치자금 의혹 전광훈 구속영장 기각」(연합뉴스TV) 등이 함께 확인된다.",
+        "이날 주요 뉴스 헤드라인에서도 관련 표현이 1건 포착되며 이슈가 뒷받침됐다."
       ],
-      "summary_short": "매일유업 매일두유 모델로 배우 박진영 발탁",
+      "summary_short": "불법 정치자금 기부 혐의 전광훈 구속영장 기각",
       "headlines": [
         {
-          "title": "매일유업 매일두유 모델로 배우 박진영 발탁",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261201047900030",
-          "published": null
+          "title": "불법 정치자금 기부 혐의 전광훈 구속영장 기각",
+          "source": "굿모닝충청",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Y2gwWkE0aWlJRVUxVVNrUVY5WUo0eHhQQUExZjBtNkVER1dLdVl6SVV2cHFDQWpxN1NFcFFELUVxMFU2d041Tno5aHhNOWgtZVhucUI4ZEhvQUNYWmdDYnZES3I0bkp1bG9KVGhDVGo2UQ?oc=5",
+          "published": "2026-12-02T02:54:00+09:00"
         },
         {
-          "title": "매일유업 매일두유 광고모델에 배우 박진영 발탁",
-          "source": "비즈니스포스트",
-          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453379",
-          "published": null
+          "title": "102억 불법 정치자금 의혹 전광훈 구속영장 기각",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZVFVeUJydHU3djFfd2k0aVNSb2s0bjg4anBpZ3VzN3MyWU1jM1ZNX1RXaVFyUjdlQ1ViS2owXzlvTzdXaXpjR0dYU2QwdWhTa0QxVG1hUHZWYy1wSUNuSjlHM1F0bEE?oc=5",
+          "published": "2026-12-02T00:52:00+09:00"
         },
         {
-          "title": "100일의 거짓말 박진영 매일두유 새 얼굴 됐다 자기관리 끝판왕",
-          "source": "머니투데이",
-          "link": "https://www.mt.co.kr/living/2026/12/01/2026120109293399302",
-          "published": null
+          "title": "불법 정치자금 의혹 전광훈 구속영장 기각 도주 우려 없어",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FSnVhXzJDaVUtTFBwQlhPUU5lUVV2OW5yV2lxbm8xTFdxNU5MWDR0N0tEN0dtNDRhMUFwUUNqcmRTMHJxVkphRHBBTjJTcU9rY0NMUkZsZjJaLWFOWVE?oc=5",
+          "published": "2026-12-01T23:22:00+09:00"
         },
         {
-          "title": "박진영 주가 하락 시 괴롭다 책임감 토로",
-          "source": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10UW04eDlKLV9peHhuYlFKQVVySmg5MjA1N0d0SXhicTU4eXVjaGdhSy1LYWEyQjdndlVkRXRiNF94SkZJMTk3NmphS3h6dTRjUkNn?oc=5",
-          "published": "2026-12-01T22:03:03+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "훈련기",
-      "heat": 45,
-      "score": 144.0,
-      "momentum": "new",
-      "category": {
-        "key": "general",
-        "label": "종합"
-      },
-      "traffic": "500+",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "google_trends",
-          "name": "구글 트렌드",
-          "rank": 2,
-          "link": "https://trends.google.com/trending?geo=KR"
-        },
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 7,
-          "link": "https://signal.bz/"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [],
-      "summary": [
-        "훈련기는 2026년 12월 1일 화요일 국내 포털·커뮤니티 트렌드를 통합한 결과 5위에 올랐다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 500+ 수준이다.",
-        "대표 보도는 「미 해군 훈련기 최대 216대 이탈리아 기체는 남고 한국 T-50은 빠졌다」(데일리방산)다.",
-        "관련 보도로는 「KAI 훈련기 세대교체에 기회 T-50 수출길 넓힌다」(데일리한국) 등이 함께 확인된다."
-      ],
-      "summary_short": "미 해군 훈련기 최대 216대 이탈리아 기체는 남고 한국 T-50은 빠졌다",
-      "headlines": [
-        {
-          "title": "미 해군 훈련기 최대 216대 이탈리아 기체는 남고 한국 T-50은 빠졌다",
-          "source": "데일리방산",
-          "link": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3185",
-          "published": null
-        },
-        {
-          "title": "KAI 훈련기 세대교체에 기회 T-50 수출길 넓힌다",
-          "source": "데일리한국",
-          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430927",
-          "published": null
-        },
-        {
-          "title": "KAI T-50 영국 마케팅 돌입 차세대 훈련기 도입 사업 정조준",
-          "source": "더구루",
-          "link": "https://www.theguru.co.kr/news/article.html?no=110112",
-          "published": null
-        },
-        {
-          "title": "50년 군소음 피해 예천 주민들 활주로 훈련기 증설에 뿔났다",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05QlNwTFdaeklWN1dVaFFkeDZRUHFWOTZzWXN0MXFOVmxnbF9Qa1VqSngwZ2dSc3dtZjdybVdxYzFCOTlyQklOT050aWZROG92aVhpZGRzdklBdEF5ZmFz?oc=5",
-          "published": "2026-11-26T13:18:19+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "강성형 감독 작전 지시",
-      "heat": 43,
-      "score": 138.5,
-      "momentum": "new",
-      "category": {
-        "key": "sports",
-        "label": "스포츠"
-      },
-      "traffic": "",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "nate_issue",
-          "name": "네이트 실시간 이슈",
-          "rank": 4,
-          "link": "https://news.nate.com/search?q=%EC%9E%91%EC%A0%84%20%EA%B0%95%EC%84%B1%ED%98%95%20%EA%B0%90%EB%8F%85"
-        },
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 5,
-          "link": "https://signal.bz/"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [
-        "작전 강성형 감독"
-      ],
-      "summary": [
-        "강성형 감독 작전 지시는 2026년 12월 1일 화요일 국내 포털·커뮤니티 트렌드를 통합한 결과 6위에 올랐다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "대표 보도는 「강성형 감독 작전 타임」(스포츠조선)다.",
-        "관련 보도로는 「작전 지시하는 강성형 감독」(Chosunbiz) 등이 함께 확인된다.",
-        "같은 이슈가 '작전 강성형 감독' 등 비슷한 표현으로도 함께 검색됐다."
-      ],
-      "summary_short": "강성형 감독 작전 타임",
-      "headlines": [
-        {
-          "title": "강성형 감독 작전 타임",
-          "source": "스포츠조선",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjRFV0VoWnltWDN3eDhHMWxlOTJ2U3ZCM1ljNjNwLTFkUG9IRm5VclpxYllhc2w4dTA4SzczUU9mTGlRR3IteW5SMW5LR3psWVVFYWNVdmJER09xSGd1TDEyYzBRY3YzX0tUcm5PTnZfU0RBY3hESHg2b3pvWWllRQ?oc=5",
-          "published": "2026-12-01T20:11:41+09:00"
-        },
-        {
-          "title": "작전 지시하는 강성형 감독",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHd4SUhROXgtVlYyWkxvcWxCNVhMNnBSSVd4Uk5RZkJjalZyMHY4dVJOaWgtbjNMTU9lWVpmZE41VmRsaUJ6X3dDNGVGWXhCaUZyRzRPZ04wVFJIWXpUQnUxT0hWanU3Z1lPTGw1X1ZJaXZNeFNtdUhSU0xwVFhKMmhfQmE5TnVI0gGcAUFVX3lxTE1VRWwwUDRCN2hvS1NHY1liVlZCUUZGYWJBVndIR2JZRDVGSERCU0o2eXdLb0s0MTdJOF9UNkRUTGpiUWVUajI5NmZzWS03S2FDd09jSklmbjJrZk43VmViV2ltV09vVGpQUGJBZTNUSEdSYjE0b1VPVENfNlZHX041LUdkQW5DREtWWVdra0kzSENPMTByd2dOV3k2Rg?oc=5",
-          "published": "2026-12-01T20:10:00+09:00"
-        },
-        {
-          "title": "2세트부턴 분위기 좀 바꿔보자 강성형 감독",
-          "source": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tWGVFNzhDSTdKMGRtdzBzY1E4U2Uyd0dIZ1BJZ01DMnZmZjNzbEt6RklUZk1ETnVIcUEtbDRJWko1N1ZPUzk0RU5LaUFXMFc3aFdRamlUS0EyUVJIZHdnNHpwRE9Rd0xRYUwyRnRmemtMYXEwVVE?oc=5",
-          "published": "2026-12-01T19:55:51+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "남경주 송승환 사과",
-      "heat": 38,
-      "score": 123.0,
-      "momentum": "new",
-      "category": {
-        "key": "society",
-        "label": "사회"
-      },
-      "traffic": "",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "nate_issue",
-          "name": "네이트 실시간 이슈",
-          "rank": 1,
-          "link": "https://news.nate.com/search?q=%EB%82%A8%EA%B2%BD%EC%A3%BC%20%EC%86%A1%EC%8A%B9%ED%99%98%20%EC%82%AC%EA%B3%BC"
-        },
-        {
-          "id": "daum_trend",
-          "name": "다음 실시간 트렌드",
-          "rank": 10,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%86%A1%EC%8A%B9%ED%99%98%20%EB%82%A8%EA%B2%BD%EC%A3%BC%20%ED%83%84%EC%9B%90%EC%84%9C%20%EC%82%AC%EA%B3%BC"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [
-        "송승환 남경주 탄원서 사과"
-      ],
-      "summary": [
-        "남경주 송승환 사과는 2026년 12월 1일 화요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 7위에 이름을 올렸다. 네이트 실시간 이슈와 다음 실시간 트렌드에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "핵심 보도는 「유준상 송승환 `제자 성폭행` 남경주 감싸더니 결국 사과」(마이데일리)다.",
-        "관련 보도로는 「제자 성폭행 남경주 선처 탄원서 냈던 유준상 송승환 사과」(연합뉴스) 등이 함께 확인된다.",
-        "같은 이슈가 '송승환 남경주 탄원서 사과' 등 비슷한 표현으로도 함께 검색됐다."
-      ],
-      "summary_short": "유준상 송승환 `제자 성폭행` 남경주 감싸더니 결국 사과",
-      "headlines": [
-        {
-          "title": "유준상 송승환 `제자 성폭행` 남경주 감싸더니 결국 사과",
-          "source": "마이데일리",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QWm93Mjl1NGpmZmk0VGZOOE5ic3poRldYa0pCUEtZVkd2WmRUbjR6NHdYSXB5T2hSbDhqS08zUU5VY3llNHpqTHJDZF8tMDJKRldhMThrTHpoZjhHMHZpN3Frdzk5UQ?oc=5",
-          "published": "2026-12-01T21:53:30+09:00"
-        },
-        {
-          "title": "제자 성폭행 남경주 선처 탄원서 냈던 유준상 송승환 사과",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVHlHSDVnLTVwc3RGZ1hVcFI2ODBUa3RLZzhCR2F1aWdtNmJzMk5UekxEOWpDb0xYdElsdmpnSzdWbV9sX3p3NkR6aXc4cU0xOXNKZXd4Q2lTNGvSAWBBVV95cUxOaGg4Nkk1akljRzh4N3FIQmFxU1ZYd3daMGNtMFJqdUZkZVF2MU9uSkJyd3MySEUtc25VSFhQOFgxQ0pQUjByU0VxdTRCS0oyYzk4cFJaT2IzMnpyRm1FRGk?oc=5",
-          "published": "2026-12-01T21:53:11+09:00"
-        },
-        {
-          "title": "송승환 제자 성폭행 혐의 남경주 탄원서 사과 신중하지 못한 판단 반성",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MEUtZFpaUXpwejBqRHNraXFrLWlGSkNhZ1pydmxqMHNEajliNW45ZGo4cmJrSjhBT01pYVI5bEFuWkVMeElMNi1mWVhrX3BjOVVaeVY5Tmt0Qk9XQnZDTQ?oc=5",
-          "published": "2026-12-01T21:47:45+09:00"
-        },
-        {
-          "title": "유준상 이어 송승환도 남경주 탄원서 사과 신중하지 못했다",
-          "source": "스포츠월드",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvSWNuR1JOOEZ6Z2RJZTJtYTQzYmo1ZzlQMkJPSVcwREY2YV9zaUdodjhRanN4anN2UGNWQmxSQ0pOS0MtcjFZUno5Xy1odU9zQ1psRXRfWVJ0ZElURk9VaVJ3?oc=5",
-          "published": "2026-12-01T21:45:45+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "법률저널",
-      "heat": 36,
-      "score": 116.0,
-      "momentum": "new",
-      "category": {
-        "key": "general",
-        "label": "종합"
-      },
-      "traffic": "500+",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "google_trends",
-          "name": "구글 트렌드",
-          "rank": 3,
-          "link": "https://trends.google.com/trending?geo=KR"
-        },
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 9,
-          "link": "https://signal.bz/"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [],
-      "summary": [
-        "법률저널은 2026년 12월 1일 화요일 국내 포털·커뮤니티의 하루 통합 순위에서 8위를 기록했다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 500+ 수준이다.",
-        "가장 눈에 띄는 보도는 「법률저널 PSAT 심화 실전모의고사 5일 시작 첫 시험부터 차등배점 적용」(법률저널)다.",
-        "관련 보도로는 「법률저널 PSAT 심화 시험에 3 500여 명 신청 첫 시험 D-10 앞으로」(법률저널) 등이 함께 확인된다."
-      ],
-      "summary_short": "법률저널 PSAT 심화 실전모의고사 5일 시작 첫 시험부터 차등배점 적용",
-      "headlines": [
-        {
-          "title": "법률저널 PSAT 심화 실전모의고사 5일 시작 첫 시험부터 차등배점 적용",
-          "source": "법률저널",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvZk45X3RrU2NsdU9fbGVCeGdrb0NueVZwQVJ0NUVpNnAzNkdqSG11YjZnU3FlWVpfT1lDazdFYXZzdmpzZ05XLTlVa1dNcTUzMXhrUE1VVzRCYkJqUWNuSExXbHBsWkU?oc=5",
-          "published": "2026-12-01T12:45:51+09:00"
-        },
-        {
-          "title": "법률저널 PSAT 심화 시험에 3 500여 명 신청 첫 시험 D-10 앞으로",
-          "source": "법률저널",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1ZzZDYUlNektaaS1EZWJPZTNnaFZwMDNKRnVUOTZPWXF0LTJXenJtcVh3Mmpmdm91aGk1Y1pKZ1RyTVRrM2VqZkgtQ3dDV3cyc1BabWNmN0gtZkJQcTJ1LXpYRmtObUU?oc=5",
-          "published": "2026-11-25T13:44:50+09:00"
+          "title": "전광훈 구속영장 기각 이유",
+          "source": "톱스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YSHBlUGg2VEkycnQwTk5zd0lDeEtRZjVMdWY3WENrWm80OU1wNi1jcjl1VTRBVGNMSVFQVFpXeXpFZGFNX25zWWlJS0h3MnlweUxUc1F3WG5uYjI5YkFoZzV4ZV9acWV2MGtVQ2lSWTFOdw?oc=5",
+          "published": "2026-12-01T22:14:47+09:00"
         }
       ]
     },
     {
       "rank": 9,
-      "keyword": "흥국생명 5연패 탈출",
-      "heat": 28,
-      "score": 90.0,
-      "momentum": "steady",
+      "keyword": "강균성♥유하진 혼전순결 가치관 맞아",
+      "heat": 46,
+      "score": 81.0,
+      "momentum": "new",
       "category": {
-        "key": "sports",
-        "label": "스포츠"
-      },
-      "traffic": "",
-      "source_count": 1,
-      "sources": [
-        {
-          "id": "daum_trend",
-          "name": "다음 실시간 트렌드",
-          "rank": 2,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%ED%9D%A5%EA%B5%AD%EC%83%9D%EB%AA%85%205%EC%97%B0%ED%8C%A8%20%ED%83%88%EC%B6%9C"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [],
-      "summary": [
-        "흥국생명 5연패 탈출은 2026년 12월 1일 화요일 국내 포털·커뮤니티의 하루 통합 순위에서 9위를 기록했다. 다음 실시간 트렌드에서 포착됐다.",
-        "가장 눈에 띄는 보도는 「친정팀 현대건설 울린 자스티스 흥국생명 5연패 탈출 1등공신」(스포츠한국)다.",
-        "관련 보도로는 「드디어 흥국생명 5연패 탈출 자스티스-문지윤 미쳤다 현대건설 4연승 저지했다」(스포츠조선) 등이 함께 확인된다."
-      ],
-      "summary_short": "친정팀 현대건설 울린 자스티스 흥국생명 5연패 탈출 1등공신",
-      "headlines": [
-        {
-          "title": "친정팀 현대건설 울린 자스티스 흥국생명 5연패 탈출 1등공신",
-          "source": "스포츠한국",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UYWRDeHpVVFp0VzRvM1NDM3l6eFJ0SDFPODVqcFNrM1NtN0x4WkItZ1RCcDZtdU0weU5nSDNoSVBlY29KbDRtQzZEcWY5OWJzTzB3dUJHXzRLdlZFZHU1UktxeWhQRkNpbTIxdk9YR1rSAXRBVV95cUxNWkNhSURpS2VOSzdzV1UzOHgzVk5tajBpaUtXZ0tFUU9NR2RkWWl4d1NUQkZpS2sxQVI3dHI1cFVQUWdHdjBneEJTemtER2N2U3RMTXkxSVJBY3dwRjZOejVjYjBQdGVfZndnaHplQk5lRTFfWg?oc=5",
-          "published": "2026-12-01T21:21:16+09:00"
-        },
-        {
-          "title": "드디어 흥국생명 5연패 탈출 자스티스-문지윤 미쳤다 현대건설 4연승 저지했다",
-          "source": "스포츠조선",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdWpCQm5RZGRIaHpTV3dJWkRsZ203Wl9pajU3bF8yV3lydjNwSUxYbVZLSmRsMkpGZEppdDlobWk2OGhfWDU1c3I0WnpmcEZwakZXWjBLSmhXcWFGTjBkN3EyWXotdXFKd2lXei02T0htNVl4NmZYbTZNUEd5QURRVw?oc=5",
-          "published": "2026-12-01T21:20:48+09:00"
-        },
-        {
-          "title": "자스티스 친정 현대건설에 완벽한 설욕 흥국생명 5연패 탈출 - m mksports co kr",
-          "source": "m mksports co kr",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oamtINWttMmZYMmdYdzBhdDlaZmc0SmFKTnJzT2RiYW9URTJGWlRUd0xfcXZCN19Gdk5WRjVwbG9pNnlha2I2UWhPZUUtSjUtNXl6T0c3YlRmX0paTUlreWhzeEE?oc=5",
-          "published": "2026-12-01T21:19:38+09:00"
-        },
-        {
-          "title": "흥국생명 5연패 탈출이다",
-          "source": "스포츠서울",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MWFVrbU8zN19iRFpiMXRGdTA1QmJpelpvU2RUbHBFbGR1TEFFeDViZXdndEFSdDg5RElJZnZ2VzJrRmtsZzI3RE9na3JUNnU1NVlsYVRVTk4?oc=5",
-          "published": "2026-12-01T21:32:58+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "북중 정상회담",
-      "heat": 23,
-      "score": 72.0,
-      "momentum": "rising",
-      "category": {
-        "key": "world",
-        "label": "국제"
+        "key": "general",
+        "label": "종합"
       },
       "traffic": "",
       "source_count": 1,
@@ -679,42 +594,91 @@
         {
           "id": "signal_realtime",
           "name": "시그널 실시간",
-          "rank": 3,
+          "rank": 2,
           "link": "https://signal.bz/"
         }
       ],
       "headline_hits": 0,
       "variants": [],
       "summary": [
-        "북중 정상회담은 2026년 12월 1일 화요일 국내 포털·커뮤니티의 하루 통합 순위에서 10위를 기록했다. 시그널 실시간에서 포착됐다. 전날보다 순위가 올라 상승세를 보였다.",
-        "가장 눈에 띄는 보도는 「金 習 북중 정상회담 경협 확대 전략적 연대 강화 합의」(뉴스핌)다.",
-        "관련 보도로는 「베이징인민대회당서 북중 정상회담 개최」(뉴스핌) 등이 함께 확인된다."
+        "강균성♥유하진 혼전순결 가치관 맞아는 2026년 12월 2일 수요일 국내 포털·커뮤니티 트렌드를 통합한 결과 9위에 올랐다. 시그널 실시간에서 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "대표 보도는 「14살 차 강균성♥유하진 혼전순결 가치관 맞아」(뉴스1)다.",
+        "관련 보도로는 「동상이몽2 강균성♥유하진 혼전순결 가치관 잘 맞아」(iMBC 연예) 등이 함께 확인된다."
       ],
-      "summary_short": "金 習 북중 정상회담 경협 확대 전략적 연대 강화 합의",
+      "summary_short": "14살 차 강균성♥유하진 혼전순결 가치관 맞아",
       "headlines": [
         {
-          "title": "金 習 북중 정상회담 경협 확대 전략적 연대 강화 합의",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUXdLZlBwdXJMbzQwclZQdVRYNWNmWHdqeWFLbVcwdVB4UG1TZC1EQ3hUb3NGOFAzM1FDTkxQR3Y5TmVfeDM5VjRCZ0RxLVVUMHYwb3FzVVlNS2tJ?oc=5",
-          "published": "2026-12-01T21:54:00+09:00"
+          "title": "14살 차 강균성♥유하진 혼전순결 가치관 맞아",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QMmJuT1kzWTRuVnRBZEJDZTVRSGZ5Mi1pQ1JPcFVDRkp3ckpneHBHQXJxWGMxY0FyWUROTXV5VWNhRy1UUm05dTBuR0VRcl96UjlRdmFHRzZDd0tadWw5eQ?oc=5",
+          "published": "2026-12-02T05:30:00+09:00"
         },
         {
-          "title": "베이징인민대회당서 북중 정상회담 개최",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WVmNoVy00QUttY2RhaWwzVUREX1psOU5uaVlWallheEE0SmtGNTZmS2o0dEc4czVIT1lfcXAxUFJqOWFxa0RERU1RaUc5RVJVZVY4NDhnUUpCb0ZJ?oc=5",
-          "published": "2026-12-01T21:30:00+09:00"
+          "title": "동상이몽2 강균성♥유하진 혼전순결 가치관 잘 맞아",
+          "source": "iMBC 연예",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ieEgyb3NSNFRieFZaU0Y2T1BtNktMNUxmbWtQS2RvYkpiM3o0UHdFeVo4YkdoOVZGR1h2OWJzaE5NYnR3MWliVy0tQ1VTTzdOS2ZPcg?oc=5",
+          "published": "2026-12-02T00:26:00+09:00"
         },
         {
-          "title": "북중 정상회담 종료 시진핑 공동 이익 지킬 것 김정은 협력 강화 의향",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54NEY0X1ExNFppZVg4U2RubS1wS3NQQkczSUJ4WXlnb09fcmsxMkpZNHpMMm5QVmVrdjhOWGstM1lVM1g3alAxUGg1UjdQbUxkSEtHdWQ1S1loMms?oc=5",
-          "published": "2026-12-01T21:22:00+09:00"
+          "title": "강균성♥유하진 혼전순결 가치관 잘 맞아 로맨틱",
+          "source": "일간스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NZF9nRHI2dnJUalJOZE9GM3ZLakJfR3NwU2lBRlJGaU0za3dYVkxpZW5RUXowOXUwRDFUbDVzY3pteVd0Q3lXeGctV3B3X0p1TFI0OWhzTFdDa2s?oc=5",
+          "published": "2026-12-01T23:49:00+09:00"
         },
         {
-          "title": "1일 중국 베이징 인민대회당에서 북중 정상회담",
-          "source": "뉴스21 통신",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ySzZ2WndFbjJVaTlSN05uTkJqR0ZNUFlTRDBlNUxFdlB0eHNKR3IwVEphYmVHUThBbXhjd3RleVBiZUZKYno0VlFMY2FmMUgxNWZUdG9R?oc=5",
-          "published": "2026-12-01T21:04:21+09:00"
+          "title": "강균성♥유하진 혼전순결 가치관 잘 맞아 로맨틱 해 - www xportsnews com",
+          "source": "www xportsnews com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xQ280Q0d6ZFpNczdSTVpmMlhEb09ZM25panh2cDZTTnhZS2xiQXNQWkV1YWhESVpZWVc3TXJZbTZkaHp2QjMxSTFJenJLbGp1VDdCUg?oc=5",
+          "published": "2026-12-01T23:15:08+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "젠슨 황 스파이 의혹 해명",
+      "heat": 45,
+      "score": 80.0,
+      "momentum": "new",
+      "category": {
+        "key": "general",
+        "label": "종합"
+      },
+      "traffic": "",
+      "source_count": 1,
+      "sources": [
+        {
+          "id": "daum_trend",
+          "name": "다음 실시간 트렌드",
+          "rank": 3,
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%20%EC%9D%98%ED%98%B9%20%ED%95%B4%EB%AA%85"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "젠슨 황 스파이 의혹 해명은 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 10위에 이름을 올렸다. 다음 실시간 트렌드에서 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "핵심 보도는 「젠슨 황 앨리스 황 스파이 아니다 美 의회서 앨리스 황 간첩 의혹 부인」(제민일보)다.",
+        "관련 보도로는 「젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인」(شبكة تواصل الإخبارية) 등이 함께 확인된다."
+      ],
+      "summary_short": "젠슨 황 앨리스 황 스파이 아니다 美 의회서 앨리스 황 간첩 의혹 부인",
+      "headlines": [
+        {
+          "title": "젠슨 황 앨리스 황 스파이 아니다 美 의회서 앨리스 황 간첩 의혹 부인",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BOU1NUFFrdEZGMXhkV2JkemtiWW9PZ25LRkUtd0pYaEl3UVItSlZrVThSdm5KblJUb2oyY1h3RS1tdzVmTDlJeWRZbEE2SjM3aWo1SHVKQTFsSzEtbHhHNUlTSzlFZw?oc=5",
+          "published": "2026-12-02T06:41:48+09:00"
+        },
+        {
+          "title": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인",
+          "source": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PdGFPM0hORXhUNDJNSldvaWNtakxlLXlFX2VCVWFiWUxXdXJMM2tmN1drR2dYNTRRLTFfeC1kNjQyQ1JmbTJxcVJJS2xLYjg3M2NR?oc=5",
+          "published": "2026-12-02T00:20:02+09:00"
+        },
+        {
+          "title": "트럼프 젠슨 황 해명 진실 같아 내 개입이 시장붕괴 막아",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oWWJJb2h2cXQ3VWxCcmk2U2RVbTJXZzI5cE1pc3JJVXJlMkhFUnphNVozTjkxUGFCU1pNbFI2S1k3LWlmb2Q3SUhjX1lHdjJXVXF6TDdlU3IxSnFxZndKN9IBeEFVX3lxTE5rX0gxeGZWczRXWVNKLVRlS05TYVBZS1NFVllJR0dhclItZXJuMjRhVS10U1JPaFlxN0tMZDQ2dVlFRzJWU2hYMl9jSFd6cEJrWU45Z19OQmVQZjNYa1E0SkdBZmIwZ0laRExMal9SMDR6SzhIaWk3cg?oc=5",
+          "published": "2026-12-02T02:48:22+09:00"
         }
       ]
     }
