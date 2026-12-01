@@ -1,0 +1,101 @@
+name: 일간 트렌드 매거진 자동 발행
+
+# 매일 07:00 KST (전날 22:00 UTC) 에 수집 → 요약 → 사이트 빌드 → 커밋 → GitHub Pages 배포
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "발행 날짜 (YYYY-MM-DD, 비우면 오늘 KST)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "assets/**"
+      - "config/**"
+      - ".github/workflows/daily-publish.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: trend-magazine-publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 파이썬 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 문법 검사
+        run: python3 -m compileall -q scripts
+
+      - name: 트렌드 수집 및 요약 생성
+        env:
+          INPUT_DATE: ${{ github.event.inputs.date }}
+        run: |
+          if [ -n "$INPUT_DATE" ]; then
+            python3 scripts/collect_trends.py --date "$INPUT_DATE"
+          else
+            python3 scripts/collect_trends.py
+          fi
+
+      - name: 정적 사이트 빌드
+        id: build
+        run: |
+          OWNER="${{ github.repository_owner }}"
+          REPO="${{ github.event.repository.name }}"
+          if [[ "$REPO" == *.github.io ]]; then
+            BASE="https://${OWNER}.github.io"
+          else
+            BASE="https://${OWNER}.github.io/${REPO}"
+          fi
+          echo "base_url=$BASE" >> "$GITHUB_OUTPUT"
+          python3 scripts/build_site.py --base-url "$BASE"
+
+      - name: 변경분 커밋
+        id: commit
+        run: |
+          git config user.name "trend-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site config
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: $(TZ=Asia/Seoul date +'%Y-%m-%d') 통합 트렌드 발행"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Pages 아티팩트 업로드
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages 배포
+        id: deployment
+        uses: actions/deploy-pages@v4

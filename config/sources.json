@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "timezone": "Asia/Seoul",
+  "sources": [
+    {
+      "id": "google_trends",
+      "name": "구글 트렌드",
+      "kind": "keyword",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "home": "https://trends.google.com/trending?geo=KR",
+      "weight": 1.0,
+      "enabled": true,
+      "note": "구글 트렌드 한국 일간 급상승 검색어 RSS"
+    },
+    {
+      "id": "daum_trend",
+      "name": "다음 실시간 트렌드",
+      "kind": "keyword",
+      "url": "https://www.daum.net/",
+      "home": "https://www.daum.net/",
+      "weight": 1.0,
+      "enabled": true,
+      "note": "다음 홈 '실시간 트렌드' 슬롯의 키워드 목록"
+    },
+    {
+      "id": "nate_issue",
+      "name": "네이트 실시간 이슈",
+      "kind": "keyword",
+      "url": "https://www.nate.com/",
+      "home": "https://www.nate.com/",
+      "weight": 0.95,
+      "enabled": true,
+      "note": "네이트 홈 '실시간 이슈 키워드' 목록"
+    },
+    {
+      "id": "signal_realtime",
+      "name": "시그널 실시간",
+      "kind": "keyword",
+      "url": "https://api.signal.bz/news/realtime",
+      "home": "https://signal.bz/",
+      "weight": 0.9,
+      "enabled": true,
+      "note": "포털·커뮤니티 실시간 검색어를 집계하는 시그널의 Top 10"
+    },
+    {
+      "id": "nate_news_rank",
+      "name": "네이트 많이 본 뉴스",
+      "kind": "headline",
+      "url": "https://news.nate.com/rank/interest?sc=all",
+      "home": "https://news.nate.com/rank/interest?sc=all",
+      "weight": 0.5,
+      "enabled": true,
+      "note": "네이트 뉴스 많이 본 기사 헤드라인"
+    },
+    {
+      "id": "google_news_top",
+      "name": "구글 뉴스 헤드라인",
+      "kind": "headline",
+      "url": "https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
+      "home": "https://news.google.com/?hl=ko&gl=KR&ceid=KR:ko",
+      "weight": 0.45,
+      "enabled": true,
+      "note": "구글 뉴스 한국 주요 뉴스 RSS"
+    }
+  ],
+  "categories": [
+    {"key": "politics", "label": "정치", "words": ["국회", "의원", "대통령", "정부", "여당", "야당", "장관", "법안", "탄핵", "선거", "당대표", "청와대", "국정", "특검", "검사", "개각", "외교", "통일부", "국방", "합참"]},
+    {"key": "society", "label": "사회", "words": ["경찰", "검찰", "법원", "구속", "영장", "사고", "사망", "화재", "실종", "재판", "피습", "흉기", "학대", "판결", "선고", "기소", "논란", "파업", "시위", "태풍", "폭설", "한파", "미세먼지", "학생", "학교", "체포", "검거", "기각", "성폭행", "성추행", "피해자", "가해자", "숨져", "숨진", "시신"]},
+    {"key": "economy", "label": "경제", "words": ["주가", "코스피", "코스닥", "환율", "금리", "부동산", "집값", "아파트", "반도체", "수출", "물가", "기업", "삼성", "현대", "LG", "SK", "실적", "영업이익", "투자", "증시", "원전", "조선", "자동차"]},
+    {"key": "entertainment", "label": "연예·방송", "words": ["배우", "가수", "드라마", "예능", "앨범", "컴백", "콘서트", "영화", "개봉", "시청률", "아이돌", "그룹", "뮤직", "팬", "출연", "열애", "결혼", "이혼", "방송", "넷플릭스", "연기", "무대", "공연"]},
+    {"key": "sports", "label": "스포츠", "words": ["감독", "선수", "경기", "리그", "야구", "축구", "배구", "농구", "골프", "올림픽", "연패", "승리", "패배", "홈런", "KBO", "국가대표", "월드컵", "구단", "이적", "결승", "우승", "타율", "MVP"]},
+    {"key": "world", "label": "국제", "words": ["북한", "김정은", "미국", "중국", "일본", "트럼프", "러시아", "우크라이나", "정상회담", "관세", "대만", "이스라엘", "이란", "유럽", "EU", "유엔", "외신", "총리", "대사"]},
+    {"key": "tech", "label": "IT·과학", "words": ["AI", "인공지능", "챗GPT", "애플", "아이폰", "갤럭시", "네이버", "카카오", "플랫폼", "앱", "로봇", "우주", "위성", "반도체", "해킹", "보안", "데이터", "클라우드", "전기차", "배터리"]},
+    {"key": "life", "label": "라이프", "words": ["날씨", "기온", "요리", "레시피", "여행", "축제", "전시", "책", "건강", "병원", "의료", "연금", "복지", "육아", "반려동물", "맛집", "할인", "추천", "운세"]}
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oh12333.github.io/trend-magazine/sitemap.xml
