@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수집 방법 — 트렌드 데일리</title>
+<meta name="description" content="통합 트렌드 순위와 요약이 만들어지는 방식, 소스 상태">
+<meta name="theme-color" content="#fcfbf7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="수집 방법 — 트렌드 데일리">
+<meta property="og:description" content="통합 트렌드 순위와 요약이 만들어지는 방식, 소스 상태">
+<meta property="og:url" content="https://oh12333.github.io/trend-magazine/method.html">
+<meta property="og:site_name" content="트렌드 데일리">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://oh12333.github.io/trend-magazine/method.html">
+<link rel="alternate" type="application/rss+xml" title="트렌드 데일리" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+
+<header class="topbar">
+  <div class="shell topbar-inner">
+    <span class="today">12월 1일 · 서울</span>
+    <nav><a href="index.html">오늘의 매거진</a><a href="archive.html">아카이브</a><a href="topics.html">토픽</a><a href="method.html" aria-current="page">수집 방법</a><a href="search.html">검색</a></nav>
+    <div class="topbar-tools">
+      <button class="icon-btn" data-theme-toggle aria-pressed="false">다크</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="masthead">
+    <div class="kicker">KOREA TREND DAILY</div>
+    <a href="index.html" class="wordmark">트렌드 데일리<span class="dot">.</span></a>
+    <p class="tagline">국내 포털과 커뮤니티의 오늘을 한 장으로</p>
+  </div>
+</div>
+
+
+<div class="shell">
+  <div class="page-head">
+    <div class="eyebrow">METHOD</div>
+    <h1>어떻게 만들었나</h1>
+    <p>포털이 공개한 실시간 목록과 뉴스 헤드라인만으로 순위를 계산합니다. 문장은 사람이 쓴 것처럼 다듬지 않고, 실제 보도 제목과 수집된 순위를 조합해 만듭니다.</p>
+  </div>
+  <div class="prose">
+    <h2>1. 수집</h2>
+    <p>매일 오전 7시(KST)에 네 개의 실시간 키워드 소스와 두 개의 뉴스 헤드라인 소스를 동시에 확인합니다. 소스마다 공개 목록의 형태가 달라, RSS·JSON·HTML을 각각 파싱합니다.</p>
+    <h2>2. 정규화와 병합</h2>
+    <p>같은 사건을 가리키는 표현을 하나로 묶습니다. 예를 들어 ‘남경주 탄원서 논란’과 ‘남경주 탄원서 사과’, ‘대전 30대 흉기’와 ‘대전 여성 흉기 피습 사망’은 하나의 이슈로 통합됩니다. 비교는 조사와 수식어를 제거한 토큰 집합의 자카드 유사도와 포함 관계로 합니다.</p>
+    <h2>3. 점수 계산</h2>
+    <p>각 소스의 순위를 100점 만점으로 환산한 뒤 소스 가중치를 곱합니다. 서로 다른 소스에서 동시에 포착되면 가산점을 주고, 상위 3위 안에 여러 번 오르면 추가 가산합니다. 뉴스 헤드라인에서 관련 표현이 확인되면 근거 점수를 더합니다.</p>
+    <ul>
+      <li>순위 점수 = <code>100 × (목록 길이 − 순위 + 1) ÷ 목록 길이 × 소스 가중치</code></li>
+      <li>교차 가산 = 소스가 늘어날 때마다 <code>+18</code>, 2개 이상 소스에서 Top 3일 때 <code>+8</code></li>
+      <li>헤드라인 근거 = 일치 제목당 <code>+4</code> (소스당 최대 12)</li>
+      <li>HEAT = 그날 최고 점수를 100으로 둔 상대 지수</li>
+    </ul>
+    <h2>4. 요약 생성</h2>
+    <p>각 키워드마다 구글 트렌드가 묶어 준 당일 보도와 구글 뉴스 검색 결과를 모아, 최근 3일 이내 보도를 우선합니다. 요약문은 ① 통합 순위와 수집 근거 ② 대표 보도 제목 ③ 함께 확인된 보도 ④ 확산 경위 순으로 조립합니다. 생성형 AI가 사실을 새로 만들어 넣지 않으며, 최신 보도가 없으면 ‘최신 보도는 확인되지 않는다’고 표시합니다.</p>
+    <h2>5. 한계</h2>
+    <ul>
+      <li>포털의 실시간 목록은 수 분 단위로 바뀝니다. 이 매거진은 수집 시점의 스냅숏입니다.</li>
+      <li>키워드 병합은 규칙 기반이라, 다른 사건이 하나로 묶이거나 같은 사건이 나뉠 수 있습니다.</li>
+      <li>요약은 보도 제목을 조합한 것이므로, 기사 본문의 맥락까지 반영하지는 않습니다.</li>
+      <li>소스가 차단되거나 구조가 바뀌면 해당 소스는 ‘실패’로 표시되고 나머지로 순위를 계산합니다.</li>
+    </ul>
+    <h2 id="sources">오늘의 소스 상태</h2>
+    <table class="table"><thead><tr><th>소스</th><th>유형</th><th>가중치</th><th>수집량</th><th>상태</th><th>비고</th></tr></thead><tbody><tr><td><b>구글 트렌드</b><div style="font-size:11.5px;color:var(--muted)">https://trends.google.com/trending/rss?geo=KR</div></td><td>실시간 키워드</td><td>1.0</td><td>10</td><td><span class="status-pill ok">● 정상</span></td><td>10개 급상승 검색어</td></tr><tr><td><b>다음 실시간 트렌드</b><div style="font-size:11.5px;color:var(--muted)">https://www.daum.net/</div></td><td>실시간 키워드</td><td>1.0</td><td>10</td><td><span class="status-pill ok">● 정상</span></td><td>10개 키워드</td></tr><tr><td><b>네이트 실시간 이슈</b><div style="font-size:11.5px;color:var(--muted)">https://www.nate.com/</div></td><td>실시간 키워드</td><td>0.95</td><td>10</td><td><span class="status-pill ok">● 정상</span></td><td>10개 이슈 키워드 (확인 2회)</td></tr><tr><td><b>시그널 실시간</b><div style="font-size:11.5px;color:var(--muted)">https://api.signal.bz/news/realtime</div></td><td>실시간 키워드</td><td>0.9</td><td>10</td><td><span class="status-pill ok">● 정상</span></td><td>10개 키워드 (기준 22:08)</td></tr><tr><td><b>네이트 많이 본 뉴스</b><div style="font-size:11.5px;color:var(--muted)">https://news.nate.com/rank/interest?sc=all</div></td><td>뉴스 헤드라인</td><td>0.5</td><td>5</td><td><span class="status-pill ok">● 정상</span></td><td>헤드라인 5건 · 통합 순위 보강에 사용</td></tr><tr><td><b>구글 뉴스 헤드라인</b><div style="font-size:11.5px;color:var(--muted)">https://news.google.com/rss?hl=ko&amp;gl=KR&amp;ceid=KR:ko</div></td><td>뉴스 헤드라인</td><td>0.45</td><td>34</td><td><span class="status-pill ok">● 정상</span></td><td>헤드라인 34건 · 통합 순위 보강에 사용</td></tr></tbody></table>
+    <p style="font-size:12.5px;color:var(--muted)">가중치는 편집 방침에 따라 조정할 수 있습니다. 설정 파일: <code>config/sources.json</code></p>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="shell">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">트렌드 데일리</div>
+        <p>네이버·다음·네이트·구글의 실시간 키워드와 뉴스 헤드라인을 모아, 하루 한 편의 통합 트렌드 매거진으로 정리합니다.</p>
+        <p>매일 오전 7시(KST)에 자동으로 수집·발행됩니다.</p>
+      </div>
+      <div>
+        <h4>둘러보기</h4>
+        <a href="index.html">오늘의 매거진</a>
+        <a href="archive.html">아카이브</a>
+        <a href="topics.html">토픽</a>
+        <a href="search.html">키워드 검색</a>
+      </div>
+      <div>
+        <h4>안내</h4>
+        <a href="method.html">수집·요약 방법</a>
+        <a href="method.html#sources">소스 상태</a>
+        <a href="feed.xml">RSS 구독</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 트렌드 데일리 · 자동 발행 매거진</span>
+      <span>최근 수집 22:08 KST · 모든 요약은 공개 보도 제목을 조합해 생성됩니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+
+</body>
+</html>
