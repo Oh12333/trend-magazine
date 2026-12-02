@@ -1,4 +1,4 @@
-.PHONY: daily collect build serve clean
+.PHONY: daily collect build test serve clean
 
 daily: collect build
 
@@ -7,6 +7,9 @@ collect:
 
 build:
 	python3 scripts/build_site.py
+
+test:
+	python3 -m unittest discover -s tests -v
 
 serve:
 	python3 -m http.server 8000 --directory site

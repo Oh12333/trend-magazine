@@ -136,15 +136,30 @@ def log(msg: str) -> None:
 # 텍스트 정규화
 # --------------------------------------------------------------------------
 BRACKET_RE = re.compile(r"\[[^\]]{0,20}\]|\([^)]{0,20}\)|【[^】]*】")
-JOSA_RE = re.compile(r"(은|는|이|가|을|를|의|에|에서|와|과|도|만|으로|로)$")
+# 어절 끝 조사. '이/가'는 '스파이'처럼 단어 자체의 끝과 겹치므로 따로 다룬다(strip_iga 참고).
+JOSA_RE = re.compile(r"(은|는|을|를|의|에|에서|와|과|도|만|으로|로)$")
+# 서술어·인용 꼬리는 키워드가 아니므로 토큰에서 버린다. (예: '아니라고', '한다더라')
+PREDICATE_RE = re.compile(
+    r"(라고|이라고|라는|이라는|라며|라면|한다|했다|된다|됐다|이다|아니다|입니다|인가|하며|하던)$"
+)
+# 단어 구분자로 쓰이는 기호(하트·플러스·별 등)는 공백으로 끊는다. (예: '강균성♥유하진')
+SYMBOL_RE = re.compile(r"[♥♡♠♣★☆■□●○◆◇▶◀♪※＋+✚]+")
+# 문장부호는 공백으로 바꾸되, 숫자 사이의 소수점('4.1조')은 남긴다.
+PUNCT_RE = re.compile(r"[·…,!?~]")
+DOT_RE = re.compile(r"(?<!\d)\.|\.(?!\d)")
 SPACE_RE = re.compile(r"\s+")
+# 받침 있는 어간 뒤에 붙어 있지만 '이'가 조사가 아닌 낱말 (조사 제거 예외)
+I_WORDS = {"고양이", "호랑이", "종이", "아이"}
 
 
 def clean_text(text: str) -> str:
     text = BRACKET_RE.sub(" ", text or "")
     text = text.replace("&quot;", '"').replace("&amp;", "&").replace("&#39;", "'")
     text = re.sub(r"[“”\"'‘’<>《》]", " ", text)
-    text = re.sub(r"[·…\.\,!\?~]", " ", text)
+    text = SYMBOL_RE.sub(" ", text)
+    text = PUNCT_RE.sub(" ", text)
+    # 소수점만 보존: '4.1조' → '4.1조', '삼성전자.' → '삼성전자 ', '3.5%' → '3.5%'
+    text = DOT_RE.sub(" ", text)
     return SPACE_RE.sub(" ", text).strip()
 
 
@@ -152,6 +167,31 @@ def norm_keyword(text: str) -> str:
     text = clean_text(text)
     text = text.strip(" -·|:;")
     return SPACE_RE.sub(" ", text).strip()
+
+
+def _has_jong(char: str) -> bool:
+    """한글 음절의 받침 유무."""
+    code = ord(char)
+    if 0xAC00 <= code <= 0xD7A3:
+        return (code - 0xAC00) % 28 != 0
+    return False
+
+
+def strip_iga(t: str) -> str:
+    """주격 조사 '이/가'를 문법에 맞을 때만 떼어 낸다.
+
+    '이'는 받침 있는 어간 뒤에, '가'는 받침 없는 어간 뒤에만 조사로 붙는다.
+    그래서 '스파이'(어간 '스파'는 받침 없음)는 '이'를 떼지 않고,
+    '경찰이'(어간 '경찰'은 받침 있음)는 '경찰'로 정규화한다.
+    """
+    if len(t) < 3 or t in I_WORDS:
+        return t
+    last, stem = t[-1], t[:-1]
+    if last == "이" and _has_jong(stem[-1]):
+        return stem
+    if last == "가" and not _has_jong(stem[-1]):
+        return stem
+    return t
 
 
 def tokens(text: str) -> list[str]:
@@ -163,6 +203,9 @@ def tokens(text: str) -> list[str]:
         if not t:
             continue
         t = JOSA_RE.sub("", t) if len(t) > 2 else t
+        t = strip_iga(t)
+        if PREDICATE_RE.search(t):
+            continue
         t = t.lower()
         if len(t) <= 1:
             continue
