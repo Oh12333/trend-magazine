@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "weekday": "수",
-  "date_label": "2026년 12월 2일 수요일",
-  "generated_at": "2026-12-02T07:02:37+09:00",
+  "date": "2026-12-03",
+  "weekday": "목",
+  "date_label": "2026년 12월 3일 목요일",
+  "generated_at": "2026-12-03T07:03:36+09:00",
   "timezone": "Asia/Seoul",
-  "title": "12월 2일 통합 트렌드 Top 10",
+  "title": "12월 3일 통합 트렌드 Top 10",
   "sources": [
     {
       "id": "google_trends",
@@ -30,7 +30,7 @@
       "items": 10,
       "note": "10개 키워드",
       "error": null,
-      "elapsed_ms": 1922
+      "elapsed_ms": 1823
     },
     {
       "id": "nate_issue",
@@ -41,9 +41,9 @@
       "weight": 0.95,
       "status": "ok",
       "items": 10,
-      "note": "10개 이슈 키워드 (확인 3회)",
+      "note": "10개 이슈 키워드 (확인 2회)",
       "error": null,
-      "elapsed_ms": 11031
+      "elapsed_ms": 5637
     },
     {
       "id": "signal_realtime",
@@ -54,9 +54,9 @@
       "weight": 0.9,
       "status": "ok",
       "items": 10,
-      "note": "10개 키워드 (기준 07:02)",
+      "note": "10개 키워드 (기준 07:03)",
       "error": null,
-      "elapsed_ms": 717
+      "elapsed_ms": 671
     },
     {
       "id": "nate_news_rank",
@@ -69,7 +69,7 @@
       "items": 5,
       "note": "헤드라인 5건 · 통합 순위 보강에 사용",
       "error": null,
-      "elapsed_ms": 1646
+      "elapsed_ms": 742
     },
     {
       "id": "google_news_top",
@@ -82,26 +82,26 @@
       "items": 34,
       "note": "헤드라인 34건 · 통합 순위 보강에 사용",
       "error": null,
-      "elapsed_ms": 89
+      "elapsed_ms": 121
     }
   ],
   "source_ok": 6,
   "source_total": 6,
   "stats": {
     "candidates": 40,
-    "clusters": 34,
+    "clusters": 32,
     "headline_pool": 39
   },
   "top": [
     {
       "rank": 1,
-      "keyword": "젠슨 황 앨리스 스파이 아니라고 해",
+      "keyword": "예산안 국회 통과",
       "heat": 100,
-      "score": 176.0,
+      "score": 211.0,
       "momentum": "new",
       "category": {
-        "key": "general",
-        "label": "종합"
+        "key": "politics",
+        "label": "정치"
       },
       "traffic": "",
       "source_count": 2,
@@ -110,120 +110,59 @@
           "id": "nate_issue",
           "name": "네이트 실시간 이슈",
           "rank": 1,
-          "link": "https://news.nate.com/search?q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%95%A8%EB%A6%AC%EC%8A%A4"
+          "link": "https://news.nate.com/search?q=%EC%98%88%EC%82%B0%EC%95%88%20%EA%B5%AD%ED%9A%8C%20%ED%86%B5%EA%B3%BC"
         },
         {
           "id": "signal_realtime",
           "name": "시그널 실시간",
-          "rank": 4,
+          "rank": 1,
           "link": "https://signal.bz/"
         }
       ],
       "headline_hits": 0,
       "variants": [
-        "젠슨 황 앨리스"
+        "825조 예산안 통과"
       ],
       "summary": [
-        "젠슨 황 앨리스 스파이 아니라고 해는 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 1위에 이름을 올렸다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "핵심 보도는 「젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인」(شبكة تواصل الإخبارية)다.",
-        "관련 보도로는 「젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인 : 국제」(재경일보) 등이 함께 확인된다.",
-        "같은 이슈가 '젠슨 황 앨리스' 등 비슷한 표현으로도 함께 검색됐다."
+        "예산안 국회 통과는 2026년 12월 3일 목요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 1위에 이름을 올렸다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "핵심 보도는 「825조원 규모 내년도 예산안 국회 통과 정부안 대비 4 1조 순증 등」(데일리안)다.",
+        "관련 보도로는 「825조원 내년도 예산안 국회 통과 정부안보다 4 1조원 늘어」(스트레이트뉴스) 등이 함께 확인된다.",
+        "같은 이슈가 '825조 예산안 통과' 등 비슷한 표현으로도 함께 검색됐다."
       ],
-      "summary_short": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인",
+      "summary_short": "825조원 규모 내년도 예산안 국회 통과 정부안 대비 4 1조 순증 등",
       "headlines": [
         {
-          "title": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인",
-          "source": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PdGFPM0hORXhUNDJNSldvaWNtakxlLXlFX2VCVWFiWUxXdXJMM2tmN1drR2dYNTRRLTFfeC1kNjQyQ1JmbTJxcVJJS2xLYjg3M2NR?oc=5",
-          "published": "2026-12-02T00:20:02+09:00"
+          "title": "825조원 규모 내년도 예산안 국회 통과 정부안 대비 4 1조 순증 등",
+          "source": "데일리안",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOODJ6cUVrZVp3eVhzLWFGU3JsSWdBVlBBd0hMSU4yWTF0c0NXYlR6NEZBaGFENlQ1Y2JfTVFRWW1mVWFJM2xzU2Q1aUUyc3c0aTkxSU1YSmxncjUxWjBlclFGMnJKZTk3bjV5VDdBa3gzSHV5WGRXRTdSLU5xWVgwOEtUQ3FvOHBkV2t1Um1uUkZneUVUY09DbkVlWFhhNjRpQzJWeUk4cXVfMnNDbGVjVDI4cmRZQ3NYQml1U19yREtYOXJWZ3dsNXpSZ1VxdjZ3RzZvLXYzY01GRGhSaDZmTlFUUHlqejd0UzZHdUJzazFyUXM4NHVr?oc=5",
+          "published": "2026-12-03T06:00:00+09:00"
         },
         {
-          "title": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인 : 국제",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWnZvVURrVHljeUdfbG9VZENmbThKRHlXb0hjYVhNTTZIdlVGSW9OT1NEWkhBMUhzTl9Ed2tVMzZKZXk3Nks3ajZBOA?oc=5",
-          "published": "2026-12-02T00:14:00+09:00"
+          "title": "825조원 내년도 예산안 국회 통과 정부안보다 4 1조원 늘어",
+          "source": "스트레이트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yZnVVclJzT0ZrMTlzQmJ1Ykl4UE9pUHU2MEdzdmprRUY0SzUzdFNkcDRncDE0N0lMYVdLVGZLTmQ0QkpLRUJ2RDNhS1phZmRfZVFyWnkxNm95ZkpiTFdsNERWdGFRWTFwUmhYMTJzOFVzeDlBdmt30gF3QVVfeXFMTzJmdVVyUnNPRmsxOXNCYnViSXhQT2lQdTYwR3N2amtFRjRLNTN0U2RwNGdwMTQ3SUxhV0tUZktOZDRCSktFQnZEM2FLWmFmZF9lUXJaeTE2b3lmSmJMV2w0RFZ0YVFZMXBSaFgxMnM4VXN4OUF2a3c?oc=5",
+          "published": "2026-12-03T02:09:18+09:00"
         },
         {
-          "title": "트럼프 젠슨 황 해명 진실 같아 내 개입이 시장붕괴 막아",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rX0gxeGZWczRXWVNKLVRlS05TYVBZS1NFVllJR0dhclItZXJuMjRhVS10U1JPaFlxN0tMZDQ2dVlFRzJWU2hYMl9jSFd6cEJrWU45Z19OQmVQZjNYa1E0SkdBZmIwZ0laRExMal9SMDR6SzhIaWk3ctIBeEFVX3lxTE5rX0gxeGZWczRXWVNKLVRlS05TYVBZS1NFVllJR0dhclItZXJuMjRhVS10U1JPaFlxN0tMZDQ2dVlFRzJWU2hYMl9jSFd6cEJrWU45Z19OQmVQZjNYa1E0SkdBZmIwZ0laRExMal9SMDR6SzhIaWk3cg?oc=5",
-          "published": "2026-12-02T02:48:22+09:00"
+          "title": "역대 최대 규모 825조원 내년 예산안 국회 통과",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkcGxqOGdmYUpXdUdMcXRYWURiUUtOeUE5MEdnMzlKNTZscDJmMWpqbTVxb1dYV0Q0NFdjSk9URk9NMXdEVXJOV3o1RllTVDgxYlVzNFJ6ZE5tZw?oc=5",
+          "published": "2026-12-03T01:23:00+09:00"
         },
         {
-          "title": "젠슨 황 11일 만에 복귀 더 나은 CEO 될 것",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XRXNJcTRBYU1FU3NrM3lIXzFveDdkeWFEYkYyQWpkQy1Qdkc4a3ZvcjU1M2RZeFplUGJ2LURYWmZtdmttbUU0VWxnbl9QWGk2eWdGdHRVTmltaU5ya3c?oc=5",
-          "published": "2026-11-24T08:01:00+09:00"
+          "title": "825조 내년도 예산안 국회 통과 정부안보다 4 1조 순증",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aZFprOVpwZG5Eek5BdE8wV3VxclRfYzhGN043R0RFZXJPVDhaMThnLXNydUhQNTI3dzdDVXFoMm85TkVnWkVJOS05d2o5Zk9RMDVhWnppcVhlOVRFTGVnS2JGQlVFclhIMlI4UWQwSnJKUlVq?oc=5",
+          "published": "2026-12-03T01:09:00+09:00"
         }
       ]
     },
     {
       "rank": 2,
-      "keyword": "귀국한 조희대 대법원장",
-      "heat": 99,
-      "score": 174.5,
-      "momentum": "falling",
-      "category": {
-        "key": "society",
-        "label": "사회"
-      },
-      "traffic": "",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 1,
-          "link": "https://signal.bz/"
-        },
-        {
-          "id": "nate_issue",
-          "name": "네이트 실시간 이슈",
-          "rank": 4,
-          "link": "https://news.nate.com/search?q=%EA%B7%80%EA%B5%AD%ED%95%9C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [],
-      "summary": [
-        "귀국한 조희대 대법원장은 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 2위에 이름을 올렸다. 시그널 실시간과 네이트 실시간 이슈에서 동시에 포착됐다. 순위는 전날보다 소폭 내렸다.",
-        "핵심 보도는 「해외 순방 마치고 귀국한 조희대 대법원장」(뉴시스)다.",
-        "관련 보도로는 「대법원장 탄핵 격랑 속 순방 마친 조희대 오늘 일주일만에 출근」(뉴스1) 등이 함께 확인된다."
-      ],
-      "summary_short": "해외 순방 마치고 귀국한 조희대 대법원장",
-      "headlines": [
-        {
-          "title": "해외 순방 마치고 귀국한 조희대 대법원장",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEbEtpRGh6ZWlqNkxFbjh1cjdFQ3hxTFZQQ2dxODFvN2VNZXY4SnVjWFI4QUVORGI1aU0xcnNIZHNJT0ZRNjVXLTh4U2NscGpXQ2FSNXlpNGNxUV9XN25vSw?oc=5",
-          "published": "2026-12-01T23:15:18+09:00"
-        },
-        {
-          "title": "대법원장 탄핵 격랑 속 순방 마친 조희대 오늘 일주일만에 출근",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OXprY09ZQkpQSjN6a3Foam43UVl2V2R5OXlIUFl5WWpSUzkyREl5Tl9FbHRZUzQzTlo4NXVWTnJYTnliTWNzbHNYU2NtX0k1Snl2b3pMTjJERnlyS0NaMHVaRTQ?oc=5",
-          "published": "2026-12-02T06:00:00+09:00"
-        },
-        {
-          "title": "대법원장도 해외순방 일주일 자리 비운 조희대 법관회의 `방패` 얻고 싱가포르 일본서 귀국",
-          "source": "매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YV1RDWWxWY0kyVzFHNDhyLUpYdWlHMHAzQUZKMEZMd25rcHhRWWlWSnY5OUxudmxVaUd4Z2FLdFdwOEY4a3FycGRmU0dDNkIxd3lZTmhPQVVfYlJiVWRzUjFR?oc=5",
-          "published": "2026-12-01T23:23:46+09:00"
-        },
-        {
-          "title": "조희대 대법원장 해외 순방 마치고 귀국",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BOGxxTTRTN0RBYVQ5YnVCUTRQZjFGa1psaWxGQWdSUWNvX0xnVGxMUjU4YlZseDRoSEhtV3JfbTZNb0JZV1dFaHRXNW5leHhQVW9tVHRuZVQtdUtKanZrcw?oc=5",
-          "published": "2026-12-01T23:19:54+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "강균성 유하진 혼전순결",
-      "heat": 87,
-      "score": 153.5,
-      "momentum": "steady",
+      "keyword": "젠슨 황 의회 출석 갈등",
+      "heat": 91,
+      "score": 192.5,
+      "momentum": "new",
       "category": {
         "key": "general",
         "label": "종합"
@@ -235,119 +174,58 @@
           "id": "nate_issue",
           "name": "네이트 실시간 이슈",
           "rank": 2,
-          "link": "https://news.nate.com/search?q=%EA%B0%95%EA%B7%A0%EC%84%B1%20%EC%9C%A0%ED%95%98%EC%A7%84%20%ED%98%BC%EC%A0%84%EC%88%9C%EA%B2%B0"
-        },
-        {
-          "id": "daum_trend",
-          "name": "다음 실시간 트렌드",
-          "rank": 6,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EA%B0%95%EA%B7%A0%EC%84%B1%20%EC%9C%A0%ED%95%98%EC%A7%84%20%EA%B2%B0%ED%98%BC%EC%8B%9D"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [
-        "강균성 유하진 결혼식"
-      ],
-      "summary": [
-        "강균성 유하진 혼전순결은 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 3위에 이름을 올렸다. 네이트 실시간 이슈와 다음 실시간 트렌드에서 동시에 포착됐다.",
-        "핵심 보도는 「강균성 ♥14살 연하 유하진 공개 혼전순결 가치관 잘 맞아」(머니투데이)다.",
-        "관련 보도로는 「강균성 유하진 혼전순결 가치관 공유하며 14살 차이 극복한 결혼 이야기」(블로그차트) 등이 함께 확인된다.",
-        "같은 이슈가 '강균성 유하진 결혼식' 등 비슷한 표현으로도 함께 검색됐다."
-      ],
-      "summary_short": "강균성 ♥14살 연하 유하진 공개 혼전순결 가치관 잘 맞아",
-      "headlines": [
-        {
-          "title": "강균성 ♥14살 연하 유하진 공개 혼전순결 가치관 잘 맞아",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ib0lGZkplY2g1MHc2V1o3d1NYNUdwTUhQeVN1bG05UUZ1MjBSNlJyRm9rbkZZMjRPU2p5U3duSllrLWNfZHVkOG90Z010NHpMaHBuSllGMnhrNmh6UHRtOXJ0cDRleXl4cG9vWVhmaXNUaGfSAXhBVV95cUxQc3N4Y1ZQT21uZUxVbFFvZDRmSnBPSUhJUDcwLVVKckg0T0VrLXRhZ0tuSWFNamM1bWliU1NueHl4dlFrNk1GdDRUTG5pQnFsS2dXT19qdGVYckRPQWhwNms4emdYRDlCMEh2YjhnMW50MlFIQ2F2TVc?oc=5",
-          "published": "2026-12-02T05:15:00+09:00"
-        },
-        {
-          "title": "강균성 유하진 혼전순결 가치관 공유하며 14살 차이 극복한 결혼 이야기",
-          "source": "블로그차트",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTRnQ2l5VTMyaWVNMV9qcG5aSTRJZXRfT1F3S3JZSEw0eVQ5WTNRNTRrR3JKcWFPdUVmWWhIbm40ZUZvUldEUk9ELXJsTVVRcXBoZUtObllGY05DWlYwbGU4NllCa25zTlRoVFhJdmtVclZSeXpXU1J3NTJpZVlhOXJTY2FPWWJ5akNibGpUQ0t5VG0zUkZSSkptUk5hYzY1OWw3cmZZSEFDYTEySDdkWE02MV9BZFFOSF9NaTZQOXI1alNL?oc=5",
-          "published": "2026-12-02T00:34:23+09:00"
-        },
-        {
-          "title": "혼전순결 결혼 노을 강균성 14살 연하 배우 아내 유하진 최초 공개",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90WEZYU2xTTDlSLWpXcEJRM04yYjVCckp3YUhONV9HMG5DUkRYcGR5SXVOOUluODBWUXQ2VkpoMEFKbkJwSC1YQ2ZwVG9NRktuTFNZUWxIa01odFF3SGUzZkNSNExheFB2UUNKa1ln?oc=5",
-          "published": "2026-12-01T22:56:59+09:00"
-        },
-        {
-          "title": "혼전순결 전도사 강균성 14살 연하 유하진과 동상이몽2 합류 결혼 가치관 잘 맞아",
-          "source": "SBS연예뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNWxUZ0dmVTRqZm0wTmg4V25yWGtZMzFFQ0EzQU5PalM1blY1SlFBQThJazVsM0JKNVNwSG1yMHVsaGZYZ1lSZldXNG9Kd3F3Rmd4ZTZBaHVaNTZkbEVYc19sTmEzX1RxdjhLbkJR0gFsQVVfeXFMUF9DdUVmS3c3eXRiSE1pXzl1Y0N4Sjg0TGFKcjIyWjE5bDNRVDFPd3BOZ2FRVHhBOFpWQnpuSkhxWGwyQWNFYU1NVnlRc0V1UHpBbHJQYkJqRGQ2VzRjNzJTNWl5bUtCbWNkd2VN?oc=5",
-          "published": "2026-12-01T11:22:18+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "삼성중공업",
-      "heat": 77,
-      "score": 135.0,
-      "momentum": "new",
-      "category": {
-        "key": "economy",
-        "label": "경제"
-      },
-      "traffic": "200+",
-      "source_count": 2,
-      "sources": [
-        {
-          "id": "google_trends",
-          "name": "구글 트렌드",
-          "rank": 2,
-          "link": "https://trends.google.com/trending?geo=KR"
+          "link": "https://news.nate.com/search?q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9"
         },
         {
           "id": "signal_realtime",
           "name": "시그널 실시간",
-          "rank": 8,
+          "rank": 2,
           "link": "https://signal.bz/"
         }
       ],
       "headline_hits": 0,
-      "variants": [],
-      "summary": [
-        "삼성중공업은 2026년 12월 2일 수요일 국내 포털·커뮤니티 트렌드를 통합한 결과 4위에 올랐다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 200+ 수준이다.",
-        "대표 보도는 「커지는 FLNG 시장 명가 삼성중공업 순풍 달까」(머니투데이)다.",
-        "관련 보도로는 「삼성중공업 LNG운반선 셔틀탱커 5천354억원에 수주」(연합뉴스) 등이 함께 확인된다."
+      "variants": [
+        "젠슨 황"
       ],
-      "summary_short": "커지는 FLNG 시장 명가 삼성중공업 순풍 달까",
+      "summary": [
+        "젠슨 황 의회 출석 갈등은 2026년 12월 3일 목요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 2위에 이름을 올렸다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "핵심 보도는 「젠슨 황 의회 비공개 청문회 출석」(국제뉴스)다.",
+        "관련 보도로는 「젠슨 황 중국 간첩 의혹 불륜 파문 후 첫 미 의회 출석」(블록미디어) 등이 함께 확인된다.",
+        "같은 이슈가 '젠슨 황' 등 비슷한 표현으로도 함께 검색됐다."
+      ],
+      "summary_short": "젠슨 황 의회 비공개 청문회 출석",
       "headlines": [
         {
-          "title": "커지는 FLNG 시장 명가 삼성중공업 순풍 달까",
-          "source": "머니투데이",
-          "link": "https://www.mt.co.kr/industry/2026/12/02/2026120115484888273",
-          "published": null
+          "title": "젠슨 황 의회 비공개 청문회 출석",
+          "source": "국제뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHQwT1EtZEJOSU9iZzUydjBTeEhwOGwxLTc4SHZHaWNkM2NLa05VdDhzRVBNTzRzbUdFb1BaelVPZy05NDFwSU5RRTJSVWw1UzBIRnd0LU5BMWZvSDhjNWZJeEladS1YYXJJVldB?oc=5",
+          "published": "2026-12-02T10:55:29+09:00"
         },
         {
-          "title": "삼성중공업 LNG운반선 셔틀탱커 5천354억원에 수주",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261201045500003",
-          "published": null
+          "title": "젠슨 황 중국 간첩 의혹 불륜 파문 후 첫 미 의회 출석",
+          "source": "블록미디어",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53QXNFWlpwWEFxVWFqMVE5SHoxTzJncWlRNmpERUV0TUlkT1NINld6S19BSmJTcVoxVU9rcjRXcWZrRkZaMEdRNGZ1Y2NPMGFPZWlOa1JsaHc?oc=5",
+          "published": "2026-12-01T22:54:41+09:00"
         },
         {
-          "title": "한기평 삼성중공업 신용등급 A 로 상향 실적 재무 개선",
-          "source": "마켓인",
-          "link": "https://marketin.edaily.co.kr/News/Read?newsId=03893366645674256",
-          "published": null
+          "title": "젠슨 황 美 의회 출석 앞두고 정면충돌 정보위 뺀 공화당에 민주당 반발",
+          "source": "디지털데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xVHpfWFpZVFA5LUVmWWdyNTl5NHlXWHFSZVhpQkpicW8yYjdUeGxOcXNHeExyaGRwQWZlaUdLYjM0Vy1kOWdLejN3MVRzSXprVThDUkNtekhjV3dfNkJvTnlnc2g?oc=5",
+          "published": "2026-12-01T09:00:24+09:00"
         },
         {
-          "title": "16조 호주 FPSO 쟁탈전 HD현대중공업 삼성중공업 기술제안서 제출",
-          "source": "한국신용신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSTVNmVEY2d3l3RHdZRTljX21PRHJfVlY4TlAzSTcxaWNYUWIwSUpkLUlBUEF0MjhwYjcxR3BSeHd5cm1YNGMwNlhxaGlGbENNUThYanFTVnVuZmtiUUxwR1FZbnQ5TkxDbDhF?oc=5",
-          "published": "2026-12-02T06:16:00+09:00"
+          "title": "엔비디아 CEO 젠슨 황 美 의회 출석 AI 시대의 권력과 민주주의를 묻다 CNN",
+          "source": "위키리크스한국",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3N2tRRzBMNXpNbHJzdmtwR1VYV3g1SzliNVI2UGV3Q2lfYndMZ296M1p5Z2tvdV9va3hqU0Jja1NZeDgxbmdabHA4bC0wZmpKRWVVMnM0ZHJtcG5ETHlKQ1diNEhqZXNMQWt3TkdkQVQ?oc=5",
+          "published": "2026-12-01T06:03:00+09:00"
         }
       ]
     },
     {
-      "rank": 5,
-      "keyword": "삼성sdi",
-      "heat": 61,
-      "score": 107.0,
+      "rank": 3,
+      "keyword": "삼전 닉스",
+      "heat": 73,
+      "score": 153.0,
       "momentum": "new",
       "category": {
         "key": "economy",
@@ -359,62 +237,123 @@
         {
           "id": "google_trends",
           "name": "구글 트렌드",
-          "rank": 3,
+          "rank": 2,
           "link": "https://trends.google.com/trending?geo=KR"
         },
         {
           "id": "signal_realtime",
           "name": "시그널 실시간",
-          "rank": 10,
+          "rank": 6,
           "link": "https://signal.bz/"
         }
       ],
       "headline_hits": 0,
       "variants": [],
       "summary": [
-        "삼성sdi는 2026년 12월 2일 수요일 국내 포털·커뮤니티의 하루 통합 순위에서 5위를 기록했다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 2000+ 수준이다.",
-        "가장 눈에 띄는 보도는 「삼성SDI 소듐 배터리 수명 연장 기술 개발」(전기신문)다.",
-        "관련 보도로는 「삼성SDI 나트륨 전지 기술 장벽 넘는다 수명 18배 늘린 독자 기술 확보」(제민일보) 등이 함께 확인된다."
+        "삼전 닉스는 2026년 12월 3일 목요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 3위에 이름을 올렸다. 구글 트렌드와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다. 구글 트렌드 기준 24시간 검색량은 2000+ 수준이다.",
+        "핵심 보도는 「삼전닉스 내년 영업이익 1000조 돌파」(한국경제)다.",
+        "관련 보도로는 「삼성전자 하이닉스 4분기 영업익 합산 230조원 눈앞 내년 1000조 전망」(코리아리포트) 등이 함께 확인된다."
       ],
-      "summary_short": "삼성SDI 소듐 배터리 수명 연장 기술 개발",
+      "summary_short": "삼전닉스 내년 영업이익 1000조 돌파",
       "headlines": [
         {
-          "title": "삼성SDI 소듐 배터리 수명 연장 기술 개발",
-          "source": "전기신문",
-          "link": "https://www.electimes.com/news/articleView.html?idxno=375538",
-          "published": null
-        },
-        {
-          "title": "삼성SDI 나트륨 전지 기술 장벽 넘는다 수명 18배 늘린 독자 기술 확보",
-          "source": "제민일보",
-          "link": "http://www.jemin.com/news/articleView.html?idxno=849068",
-          "published": null
-        },
-        {
-          "title": "드디어 날아가나요 80만원 간다더니 분위기 심상치 않다",
+          "title": "삼전닉스 내년 영업이익 1000조 돌파",
           "source": "한국경제",
-          "link": "https://www.hankyung.com/article/2026120108496",
+          "link": "https://www.hankyung.com/article/2026120253791",
           "published": null
         },
         {
-          "title": "삼성SDI 전기차 배터리 넘어 ESS로 내년 영업익 1 7兆 iM증권",
-          "source": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcFRscnBzQ1lxVXpSbW9KYVZWM055ekFyMllSXzV5U1k2Q1FuTlZYQkdjZjVNWjJ3LVNrQXdGX3BKTWtpTkFEQzJlY2F5SzlhQlkxdXRxaF9qZw?oc=5",
-          "published": "2026-12-02T05:29:00+09:00"
+          "title": "삼성전자 하이닉스 4분기 영업익 합산 230조원 눈앞 내년 1000조 전망",
+          "source": "코리아리포트",
+          "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55432",
+          "published": null
+        },
+        {
+          "title": "4분기 상장사 67% 실적 눈높이 하향⋯ 삼성 하이닉스만 웃는다",
+          "source": "브릿지경제",
+          "link": "https://www.viva100.com/article/20261129500396",
+          "published": null
+        },
+        {
+          "title": "울면서 버티라더니 삼전 닉스 정말 폭등 앞뒀나 다시 찾아온 그때 그 신호",
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mUFc2bGtYR2MxdTRhZjZ1TGN2ZlBuU2VnWXNTT0VTRWtMOHV4Wjd3MVhrWncyOUZ0TVZXUjlDVlNNOUc2MlBBaUU3aEdBdnVtUUYtVW9veGloemp4T3h6TA?oc=5",
+          "published": "2026-12-02T21:50:46+09:00"
         }
       ]
     },
     {
-      "rank": 6,
-      "keyword": "한국은행 기준금리",
-      "heat": 57,
+      "rank": 4,
+      "keyword": "나는 솔로",
+      "heat": 70,
+      "score": 147.5,
+      "momentum": "falling",
+      "category": {
+        "key": "general",
+        "label": "종합"
+      },
+      "traffic": "",
+      "source_count": 2,
+      "sources": [
+        {
+          "id": "nate_issue",
+          "name": "네이트 실시간 이슈",
+          "rank": 4,
+          "link": "https://news.nate.com/search?q=%EB%82%98%EB%8A%94%20%EC%86%94%EB%A1%9C"
+        },
+        {
+          "id": "signal_realtime",
+          "name": "시그널 실시간",
+          "rank": 4,
+          "link": "https://signal.bz/"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "나는 솔로는 2026년 12월 3일 목요일 국내 포털·커뮤니티의 하루 통합 순위에서 4위를 기록했다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 순위는 전날보다 소폭 내렸다.",
+        "가장 눈에 띄는 보도는 「여러 번 차인 기분 나는 솔로 34기 영자 영철의 말 바꾸기→옥순과 2대1 데이트에 멘붕」(MHN스포츠)다.",
+        "관련 보도로는 「나는 솔로 34기 예고서 광수 정숙에 애교 옷차림 언급」(제주교통복지신문) 등이 함께 확인된다."
+      ],
+      "summary_short": "여러 번 차인 기분 나는 솔로 34기 영자 영철의 말 바꾸기→옥순과 2대1 데이트에 멘붕",
+      "headlines": [
+        {
+          "title": "여러 번 차인 기분 나는 솔로 34기 영자 영철의 말 바꾸기→옥순과 2대1 데이트에 멘붕",
+          "source": "MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jc2pSX2d5dFFic2pGUDVOUGRhTUh0NGROSWhxYjRRMGdlVHJsR0RnZE1ETzBaOXBNTEtaNFJtX2JwNUI4Uy02a1VPUnROeFk1aVJIVExpeFhidUxCV2lFcUVfVQ?oc=5",
+          "published": "2026-12-03T00:33:16+09:00"
+        },
+        {
+          "title": "나는 솔로 34기 예고서 광수 정숙에 애교 옷차림 언급",
+          "source": "제주교통복지신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hTjdobkh1T2lYemZ1a2d6TnRUblhsbFdLa0Vpd3JNTWZuOU15WGY2cFIyeXU0eUF3OTNWcmpLazBlWTkzRmRHM2xfNFZNT3VGYmZwcFQyUWZJeVBYd2ZDdw?oc=5",
+          "published": "2026-12-02T23:16:43+09:00"
+        },
+        {
+          "title": "애교 한번 해봐 나는 솔로 34기 광수 무리수 갑질에 이이경 정숙 씨 도망가세요",
+          "source": "MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qVG5ndE9tRlRodlBfUkNodm1oTTBydTlWSFZWQjAyczVieDlQVERkYl9GSENzeC16aFJhcWcyWmlSRm1EdE4tRnRzN0lGU3pCYkNFRGVkMmdFTWpwY1gyNlF4VQ?oc=5",
+          "published": "2026-12-02T22:42:55+09:00"
+        },
+        {
+          "title": "나는 솔로 28기 영숙 계약결혼 출연 후 달라졌다→ 재혼 진지하게 생각하는 계기",
+          "source": "TV리포트",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5OVRHOWVQRGFGMk9sc1pvZS16QVl6YVRxcUJ5WHlWYzUycl9VelQ5T2c5RXRpZUlqOEFsOUl6d251by1NalZncTF4MEJ0amFSODNEN2NuNU1qMjd4OWJxRm96QdIBaEFVX3lxTFBDNmtORkVGM29FYzBFY2tXSzBnc090dlpnQ21GSXdHZGktZXJOeFo5Zm5yVmFnOHNhcGRuUlZwQWk1cDI0Z2RSNVJ5UDRTV3pNc3dVMFRkUWpDb0NzVWdWSDMyWGFhNGha?oc=5",
+          "published": "2026-12-02T19:22:49+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "간호사",
+      "heat": 47,
       "score": 100.0,
       "momentum": "steady",
       "category": {
-        "key": "economy",
-        "label": "경제"
+        "key": "general",
+        "label": "종합"
       },
-      "traffic": "500+",
+      "traffic": "100+",
       "source_count": 1,
       "sources": [
         {
@@ -427,42 +366,42 @@
       "headline_hits": 0,
       "variants": [],
       "summary": [
-        "한국은행 기준금리는 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 6위에 이름을 올렸다. 구글 트렌드에서 포착됐다. 구글 트렌드 기준 24시간 검색량은 500+ 수준이다.",
-        "핵심 보도는 「AI 거품론에도 금리 올린 한은에 블룸버그 대담한 베팅 통할지도」(세계일보)다.",
-        "관련 보도로는 「반도체만 웃고 골목은 운다 지표 체감경기 괴리 키우는 낙수효과 실종」(뉴시스) 등이 함께 확인된다."
+        "간호사는 2026년 12월 3일 목요일 국내 포털·커뮤니티 트렌드를 통합한 결과 5위에 올랐다. 구글 트렌드에서 포착됐다. 구글 트렌드 기준 24시간 검색량은 100+ 수준이다.",
+        "대표 보도는 「전담간호사 범위 지나치게 넓다 일반간호사 전문성까지 흔들」(후생신보)다.",
+        "관련 보도로는 「전담간호사 법제화 시급 간호법 개정 국회촉구」(뉴시스) 등이 함께 확인된다."
       ],
-      "summary_short": "AI 거품론에도 금리 올린 한은에 블룸버그 대담한 베팅 통할지도",
+      "summary_short": "전담간호사 범위 지나치게 넓다 일반간호사 전문성까지 흔들",
       "headlines": [
         {
-          "title": "AI 거품론에도 금리 올린 한은에 블룸버그 대담한 베팅 통할지도",
-          "source": "세계일보",
-          "link": "https://www.segye.com/newsView/20261201510930",
+          "title": "전담간호사 범위 지나치게 넓다 일반간호사 전문성까지 흔들",
+          "source": "후생신보",
+          "link": "http://www.whosaeng.com/175809",
           "published": null
         },
         {
-          "title": "반도체만 웃고 골목은 운다 지표 체감경기 괴리 키우는 낙수효과 실종",
+          "title": "전담간호사 법제화 시급 간호법 개정 국회촉구",
           "source": "뉴시스",
-          "link": "https://www.newsis.com/view/NISX20261201_0003890800",
+          "link": "https://www.newsis.com/view/NISX20261201_0003891077",
           "published": null
         },
         {
-          "title": "연간 수출 1조 달러 체감 경기는 왜 춥나",
-          "source": "KBS 뉴스",
-          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726412",
+          "title": "전담간호사 자격 신설 법적 보호 시급 간호계 국회에 입법 촉구",
+          "source": "뉴스1",
+          "link": "https://www.news1.kr/bio/general/6372338",
           "published": null
         },
         {
-          "title": "이재명 대통령 한국은행 기준금리 인상에 불가피하지만 부정적 파장 최소화 대책 적극 강구해야",
-          "source": "시사뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXRQamc2ZkZOVks5UENWbjBMelQxb0hhbWZYOHhzNVlPcUt4S0ZCa1Q2M3N0LW1iejUteE51bVdBOERqUS1rXy1wZEd3Zy1NR3Npblg3VHhiN0pUNTZ5enNSMA?oc=5",
-          "published": "2026-12-01T20:30:48+09:00"
+          "title": "장혜연 일산백병원 간호사 제15대 대한장기이식코디네이터협회장 선출",
+          "source": "메드월드뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxM080T0JsOEd0aEFmdXp3VzBTaHB1U3RhVUVvMlhtLUEyNHM1eVN0czQ4TXRQQTNSSW1GenIzc1FMUjYteC1Wb0lJdHNndmZNLVJFbHVpYU02SGFSdldERV9jWW9rSmdtajhneQ?oc=5",
+          "published": "2026-12-03T06:46:11+09:00"
         }
       ]
     },
     {
-      "rank": 7,
-      "keyword": "조운파 별세",
-      "heat": 57,
+      "rank": 6,
+      "keyword": "외환보유액 증가",
+      "heat": 47,
       "score": 100.0,
       "momentum": "steady",
       "category": {
@@ -476,169 +415,172 @@
           "id": "daum_trend",
           "name": "다음 실시간 트렌드",
           "rank": 1,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%A1%B0%EC%9A%B4%ED%8C%8C%20%EB%B3%84%EC%84%B8"
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EC%95%A1%20%EC%A6%9D%EA%B0%80"
         }
       ],
       "headline_hits": 0,
       "variants": [],
       "summary": [
-        "조운파 별세는 2026년 12월 2일 수요일 국내 포털·커뮤니티의 하루 통합 순위에서 7위를 기록했다. 다음 실시간 트렌드에서 포착됐다.",
-        "가장 눈에 띄는 보도는 「옥경이 작사- 칠갑산 작곡한 조운파 별세 향년 83세」(노컷뉴스)다.",
-        "관련 보도로는 「옥경이 빈 잔 노랫말 쓴 작사가 조운파 별세」(연합뉴스) 등이 함께 확인된다."
+        "외환보유액 증가는 2026년 12월 3일 목요일 국내 포털·커뮤니티의 하루 통합 순위에서 6위를 기록했다. 다음 실시간 트렌드에서 포착됐다.",
+        "가장 눈에 띄는 보도는 「11월 외환보유액 4493억 달러 한 달 새 61억 달러 증가」(뉴데일리 경제)다.",
+        "관련 보도로는 「외환보유액 두 달 연속 증가 61억달러 늘어 4492억달러」(아시아투데이) 등이 함께 확인된다."
       ],
-      "summary_short": "옥경이 작사- 칠갑산 작곡한 조운파 별세 향년 83세",
+      "summary_short": "11월 외환보유액 4493억 달러 한 달 새 61억 달러 증가",
       "headlines": [
         {
-          "title": "옥경이 작사- 칠갑산 작곡한 조운파 별세 향년 83세",
-          "source": "노컷뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hM0VKVDBQdUhMOGZMVUdwWXEyQmJDOHFENzMxa1NLXy1UQ1JVQ2tlcmpqRkdRSV9fTE1mVnpjelpMUWhWMU1HVUdxcThfYTlNWFE?oc=5",
-          "published": "2026-12-02T06:41:23+09:00"
+          "title": "11월 외환보유액 4493억 달러 한 달 새 61억 달러 증가",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tRGloS1Q2dkVqbkRXek04N2FvNEJVTXN1ZHU4c2pjcG94QzNlUDdMSlVMRGp2bjRjZloxbnh3aWJndVFOV0owZW9penVaR19VcDJnTFVZbjdocXByRW1YVVFBRXRUOGE4d0hIUmlCbk0wMThKNDJTcXVHMNIBgAFBVV95cUxNS3FQSmlwVEV2QWNRNHJORmlFdE5FaFhyQ3dYX1IwQVI3Zk9MT2ZoY3ZVZGtXNkRCMjRRejQ0S3d3Zm9GS19yajRMVUI4amhObTd1VmJPTXBzTzc2ODd1S0wzSkFWQWhPTUtfWmltYkJTNjJxdkFpQ1BLbmYzTmQ3Zw?oc=5",
+          "published": "2026-12-03T06:09:51+09:00"
         },
         {
-          "title": "옥경이 빈 잔 노랫말 쓴 작사가 조운파 별세",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZ2pqbG1PaEhHQjE1TDV4anBOQ01TTTViekpPRmFPOXJpU0xHelpOSmdlQ2V0dnVhd1ZRclF0YjZ0SzREbXZxRG50MUJ3V0hoWWNVTGNva2FsUVXSAWBBVV95cUxOQ3ljYzJvVm1HTlVOWnBYUGZNZEtQeGlkUWJoLTlmWkcxek1WR1ZwTEhQMEJyNHN4aVlaaEZVbFl4UmRfUXVKeml5Nkc1NS1nTnpxQVB5Tm9nUHF2am43Qks?oc=5",
-          "published": "2026-12-02T06:28:09+09:00"
+          "title": "외환보유액 두 달 연속 증가 61억달러 늘어 4492억달러",
+          "source": "아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92WnhfazNSZEM0RUNiaDJnVUpON0NtUDBIV1NPcjFEVm1nYmNnTGRWbl9HWU9FZFgyQzR4UUVrbXUtaWZjM2s2RlJRSFk1RW1obUFFZFpwX0czZUVkYWMtUGh4N0tXckVlUEp1QXRB?oc=5",
+          "published": "2026-12-03T06:01:00+09:00"
         },
         {
-          "title": "조운파 별세 옥경이 원래 나훈아 노래였다 800곡 명곡 뒤에 숨은 비화",
-          "source": "내외일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lN1pNMEFpM0xyMlVuQzBvZHpmY09uOENNVGloQUp1UTU1Y2xsNjNoVm43Y1hCdk1Uc2MtdndrZEw3OWRYX2ctRHhIUGhMekp4alRWcUg4TlJ3VTNVTFBRa3R0eVdrSkhIdWpudF9YSQ?oc=5",
-          "published": "2026-12-02T06:00:57+09:00"
+          "title": "11월 외환보유액 61억弗 증가 외화예수금에 두 달째 늘어",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05RmJNdHNTSTRBTmRFTDhPTV9nMUxieUZPd2pGX0J1ZEFtc3Q2YzRoOS1VTWVMdEdWQkpuaXU1R3Q1QVhDSWdnMllieGU4M2QwOXQ0dHlvWHNvZnoxdjhsUW9NX3RkVEdUa01YUGFIT04?oc=5",
+          "published": "2026-12-03T06:00:27+09:00"
         },
         {
-          "title": "칠갑산 옥경이 가요계 거장 조운파 별세 급성 심근경색 향년 83세",
-          "source": "뉴스엔",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIcm9zd3V4UFVmTHJ1TENVWXg3bWZJNUE5cEVZVUxiSDd5c0FUX1dQRzE3ZnpQYjJTRkI0M0p6eDl0ODhJcjZjWVA2dGhYaU92LXZ3alVVYnoxVFdUMWMtbnBBeVlucFdHV2p5dTlOemJzbFJiaEZDYnRJNA?oc=5",
-          "published": "2026-12-02T05:31:08+09:00"
+          "title": "강달러에도 외환보유액 두 달째 증가 4500억달러 육박",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHFVTkRoTTB5ODQ1TDFfejl0NU1xMEl2U05HbnV5RHFuOFc3Ni05eXZmWmZmQS0yLTdpZnQySTlOZTZzOXE4S2xxblo5SGNYaXdTVzY5Q19hQUVSYjZRWThvUmdfZHk3bUN5cUdQNkVKR2x2RUJoZnRhdW1SNUJqaQ?oc=5",
+          "published": "2026-12-03T06:00:08+09:00"
         }
       ]
     },
     {
-      "rank": 8,
-      "keyword": "전광훈 구속영장 기각",
-      "heat": 53,
-      "score": 94.0,
-      "momentum": "new",
+      "rank": 7,
+      "keyword": "윤다훈 미혼부 고백",
+      "heat": 45,
+      "score": 95.0,
+      "momentum": "rising",
       "category": {
-        "key": "society",
-        "label": "사회"
+        "key": "general",
+        "label": "종합"
       },
       "traffic": "",
       "source_count": 2,
       "sources": [
         {
+          "id": "nate_issue",
+          "name": "네이트 실시간 이슈",
+          "rank": 5,
+          "link": "https://news.nate.com/search?q=%EC%9C%A4%EB%8B%A4%ED%9B%88%20%EB%AF%B8%ED%98%BC%EB%B6%80%20%EA%B3%A0%EB%B0%B1"
+        },
+        {
           "id": "daum_trend",
           "name": "다음 실시간 트렌드",
-          "rank": 2,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%A0%84%EA%B4%91%ED%9B%88%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5%20%EA%B8%B0%EA%B0%81"
-        },
-        {
-          "id": "google_news_top",
-          "name": "구글 뉴스 헤드라인",
-          "rank": null,
-          "kind": "headline",
-          "matches": 1,
-          "link": ""
+          "rank": 9,
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%9C%A4%EB%8B%A4%ED%9B%88%20%EC%95%88%EB%A9%B4%20%EA%B1%B0%EC%83%81%20%EA%B3%A0%EB%B0%B1"
         }
       ],
-      "headline_hits": 1,
-      "variants": [],
-      "summary": [
-        "전광훈 구속영장 기각은 2026년 12월 2일 수요일 국내 포털·커뮤니티의 하루 통합 순위에서 8위를 기록했다. 다음 실시간 트렌드에서 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "가장 눈에 띄는 보도는 「불법 정치자금 기부 혐의 전광훈 구속영장 기각」(굿모닝충청)다.",
-        "관련 보도로는 「102억 불법 정치자금 의혹 전광훈 구속영장 기각」(연합뉴스TV) 등이 함께 확인된다.",
-        "이날 주요 뉴스 헤드라인에서도 관련 표현이 1건 포착되며 이슈가 뒷받침됐다."
+      "headline_hits": 0,
+      "variants": [
+        "윤다훈 안면 거상 고백"
       ],
-      "summary_short": "불법 정치자금 기부 혐의 전광훈 구속영장 기각",
+      "summary": [
+        "윤다훈 미혼부 고백은 2026년 12월 3일 목요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 7위에 이름을 올렸다. 네이트 실시간 이슈와 다음 실시간 트렌드에서 동시에 포착됐다. 전날보다 순위가 올라 상승세를 보였다.",
+        "핵심 보도는 「윤다훈 미혼부 고백 후 딸과 오열→전화위복‥한해만 68억 벌었다더니 기네스북 등재」(뉴스엔)다.",
+        "관련 보도로는 「윤다훈 미혼부 고백 후 승승장구 다 포기하려 했다 - www xportsnews com」(www xportsnews com) 등이 함께 확인된다.",
+        "같은 이슈가 '윤다훈 안면 거상 고백' 등 비슷한 표현으로도 함께 검색됐다."
+      ],
+      "summary_short": "윤다훈 미혼부 고백 후 딸과 오열→전화위복‥한해만 68억 벌었다더니 기네스북 등재",
       "headlines": [
         {
-          "title": "불법 정치자금 기부 혐의 전광훈 구속영장 기각",
-          "source": "굿모닝충청",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Y2gwWkE0aWlJRVUxVVNrUVY5WUo0eHhQQUExZjBtNkVER1dLdVl6SVV2cHFDQWpxN1NFcFFELUVxMFU2d041Tno5aHhNOWgtZVhucUI4ZEhvQUNYWmdDYnZES3I0bkp1bG9KVGhDVGo2UQ?oc=5",
-          "published": "2026-12-02T02:54:00+09:00"
+          "title": "윤다훈 미혼부 고백 후 딸과 오열→전화위복‥한해만 68억 벌었다더니 기네스북 등재",
+          "source": "뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1samRoZjFRdkR5QzNEenpva2pGX1BleFpTTE42aUxpT2tlUnE1Y1ZvR0M0UlU5Q3M0MUgtNlRaRHhIemNsbGtjWV9YZHVTVWVFSlpjeEtxeXF2UE5Xck8xWlh2Z3ozMGJJ?oc=5",
+          "published": "2026-12-03T06:12:00+09:00"
         },
         {
-          "title": "102억 불법 정치자금 의혹 전광훈 구속영장 기각",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZVFVeUJydHU3djFfd2k0aVNSb2s0bjg4anBpZ3VzN3MyWU1jM1ZNX1RXaVFyUjdlQ1ViS2owXzlvTzdXaXpjR0dYU2QwdWhTa0QxVG1hUHZWYy1wSUNuSjlHM1F0bEE?oc=5",
-          "published": "2026-12-02T00:52:00+09:00"
+          "title": "윤다훈 미혼부 고백 후 승승장구 다 포기하려 했다 - www xportsnews com",
+          "source": "www xportsnews com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwakFoNjB1Y3lTRkFqbmZNMjVlcHVURUZRVmJZSFJvT3RGLUM4NGNaZnVCV3Z1QUtUYmRzQVh6Q2Z6ZHQtZUxGa0JDU3o0c1I5T01sMQ?oc=5",
+          "published": "2026-12-02T23:57:14+09:00"
         },
         {
-          "title": "불법 정치자금 의혹 전광훈 구속영장 기각 도주 우려 없어",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FSnVhXzJDaVUtTFBwQlhPUU5lUVV2OW5yV2lxbm8xTFdxNU5MWDR0N0tEN0dtNDRhMUFwUUNqcmRTMHJxVkphRHBBTjJTcU9rY0NMUkZsZjJaLWFOWVE?oc=5",
-          "published": "2026-12-01T23:22:00+09:00"
+          "title": "세 친구 하차 각오 윤다훈 미혼부 고백 기자회견 비하인드 공개",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6b1RCd08yU3p0M3g4OUE4SFNyeUNkTjhTbW43T09ucVlOV25mVl82TUVsbjU5UDZ6Q0ZHX2w0UGJFVngwbWpCY1JvNmFiRFFmNnZxRHN4dktmNzlvQUhxdm5MZG9HZw?oc=5",
+          "published": "2026-12-02T03:51:56+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "박정수 정을영 압구정 건물 선물",
+      "heat": 44,
+      "score": 92.5,
+      "momentum": "new",
+      "category": {
+        "key": "sports",
+        "label": "스포츠"
+      },
+      "traffic": "",
+      "source_count": 2,
+      "sources": [
+        {
+          "id": "nate_issue",
+          "name": "네이트 실시간 이슈",
+          "rank": 6,
+          "link": "https://news.nate.com/search?q=%EB%B0%95%EC%A0%95%EC%88%98%20%EC%A0%95%EC%9D%84%EC%98%81%EC%97%90%20%EA%B1%B4%EB%AC%BC"
         },
         {
-          "title": "전광훈 구속영장 기각 이유",
-          "source": "톱스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YSHBlUGg2VEkycnQwTk5zd0lDeEtRZjVMdWY3WENrWm80OU1wNi1jcjl1VTRBVGNMSVFQVFpXeXpFZGFNX25zWWlJS0h3MnlweUxUc1F3WG5uYjI5YkFoZzV4ZV9acWV2MGtVQ2lSWTFOdw?oc=5",
-          "published": "2026-12-01T22:14:47+09:00"
+          "id": "signal_realtime",
+          "name": "시그널 실시간",
+          "rank": 8,
+          "link": "https://signal.bz/"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [
+        "박정수 정을영에 건물"
+      ],
+      "summary": [
+        "박정수 정을영 압구정 건물 선물은 2026년 12월 3일 목요일 국내 포털·커뮤니티 트렌드를 통합한 결과 8위에 올랐다. 네이트 실시간 이슈와 시그널 실시간에서 동시에 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
+        "대표 보도는 「박정수 230억 압구정 건물 해명 정을영 감독에 선물 내 명의 증여세 내면 이전 가능」(뉴스엔)다.",
+        "관련 보도로는 「박정수 정을영에 230억 압구정 건물 선물 유재석 감탄」(머니투데이) 등이 함께 확인된다.",
+        "같은 이슈가 '박정수 정을영에 건물' 등 비슷한 표현으로도 함께 검색됐다."
+      ],
+      "summary_short": "박정수 230억 압구정 건물 해명 정을영 감독에 선물 내 명의 증여세 내면 이전 가능",
+      "headlines": [
+        {
+          "title": "박정수 230억 압구정 건물 해명 정을영 감독에 선물 내 명의 증여세 내면 이전 가능",
+          "source": "뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14UFZFYVhhYkhNV2x4R0k1b1plTWtsRWdxTGtLaGZHb0J1OUJoVng5bnM3bWdWQ2dheE11T21McHc3TFVNckF1LUNFTzJpTVBLcFU5ZGhndmdoanlsWlE0eVpZZk9tMVgz?oc=5",
+          "published": "2026-12-03T06:09:46+09:00"
+        },
+        {
+          "title": "박정수 정을영에 230억 압구정 건물 선물 유재석 감탄",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DUXhXLXJkb1VTc2ROT3BvX1I1SWJOaDZpQXg0Mm85UzljaXR2Q0xYRmNQbmxjR3VONFlsMXRRNnFIRERQWFBJMUplaDVndXU2NERKeFFmOThJR0ZqTnU5dVJXMU5kSU8tYU85MmFCVE40YnPSAXhBVV95cUxOcWRRVXZnNTBLZ0Y1WjFCQWM4RWNZVXFaX3RBcG1Qa1dMNHAyUHFHTzc2VTFMeC13VEY3dHpuWDVFaTdueDJDQ2xtbGZYaUk2NHNValEtV0d5a1hnSGI5akJrNVZPM3d4Znpfd1otdFcxcWVEZVR6em4?oc=5",
+          "published": "2026-12-02T16:22:03+09:00"
+        },
+        {
+          "title": "박정수 정을영 건물 진실 밝혔다 압구정 갤러리아 앞 호텔급 작업실에 남편이 억울해한 이유",
+          "source": "내외일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpTktJS1VKOFJhRHdzWVpEMHZXcE1vdkRtM0JQNWpweFZVeTBiaWtxLWUxVGtQYUF6THVHSGxlNWxzWTF6RzVTTWNQUThZU3dGRWJ5Q3BKRm5rejY2RjJ2bGlOaWtneVFqNVFNTWJVZw?oc=5",
+          "published": "2026-12-03T05:59:30+09:00"
+        },
+        {
+          "title": "박정수 ♥정을영에 압구정 건물 선물 내 건물 증여세 있으면 가능",
+          "source": "TV리포트",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82STBJU3BRRDBJZ3hiM0J5QjZ2YkhVTlhFR0NhMnZhOHBZbVYtck9MNTNQaUw2SmdYZk5uRzFwWWRKVHJxMmxoWTBMMGZ3TVlUZmhEX2FmOTZhR2NOZXfSAWNBVV95cUxNVzROSnA3Sk9ndUtiMmpjb1NNQjdkOGRHbEJZeHVfQng4dEdsTklZNEIzY0ZGa0MwbE1XdGNMY2ktaDVTdVVZcHBCV3F2T21ySnJmUmJGV1ZJbHFSSXEzcTV4aWc?oc=5",
+          "published": "2026-12-03T00:18:56+09:00"
         }
       ]
     },
     {
       "rank": 9,
-      "keyword": "강균성♥유하진 혼전순결 가치관 맞아",
-      "heat": 46,
-      "score": 81.0,
-      "momentum": "new",
-      "category": {
-        "key": "general",
-        "label": "종합"
-      },
-      "traffic": "",
-      "source_count": 1,
-      "sources": [
-        {
-          "id": "signal_realtime",
-          "name": "시그널 실시간",
-          "rank": 2,
-          "link": "https://signal.bz/"
-        }
-      ],
-      "headline_hits": 0,
-      "variants": [],
-      "summary": [
-        "강균성♥유하진 혼전순결 가치관 맞아는 2026년 12월 2일 수요일 국내 포털·커뮤니티 트렌드를 통합한 결과 9위에 올랐다. 시그널 실시간에서 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "대표 보도는 「14살 차 강균성♥유하진 혼전순결 가치관 맞아」(뉴스1)다.",
-        "관련 보도로는 「동상이몽2 강균성♥유하진 혼전순결 가치관 잘 맞아」(iMBC 연예) 등이 함께 확인된다."
-      ],
-      "summary_short": "14살 차 강균성♥유하진 혼전순결 가치관 맞아",
-      "headlines": [
-        {
-          "title": "14살 차 강균성♥유하진 혼전순결 가치관 맞아",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QMmJuT1kzWTRuVnRBZEJDZTVRSGZ5Mi1pQ1JPcFVDRkp3ckpneHBHQXJxWGMxY0FyWUROTXV5VWNhRy1UUm05dTBuR0VRcl96UjlRdmFHRzZDd0tadWw5eQ?oc=5",
-          "published": "2026-12-02T05:30:00+09:00"
-        },
-        {
-          "title": "동상이몽2 강균성♥유하진 혼전순결 가치관 잘 맞아",
-          "source": "iMBC 연예",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ieEgyb3NSNFRieFZaU0Y2T1BtNktMNUxmbWtQS2RvYkpiM3o0UHdFeVo4YkdoOVZGR1h2OWJzaE5NYnR3MWliVy0tQ1VTTzdOS2ZPcg?oc=5",
-          "published": "2026-12-02T00:26:00+09:00"
-        },
-        {
-          "title": "강균성♥유하진 혼전순결 가치관 잘 맞아 로맨틱",
-          "source": "일간스포츠",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NZF9nRHI2dnJUalJOZE9GM3ZLakJfR3NwU2lBRlJGaU0za3dYVkxpZW5RUXowOXUwRDFUbDVzY3pteVd0Q3lXeGctV3B3X0p1TFI0OWhzTFdDa2s?oc=5",
-          "published": "2026-12-01T23:49:00+09:00"
-        },
-        {
-          "title": "강균성♥유하진 혼전순결 가치관 잘 맞아 로맨틱 해 - www xportsnews com",
-          "source": "www xportsnews com",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xQ280Q0d6ZFpNczdSTVpmMlhEb09ZM25panh2cDZTTnhZS2xiQXNQWkV1YWhESVpZWVc3TXJZbTZkaHp2QjMxSTFJenJLbGp1VDdCUg?oc=5",
-          "published": "2026-12-01T23:15:08+09:00"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "젠슨 황 스파이 의혹 해명",
-      "heat": 45,
-      "score": 80.0,
-      "momentum": "new",
+      "keyword": "워런 버핏 별세",
+      "heat": 43,
+      "score": 90.0,
+      "momentum": "steady",
       "category": {
         "key": "general",
         "label": "종합"
@@ -649,36 +591,91 @@
         {
           "id": "daum_trend",
           "name": "다음 실시간 트렌드",
-          "rank": 3,
-          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%20%EC%9D%98%ED%98%B9%20%ED%95%B4%EB%AA%85"
+          "rank": 2,
+          "link": "https://search.daum.net/search?w=tot&DA=RT1&q=%EC%9B%8C%EB%9F%B0%20%EB%B2%84%ED%95%8F%20%EB%B3%84%EC%84%B8"
         }
       ],
       "headline_hits": 0,
       "variants": [],
       "summary": [
-        "젠슨 황 스파이 의혹 해명은 2026년 12월 2일 수요일 포털과 커뮤니티의 실시간 목록을 합산한 통합 순위 10위에 이름을 올렸다. 다음 실시간 트렌드에서 포착됐다. 오늘 순위에 처음 진입한 신규 키워드다.",
-        "핵심 보도는 「젠슨 황 앨리스 황 스파이 아니다 美 의회서 앨리스 황 간첩 의혹 부인」(제민일보)다.",
-        "관련 보도로는 「젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인」(شبكة تواصل الإخبارية) 등이 함께 확인된다."
+        "워런 버핏 별세는 2026년 12월 3일 목요일 국내 포털·커뮤니티의 하루 통합 순위에서 9위를 기록했다. 다음 실시간 트렌드에서 포착됐다.",
+        "가장 눈에 띄는 보도는 「킹 르브론 19년 지기 워런 버핏 별세에 애도 내게 정말 소중한 친구」(스포츠경향)다.",
+        "관련 보도로는 「워런 버핏 별세 신문배달 소년에서 오마하의 현인 으로」(머니투데이) 등이 함께 확인된다."
       ],
-      "summary_short": "젠슨 황 앨리스 황 스파이 아니다 美 의회서 앨리스 황 간첩 의혹 부인",
+      "summary_short": "킹 르브론 19년 지기 워런 버핏 별세에 애도 내게 정말 소중한 친구",
       "headlines": [
         {
-          "title": "젠슨 황 앨리스 황 스파이 아니다 美 의회서 앨리스 황 간첩 의혹 부인",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BOU1NUFFrdEZGMXhkV2JkemtiWW9PZ25LRkUtd0pYaEl3UVItSlZrVThSdm5KblJUb2oyY1h3RS1tdzVmTDlJeWRZbEE2SjM3aWo1SHVKQTFsSzEtbHhHNUlTSzlFZw?oc=5",
-          "published": "2026-12-02T06:41:48+09:00"
+          "title": "킹 르브론 19년 지기 워런 버핏 별세에 애도 내게 정말 소중한 친구",
+          "source": "스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hMXVZbHI3VEFITkk1c3pOdjJzcWxYcGtwODNzcVAtYmNzel9RbkdyVjJqd1Nwb2ZZWGtxUGd3OF9MX05wSlUwbmlyeG1raGV0TEYwZXQ4ZVNnVTlQTXfSAWNBVV95cUxQdkhyVmxzMi1aU2k1YlNVMWlNaDBfYThnTkliaHRJYXBHNUtUanh4cXFVa1Nqa0VoSlJXTDBDVVB4c2FJUW14cVV0c25LNHpwVnhQcF9vRlN4ZlFINlJDTGo0Vms?oc=5",
+          "published": "2026-12-03T06:15:00+09:00"
         },
         {
-          "title": "젠슨 황 미 의회 출석 스파이 기밀유출 의혹 부인",
-          "source": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PdGFPM0hORXhUNDJNSldvaWNtakxlLXlFX2VCVWFiWUxXdXJMM2tmN1drR2dYNTRRLTFfeC1kNjQyQ1JmbTJxcVJJS2xLYjg3M2NR?oc=5",
-          "published": "2026-12-02T00:20:02+09:00"
+          "title": "워런 버핏 별세 신문배달 소년에서 오마하의 현인 으로",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fWEgzWkI3YldXNVBYeTcyX3dGcnpGN283OHo4VWZ6c2JIcnFTTFpzb2d2WFdZblJwXzdBMDJrTjBRX0xxanEzRlJsanVXa245VE5OZGkxZ3ZhRWQwck1WTnZkYVdBV1dx0gFuQVVfeXFMUGhqTG5xSVRRb0FIUmN0bFBEZ3VBcHZrNGhqN2pzOW1NSkNCOWFxZDFDMUlzTXJxaVFhN3pDeWN0SnhMUnVjV2FiZTZJYnFMaXN1TjZiX1VhR2hMWmtMbnA4dXdQa01RRGJFZmZFcmc?oc=5",
+          "published": "2026-12-03T04:37:51+09:00"
         },
         {
-          "title": "트럼프 젠슨 황 해명 진실 같아 내 개입이 시장붕괴 막아",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oWWJJb2h2cXQ3VWxCcmk2U2RVbTJXZzI5cE1pc3JJVXJlMkhFUnphNVozTjkxUGFCU1pNbFI2S1k3LWlmb2Q3SUhjX1lHdjJXVXF6TDdlU3IxSnFxZndKN9IBeEFVX3lxTE5rX0gxeGZWczRXWVNKLVRlS05TYVBZS1NFVllJR0dhclItZXJuMjRhVS10U1JPaFlxN0tMZDQ2dVlFRzJWU2hYMl9jSFd6cEJrWU45Z19OQmVQZjNYa1E0SkdBZmIwZ0laRExMal9SMDR6SzhIaWk3cg?oc=5",
-          "published": "2026-12-02T02:48:22+09:00"
+          "title": "오마하의 현인 워런 버핏 별세 향년 96세 : 뉴스 : 미주 종교신문1위",
+          "source": "Christianity Daily",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNTVUcHpfNmxBamo3bGZNR08zUXpIZ2d3ZlVNTzFxRDBmZHNkUk5wTjRXbFR2WkxiS2ZrRHI3YlNJbFdfd1Vpc01pc1VuTVZib05hRXBIUk83elVsUkI2U3J3bWY0QUZkQk9sclZXYTRaWG5VdVdDTDM0bXQ2amZWMUhKMGNXc0NlTFJYYzFHMXpTVHpSSVlEd0xuaDJNUzJKMTZCa0Z3bDN5Q1BRN3lodjVldUxqMURjaXBiTDhwUkxyN190Qldaa2FqSWhRbnlOYW5Vb0I3VC1WYnJZS3I4OWFYNXRYTWdLSEVYR1I3cVpVNVJqcEcxVXVIZzFnVjNIVUtfVzhqc2tGU0xsRmJGYWlJS0RTRWoxbHhSYWxOOTNqQmdmT0NScFZDZTQtZw?oc=5",
+          "published": "2026-12-03T02:36:30+09:00"
+        },
+        {
+          "title": "워런 버핏 별세 버크셔에 남긴 투자 원칙은 무엇인가",
+          "source": "강릉뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UMTZzQ2ROQ3N1ck5zRUlvQUViTURtMzFpWkhncnNnbnp4eFZvMTg0MUt2ekJ6cnZwQmI1aGd1Z2IyWUREVTVtRTlfMG50QTlzdjUtajhsVUcza1M4TjV6ckEybTRSSGthd21HTVl4OA?oc=5",
+          "published": "2026-12-03T01:53:29+09:00"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "아인트라흐트 대 도르트문트",
+      "heat": 38,
+      "score": 80.0,
+      "momentum": "steady",
+      "category": {
+        "key": "general",
+        "label": "종합"
+      },
+      "traffic": "200+",
+      "source_count": 1,
+      "sources": [
+        {
+          "id": "google_trends",
+          "name": "구글 트렌드",
+          "rank": 3,
+          "link": "https://trends.google.com/trending?geo=KR"
+        }
+      ],
+      "headline_hits": 0,
+      "variants": [],
+      "summary": [
+        "아인트라흐트 대 도르트문트는 2026년 12월 3일 목요일 국내 포털·커뮤니티의 하루 통합 순위에서 10위를 기록했다. 구글 트렌드에서 포착됐다. 구글 트렌드 기준 24시간 검색량은 200+ 수준이다.",
+        "가장 눈에 띄는 보도는 「Eintracht Frankfurt vs Borussia Dortmund: German DFB Pokal stats & head-to-head」(BBC)다.",
+        "관련 보도로는 「Eintracht s XI for BVB cup clash without Ritsu Doan」(Tu Futbolero) 등이 함께 확인된다."
+      ],
+      "summary_short": "Eintracht Frankfurt vs Borussia Dortmund: German DFB Pokal stats & head-to-head",
+      "headlines": [
+        {
+          "title": "Eintracht Frankfurt vs Borussia Dortmund: German DFB Pokal stats & head-to-head",
+          "source": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/c6n832l9x7pyt",
+          "published": null
+        },
+        {
+          "title": "Eintracht s XI for BVB cup clash without Ritsu Doan",
+          "source": "Tu Futbolero",
+          "link": "https://www.tufutbolero.com/en/news/eintracht-s-xi-for-bvb-cup-clash-without-ritsu-doan-86fef1",
+          "published": null
+        },
+        {
+          "title": "Licensable picture: Achtelfinale DFB Pokal 2026 27 Eintracht Frankfurt - Borussia Dortmund",
+          "source": "Reuters Connect",
+          "link": "https://www.reutersconnect.com/item/achtelfinale-dfb-pokal-2026-27-eintracht-frankfurt-borussia-dortmund/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwMzgyN1g",
+          "published": null
         }
       ]
     }
