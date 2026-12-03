@@ -1,9 +1,0 @@
-{
-  "name": "트렌드 데일리",
-  "kicker": "KOREA TREND DAILY",
-  "tagline": "국내 포털과 커뮤니티의 오늘을 한 장으로",
-  "description": "네이버·다음·네이트·구글의 실시간 키워드와 뉴스 헤드라인을 모아, 하루 한 편의 통합 트렌드 매거진으로 정리합니다.",
-  "base_url": "https://oh12333.github.io/trend-magazine",
-  "author": "트렌드 데일리",
-  "update_time_kst": "07:00"
-}

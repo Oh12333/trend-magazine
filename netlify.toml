@@ -1,6 +1,0 @@
-[build]
-  command = "python3 scripts/collect_trends.py && python3 scripts/build_site.py"
-  publish = "site"
-
-[build.environment]
-  PYTHON_VERSION = "3.12"
