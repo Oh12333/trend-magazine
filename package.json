@@ -1,0 +1,17 @@
+{
+  "name": "trend-magazine-auto",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI 없이 RSS만으로 매일 아침 발행되는 정적 트렌드 매거진 (Zero dependency, Node.js 22)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/trend.test.mjs",
+    "collect": "node scripts/collect.mjs",
+    "publish": "node scripts/publish.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "license": "UNLICENSED"
+}

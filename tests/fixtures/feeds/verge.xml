@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:thr="http://purl.org/syndication/thread/1.0">
+  <title>The Verge</title>
+  <link rel="alternate" type="text/html" href="https://www.theverge.com/"/>
+  <id>https://www.theverge.com/</id>
+  <updated>2026-12-05T21:00:00-05:00</updated>
+  <entry>
+    <author><name>Brandon Widder</name></author>
+    <title type="html"><![CDATA[Hallmark’s PlayStation ornament is a great console replica for just $20]]></title>
+    <link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1050844/hallmark-playstation-ornament-deal-sale"/>
+    <id>https://www.theverge.com/?p=1050844</id>
+    <updated>2026-12-05T10:49:38-05:00</updated>
+    <published>2026-12-05T10:58:00-05:00</published>
+    <category scheme="https://www.theverge.com" term="Deals"/>
+    <summary type="html"><![CDATA[As a child of the ’90s, I have a soft spot for Sony’s original PlayStation. Hallmark’s Keepsake ornament is a tiny, surprisingly detailed replica for $20.]]></summary>
+  </entry>
+  <entry>
+    <author><name>Emma Roth</name></author>
+    <title type="html"><![CDATA[Anthropic investor warns AI could risk extinction without human control]]></title>
+    <link rel="alternate" type="text/html" href="https://www.theverge.com/ai/1050850/anthropic-investor-ai-extinction-warning"/>
+    <id>https://www.theverge.com/?p=1050850</id>
+    <updated>2026-12-05T13:10:00-05:00</updated>
+    <published>2026-12-05T13:10:00-05:00</published>
+    <summary type="html"><![CDATA[Billionaire Jaan Tallinn says governments must keep advanced AI under human control or risk catastrophic outcomes.]]></summary>
+  </entry>
+  <entry>
+    <author><name>Nilay Patel</name></author>
+    <title type="html"><![CDATA[Apple’s next Vision headset may drop the external battery]]></title>
+    <link rel="alternate" type="text/html" href="https://www.theverge.com/apple/1050861/vision-pro-2-battery-rumor"/>
+    <id>https://www.theverge.com/?p=1050861</id>
+    <updated>2026-12-05T16:25:00-05:00</updated>
+    <published>2026-12-05T16:25:00-05:00</published>
+    <summary type="html"><![CDATA[A new report claims Apple is testing a lighter Vision headset with the battery built into the frame.]]></summary>
+  </entry>
+</feed>

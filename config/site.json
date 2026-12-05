@@ -1,0 +1,18 @@
+{
+  "title": "만물 트렌드 매거진",
+  "tagline": "여러 언론이 함께 다룬 이야기를 모아, 매일 아침 한 장으로",
+  "description": "국내외 언론의 RSS를 3시간마다 모아, 여러 매체가 함께 다룬 순서로 정리한 아침 매거진. AI가 쓴 문장은 없습니다.",
+  "baseUrl": "https://oh12333.github.io/trend-magazine",
+  "language": "ko",
+  "timezone": "Asia/Seoul",
+  "windowHours": 3,
+  "maxStories": 20,
+  "maxItemsPerSource": 25,
+  "maxItemsPerSnapshot": 1200,
+  "retentionDays": 90,
+  "cluster": {
+    "minSharedTokens": 2,
+    "jaccard": 0.3,
+    "overlap": 0.55
+  }
+}
