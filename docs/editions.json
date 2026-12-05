@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T16:44:27.882Z",
+  "generatedAt": "2026-12-05T18:50:04.095Z",
   "editions": [
     {
       "date": "2026-12-06",
       "stories": 20,
-      "items": 225,
+      "items": 256,
       "sources": 10,
-      "windows": 1,
-      "generatedAt": "2026-12-05T16:44:27.882Z"
+      "windows": 2,
+      "generatedAt": "2026-12-05T18:50:04.095Z"
     }
   ]
 }
