@@ -210,7 +210,7 @@ strong {
 }
 
 .section {
-  padding: 34px 0;
+  padding-block: 34px;
 }
 
 .section-head {
@@ -486,7 +486,7 @@ strong {
 
 /* 5) 히어로 -------------------------------------------------------------- */
 .hero {
-  padding: 30px 0 12px;
+  padding-block: 30px 12px;
 }
 
 .hero-grid {
@@ -1871,7 +1871,7 @@ strong {
   }
 
   .section {
-    padding: 40px 0;
+    padding-block: 40px;
   }
 
   .panel,
