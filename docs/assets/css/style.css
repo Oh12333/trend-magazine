@@ -2,7 +2,7 @@
    빛나는 이웃 — style.css
    손으로 관리하는 단일 스타일시트. 빌드 도구·CDN 없이 그대로 배포됩니다.
    1) 토큰  2) 기본  3) 레이아웃  4) 헤더  5) 히어로  6) 이웃 카드
-   7) 선정 기준  8) 시뮬레이터  9) 원칙·제보  10) 모달/토스트  11) 푸터  12) 반응형
+   7) 선정 기준  8) 시뮬레이터  9) 운영 원칙  10) 모달/토스트  11) 푸터  12) 반응형
    ========================================================================== */
 
 /* 1) 토큰 ---------------------------------------------------------------- */
@@ -1404,158 +1404,66 @@ strong {
   color: var(--rose-700);
 }
 
-/* 9) 원칙 · 제보 --------------------------------------------------------- */
-.principle-grid {
-  display: grid;
-  gap: 18px;
+/* 9) 운영 원칙 ------------------------------------------------------------ */
+.principle-panel {
+  padding: 26px;
 }
 
-.check-list {
-  display: grid;
-  gap: 12px;
-  margin-top: 16px;
-}
-
-.check-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 0.83rem;
-  line-height: 1.65;
-  color: var(--stone-600);
-}
-
-.check-list .icon {
-  width: 17px;
-  height: 17px;
-  margin-top: 3px;
-  color: var(--sage-600);
-}
-
-.form-grid {
+.pledge-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 13px;
-  margin-top: 18px;
+  gap: 14px;
+  margin-top: 22px;
 }
 
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.field label {
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--stone-700);
-}
-
-.field .hint {
-  font-size: 0.7rem;
-  font-weight: 400;
-  color: var(--stone-400);
-}
-
-.field input,
-.field select,
-.field textarea {
-  width: 100%;
-  padding: 10px 13px;
-  border-radius: var(--radius);
+.pledge {
+  padding: 18px;
   border: 1px solid var(--stone-200);
-  background: rgba(250, 248, 245, 0.6);
-  font-size: 0.85rem;
-  transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+  border-radius: var(--radius-lg);
+  background: rgba(250, 248, 245, 0.55);
 }
 
-.field textarea {
-  resize: vertical;
-  min-height: 66px;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-  outline: none;
-  background: #fff;
-  border-color: var(--sage-600);
-  box-shadow: var(--ring);
-}
-
-.field--wide {
-  grid-column: 1 / -1;
-}
-
-.form-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding-top: 4px;
-}
-
-.form-note {
-  font-size: 0.72rem;
-  color: var(--stone-500);
-  max-width: 40ch;
-}
-
-.nom-box {
-  margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1px solid var(--stone-100);
-}
-
-.nom-box__head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.nom-box__title {
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  color: var(--stone-500);
-}
-
-.nom-list {
+.pledge__icon {
   display: grid;
-  gap: 8px;
-}
-
-.nom-item {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 11px 13px;
-  border-radius: var(--radius);
-  border: 1px solid var(--stone-200);
-  background: rgba(250, 248, 245, 0.8);
-  font-size: 0.78rem;
-  line-height: 1.5;
-}
-
-.nom-item__cat {
-  font-weight: 700;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 11px;
+  border-radius: 999px;
+  background: var(--sage-50);
+  border: 1px solid var(--sage-100);
   color: var(--sage-700);
 }
 
-.nom-item__url {
-  flex: none;
-  font-weight: 700;
-  font-size: 0.74rem;
-  overflow-wrap: anywhere;
+.pledge__icon .icon {
+  width: 17px;
+  height: 17px;
 }
 
-.nom-empty {
+.pledge__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--stone-900);
+}
+
+.pledge__desc {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  line-height: 1.68;
+  color: var(--stone-600);
+}
+
+.pledge-foot {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--stone-100);
+  font-size: 0.76rem;
+  color: var(--stone-500);
+}
+
+/* 10) 모달 · 토스트 ------------------------------------------------------ */
+.empty-note {
   padding: 16px;
   border-radius: var(--radius);
   border: 1px dashed var(--stone-300);
@@ -1564,7 +1472,6 @@ strong {
   font-size: 0.78rem;
 }
 
-/* 10) 모달 · 토스트 ------------------------------------------------------ */
 .modal {
   position: fixed;
   inset: 0;
@@ -1951,12 +1858,12 @@ strong {
     width: 264px;
   }
 
-  .form-grid {
+  .crit-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .crit-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .pledge-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .hero-main {
@@ -1992,11 +1899,6 @@ strong {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     align-items: start;
     gap: 26px;
-  }
-
-  .principle-grid {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 22px;
   }
 
   .rotation-grid {

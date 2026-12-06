@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-06-3" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-06-4" />
 
   <script type="application/ld+json">
   {
@@ -115,7 +115,7 @@
         <a href="#neighbors">이웃 둘러보기</a>
         <a href="#criteria">선정 기준 공개</a>
         <a href="#simulator">셀프 점검</a>
-        <a href="#principle">1인 운영 원칙·제보</a>
+        <a href="#principle">1인 운영 원칙</a>
       </nav>
 
       <div class="header-actions">
@@ -295,87 +295,53 @@
       </div>
     </section>
 
-    <!-- 섹션 4: 1인 운영 원칙 & 제보 -->
+    <!-- 섹션 4: 1인 운영 원칙 -->
     <section id="principle" class="wrap section" aria-labelledby="principleTitle">
-      <div class="principle-grid">
-        <div class="panel">
-          <span class="eyebrow">
-            <svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg> 지속 가능한 운영 약속
-          </span>
-          <h2 class="section-title" id="principleTitle" style="margin-top:10px">개인이 지킬 수 있는 선만 약속합니다</h2>
-          <ul class="check-list">
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
-              <span><strong>온라인 공개 범위 한정:</strong> 현장 방문, 비공개 인터뷰, 사적 뒷조사는 하지 않습니다. 공식 인증 명단·공시 자료·언론 보도 등 온라인으로 누구나 재확인할 수 있는 사실만 다룹니다.</span>
-            </li>
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
-              <span><strong>무리하지 않는 순환 속도:</strong> 기업 → 단체 → 사이트·앱 → 개인 방송인을 한 번에 다 채우지 않고, 1주에 한 분야씩 천천히 순환하며 정확도를 유지합니다.</span>
-            </li>
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
-              <span><strong>확인일과 출처 명시:</strong> 모든 소개 글에는 최종 온라인 확인일과 근거 링크를 남겨, 시간이 지나 기준이 달라져도 바로 알 수 있게 합니다.</span>
-            </li>
-          </ul>
-        </div>
+      <div class="panel principle-panel">
+        <span class="eyebrow">
+          <svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg> 지속 가능한 운영 약속
+        </span>
+        <h2 class="section-title" id="principleTitle" style="margin-top:10px">개인이 지킬 수 있는 선만 약속합니다</h2>
+        <p class="section-desc">
+          1인 운영자가 감당할 수 있는 범위를 먼저 정하고, 그 안에서만 검증합니다.
+          넓게 시작해 흐트러지는 대신, 좁고 느리게 오래 갑니다.
+        </p>
 
-        <div class="panel">
-          <h2 class="section-title">온라인 근거와 함께 이웃 제보하기</h2>
-          <p class="section-desc">
-            1인 운영자가 빠르게 사실 여부를 확인할 수 있도록 <strong>온라인 확인 주소(URL)</strong>를 꼭 함께 남겨주세요.
-          </p>
+        <ul class="pledge-grid">
+          <li class="pledge">
+            <span class="pledge__icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+            <h3 class="pledge__title">온라인 공개 범위 한정</h3>
+            <p class="pledge__desc">
+              현장 방문, 비공개 인터뷰, 사적 뒷조사는 하지 않습니다. 공식 인증 명단·공시 자료·언론 보도 등
+              <strong>온라인으로 누구나 재확인할 수 있는 사실</strong>만 다룹니다.
+            </p>
+          </li>
+          <li class="pledge">
+            <span class="pledge__icon"><svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg></span>
+            <h3 class="pledge__title">무리하지 않는 순환 속도</h3>
+            <p class="pledge__desc">
+              기업 → 단체 → 사이트·앱 → 개인 방송인을 한 번에 다 채우지 않고,
+              <strong>1주에 한 분야씩</strong> 천천히 순환하며 정확도를 유지합니다.
+            </p>
+          </li>
+          <li class="pledge">
+            <span class="pledge__icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg></span>
+            <h3 class="pledge__title">확인일과 출처 명시</h3>
+            <p class="pledge__desc">
+              모든 소개 글에는 <strong>최종 온라인 확인일과 근거 링크</strong>를 남겨,
+              시간이 지나 기준이 달라져도 바로 알 수 있게 합니다.
+            </p>
+          </li>
+        </ul>
 
-          <form id="nominationForm" class="form-grid" novalidate>
-            <div class="field">
-              <label for="nomCategory">분야</label>
-              <select id="nomCategory" name="category">
-                <option value="기업">① 기업</option>
-                <option value="단체">② 단체</option>
-                <option value="사이트·앱">③ 사이트·앱</option>
-                <option value="개인 방송인">④ 개인 방송인</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="nomName">이름 / 채널명</label>
-              <input id="nomName" name="name" type="text" required placeholder="예: ○○사회적협동조합" />
-            </div>
-            <div class="field field--wide">
-              <label for="nomUrl">온라인 확인 근거 URL <span class="hint">(필수)</span></label>
-              <input id="nomUrl" name="url" type="url" required placeholder="https:// (인증 목록, 공시 페이지, 수상 기사 등)" />
-            </div>
-            <div class="field field--wide">
-              <label for="nomReason">추천 이유 <span class="hint">(전 연령에게 좋은 점)</span></label>
-              <textarea id="nomReason" name="reason" rows="2" required
-                placeholder="어떤 공익적 활동이나 투명한 운영이 인상 깊었는지 간단히 적어주세요."></textarea>
-            </div>
-            <div class="field--wide form-foot">
-              <span class="form-note">제보 내역은 이 브라우저에만 저장됩니다. 아래 버튼으로 JSON을 복사해 보내 주세요.</span>
-              <button type="submit" class="btn btn--dark">
-                <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg> 제보 등록하기
-              </button>
-            </div>
-          </form>
-
-          <div id="userNominationsBox" class="nom-box" hidden>
-            <div class="nom-box__head">
-              <h3 class="nom-box__title">방금 내가 제보한 후보 <span id="nomCount" class="count-pill">0</span></h3>
-              <div class="detail-foot__actions">
-                <button id="copyNominationsBtn" type="button" class="btn btn--ghost btn--sm">
-                  <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg> JSON 복사
-                </button>
-                <button id="downloadNominationsBtn" type="button" class="btn btn--ghost btn--sm">
-                  <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> 내려받기
-                </button>
-                <a id="issueNominationsLink" class="btn btn--ghost btn--sm" href="#" target="_blank" rel="noopener noreferrer">
-                  <svg class="icon" aria-hidden="true"><use href="#i-external-link"></use></svg> GitHub 이슈로 보내기
-                </a>
-              </div>
-            </div>
-            <div id="userNominationsList" class="nom-list"></div>
-          </div>
-        </div>
+        <p class="pledge-foot">
+          사실과 다른 내용을 발견하셨다면
+          <a href="https://github.com/Oh12333/trend-magazine/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>로
+          알려주세요. 근거 링크가 있으면 바로 확인해 정정합니다.
+        </p>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
@@ -387,7 +353,6 @@
       </div>
       <div class="footer-links">
         <a href="#criteria">선정 기준</a>
-        <a href="#principle">제보하기</a>
         <a href="https://github.com/Oh12333/trend-magazine" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="#top">맨 위로</a>
       </div>
@@ -444,6 +409,6 @@
     <span id="toastMsg"></span>
   </div>
 
-  <script src="assets/js/app.js?v=2026-12-06-3" defer></script>
+  <script src="assets/js/app.js?v=2026-12-06-4" defer></script>
 </body>
 </html>

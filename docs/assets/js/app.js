@@ -1,7 +1,7 @@
 /* ==========================================================================
    빛나는 이웃 — app.js
    데이터(data/*.json)를 읽어 화면을 그리고, 브라우저 저장소에 스탬프·관심 이웃·
-   응원·제보를 남깁니다. 빌드 도구 없이 동작하는 바닐라 JS 한 파일입니다.
+   응원을 남깁니다. 빌드 도구 없이 동작하는 바닐라 JS 한 파일입니다.
    ========================================================================== */
 (function () {
   'use strict';
@@ -24,7 +24,6 @@
     bookmarks: [],
     cheers: {},
     stamps: {},
-    userNominations: [],
     tipIndex: 0
   };
 
@@ -122,7 +121,6 @@
       state.bookmarks = Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [];
       state.cheers = (parsed.cheers && typeof parsed.cheers === 'object') ? parsed.cheers : {};
       state.stamps = (parsed.stamps && typeof parsed.stamps === 'object') ? parsed.stamps : {};
-      state.userNominations = Array.isArray(parsed.userNominations) ? parsed.userNominations : [];
     } catch (e) {
       /* 시크릿 모드 등 저장소를 쓸 수 없으면 메모리 상태로만 동작합니다. */
     }
@@ -133,8 +131,7 @@
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         bookmarks: state.bookmarks,
         cheers: state.cheers,
-        stamps: state.stamps,
-        userNominations: state.userNominations
+        stamps: state.stamps
       }));
     } catch (e) {
       /* 저장 실패는 조용히 무시합니다. */
@@ -402,7 +399,7 @@
       verdict.textContent = '결격 사유가 확인되어 빛나는 이웃 소개 기준에 맞지 않습니다. (투명성 원칙에 따라 제외)';
       verdict.classList.add('is-danger');
     } else if (items.length && passed === items.length) {
-      verdict.textContent = '모든 온라인 확인 항목을 통과했습니다! 아래 제보 폼에 근거 URL과 함께 추천해 주세요.';
+      verdict.textContent = '모든 온라인 확인 항목을 통과했습니다. 공개 자료로 확인 가능한 후보입니다.';
       verdict.classList.add('is-good');
     } else if (passed >= 3) {
       verdict.textContent = '유망한 후보입니다. 나머지 온라인 공개 자료도 확인되면 소개할 수 있습니다.';
@@ -539,7 +536,7 @@
     var list = $('#savedList');
     var saved = DATA.neighbors.filter(function (n) { return state.bookmarks.indexOf(n.id) !== -1; });
     if (!saved.length) {
-      list.innerHTML = '<p class="nom-empty">아직 담은 관심 이웃이 없습니다. 카드의 북마크 아이콘을 눌러 저장해 보세요.</p>';
+      list.innerHTML = '<p class="empty-note">아직 담은 관심 이웃이 없습니다. 카드의 북마크 아이콘을 눌러 저장해 보세요.</p>';
     } else {
       list.innerHTML = saved.map(function (item) {
         return '<div class="saved-item">' +
@@ -556,53 +553,6 @@
       }).join('');
     }
     openModal($('#savedModal'));
-  }
-
-  /* ------------------------------------------------------------ 제보 */
-
-  function nominationPayload() {
-    return {
-      site: '빛나는 이웃',
-      exportedAt: new Date().toISOString(),
-      count: state.userNominations.length,
-      nominations: state.userNominations
-    };
-  }
-
-  function issueUrl() {
-    var conf = (DATA.site && DATA.site.nomination) || {};
-    var repo = conf.issueRepo || 'Oh12333/trend-magazine';
-    var title = '[제보] 빛나는 이웃 후보 ' + state.userNominations.length + '건';
-    var body = '아래는 빛나는 이웃 사이트의 제보 폼에서 내보낸 내용입니다.\n\n```json\n' +
-      JSON.stringify(nominationPayload(), null, 2) + '\n```\n';
-    var url = 'https://github.com/' + repo + '/issues/new?title=' + encodeURIComponent(title) +
-      '&body=' + encodeURIComponent(body);
-    if (conf.issueLabels) url += '&labels=' + encodeURIComponent(conf.issueLabels);
-    return url;
-  }
-
-  function renderNominations() {
-    var box = $('#userNominationsBox');
-    var list = $('#userNominationsList');
-    var countEl = $('#nomCount');
-    var issueLink = $('#issueNominationsLink');
-    if (!box || !list) return;
-
-    var has = state.userNominations.length > 0;
-    box.hidden = !has;
-    if (countEl) countEl.textContent = String(state.userNominations.length);
-    if (issueLink) {
-      issueLink.href = has ? issueUrl() : '#';
-      issueLink.setAttribute('aria-disabled', has ? 'false' : 'true');
-    }
-    if (!has) return;
-
-    list.innerHTML = state.userNominations.map(function (n) {
-      return '<div class="nom-item">' +
-        '<span><span class="nom-item__cat">[' + esc(n.category) + ']</span> <strong>' + esc(n.name) + '</strong> — ' + esc(n.reason) + '</span>' +
-        '<a class="nom-item__url" href="' + esc(n.url) + '" target="_blank" rel="noopener noreferrer">근거 링크 ↗</a>' +
-        '</div>';
-    }).join('');
   }
 
   /* --------------------------------------------------- 이벤트 바인딩 */
@@ -728,61 +678,6 @@
         state.simDisqualified = false;
         if (disqCheck) disqCheck.checked = false;
         renderSimulator();
-      });
-    }
-
-    /* 제보 폼 */
-    var form = $('#nominationForm');
-    if (form) {
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        if (!form.checkValidity()) {
-          form.reportValidity();
-          return;
-        }
-        var conf = (DATA.site && DATA.site.nomination) || {};
-        var payload = {
-          id: 'nom_' + Date.now().toString(36),
-          category: $('#nomCategory').value,
-          name: $('#nomName').value.trim(),
-          url: $('#nomUrl').value.trim(),
-          reason: $('#nomReason').value.trim(),
-          submittedAt: new Date().toISOString()
-        };
-        state.userNominations.unshift(payload);
-        if (state.userNominations.length > (conf.maxLocal || 50)) {
-          state.userNominations = state.userNominations.slice(0, conf.maxLocal || 50);
-        }
-        saveState();
-        renderNominations();
-        form.reset();
-        toast('온라인 근거와 함께 후보 제보가 등록되었습니다!');
-      });
-    }
-
-    var copyBtn = $('#copyNominationsBtn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function () {
-        copyText(JSON.stringify(nominationPayload(), null, 2)).then(function (ok) {
-          toast(ok === false ? '복사에 실패했습니다. 내려받기를 이용해 주세요.' : '제보 JSON을 클립보드에 복사했습니다.');
-        });
-      });
-    }
-
-    var downloadBtn = $('#downloadNominationsBtn');
-    if (downloadBtn) {
-      downloadBtn.addEventListener('click', function () {
-        var blob = new Blob([JSON.stringify(nominationPayload(), null, 2)], { type: 'application/json' });
-        var url = URL.createObjectURL(blob);
-        var a = document.createElement('a');
-        var stamp = new Date().toISOString().slice(0, 10);
-        a.href = url;
-        a.download = 'shining-neighbor-nominations-' + stamp + '.json';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-        toast('제보 JSON 파일을 내려받았습니다.');
       });
     }
 
@@ -918,7 +813,6 @@
       renderNeighbors();
       renderCriteria();
       renderSimulator();
-      renderNominations();
       document.documentElement.dataset.snReady = 'true';
     }).catch(function (err) {
       renderDataError(err);
