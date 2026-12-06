@@ -1,6 +1,7 @@
 // 분야별 1차 자동 조사 — 순수 함수 모음 (네트워크는 scripts/investigate.mjs 가 담당)
 import { keywordHits, INNOCENT_COMPOUNDS, decodeEntities, stripTags, findFlags } from './html.mjs';
 import { diffDays } from './util.mjs';
+import { RESOLVE_SOURCE_LABEL as RESOLUTION_SOURCE_LABEL } from './resolve-url.mjs';
 
 export const CATEGORIES = ['기업', '단체', '사이트·앱', '방송·콘텐츠', '인물'];
 
@@ -230,7 +231,7 @@ export function hintFlags(text = '') {
  * @param {object} candidate
  * @param {object} evidence {official, news, asOf, windowDays}
  */
-export function buildInvestigation(candidate, { official, news, asOf, windowDays = 90, sharedUrlCount = 0 } = {}) {
+export function buildInvestigation(candidate, { official, news, asOf, windowDays = 90, sharedUrlCount = 0, resolution = null } = {}) {
   const officialOk = Boolean(official && official.ok && /html|xml|text/i.test(official.contentType || 'html'));
   const html = officialOk ? (official.text || '') : '';
   const body = html ? stripTags(html).slice(0, 80000) : '';
@@ -265,6 +266,11 @@ export function buildInvestigation(candidate, { official, news, asOf, windowDays
   if (official && official.ok === false) memoBits.push(`공식 URL 확인 실패(${official.error || `HTTP ${official.status}`}) — 사람이 직접 확인`);
   else if (officialOk) memoBits.push(`공식 페이지 HTTP ${official.status}${official.title ? ` 「${String(official.title).slice(0, 60)}」` : ''}`);
   if (thin) memoBits.push('공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인');
+  if (resolution?.url) {
+    memoBits.push(`공식 주소 자동 해석(${RESOLUTION_SOURCE_LABEL[resolution.source] || resolution.source})로 찾음: ${resolution.from ? `${resolution.from} → ` : ''}${resolution.url}`);
+  } else if (resolution?.attempted) {
+    memoBits.push(`공식 주소 자동 해석 실패: ${resolution.error || '이유 미상'}`);
+  }
   if (sharedUrlCount > 1) memoBits.push(`공식 주소가 후보 ${sharedUrlCount}곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인`);
   if (news?.error) memoBits.push(`뉴스 조회 실패: ${news.error}`);
   if (risk.riskNewsCount > 0) memoBits.push(`위험 키워드 기사 ${risk.riskNewsCount}건 — 제목 직접 확인`);
@@ -335,7 +341,7 @@ export function categorySummary(candidates) {
 }
 
 /** 보고서 본문 */
-export function buildReport({ results, asOf, category, limit, totals, windowDays = 90 }) {
+export function buildReport({ results, asOf, category, limit, totals, windowDays = 90, urlResolution = null }) {
   const clean = results.filter((r) => r.status === 'clean');
   const promising = results.filter((r) => r.status === 'promising');
   const flagged = results.filter((r) => r.status === 'flagged');
@@ -352,6 +358,7 @@ export function buildReport({ results, asOf, category, limit, totals, windowDays
       flagged: flagged.length,
       ...totals,
     },
+    urlResolution: urlResolution || null,
     clean: clean.map((r) => r.id),
     promising: promising.map((r) => r.id),
     flagged: flagged.map((r) => r.id),
@@ -363,6 +370,17 @@ function mdCell(v) {
   return String(v ?? '').replace(/\|/g, '/').replace(/\s+/g, ' ').trim();
 }
 
+/** 보고서 머리의 공식 주소 해석 요약 한 줄 */
+function resolutionLine(summary) {
+  if (!summary) return [];
+  const bySource = Object.entries(summary.bySource || {})
+    .filter(([, n]) => n > 0)
+    .map(([k, n]) => `${RESOLUTION_SOURCE_LABEL[k] || k} ${n}`)
+    .join(' · ');
+  const head = summary.resolved > 0 ? `새로 찾음 **${summary.resolved}곳**${bySource ? ` (${bySource})` : ''}` : '새로 찾은 곳 없음';
+  return [`- 공식 주소 자동 해석: ${head} · 시도 ${summary.attempted} · 실패 ${summary.failed} · 건너뜀 ${summary.skipped}`];
+}
+
 export function renderReportMarkdown(report) {
   const { totals, results } = report;
   const lines = [
@@ -370,6 +388,7 @@ export function renderReportMarkdown(report) {
     '',
     `- 조사한 후보: **${totals.investigated}곳** · 정리됨 ${totals.clean} · 유망 ${totals.promising} · 확인 필요 ${totals.flagged}`,
     `- 뉴스 조회 구간: 최근 ${report.windowDays}일 (Google 뉴스 RSS${results.some((r) => r.news?.source === 'naver') ? '·네이버 뉴스 API' : ''})`,
+    ...resolutionLine(report.urlResolution),
     '- 이 보고서는 **1차 초안**입니다. 위험 키워드 적중과 "최근 활동"은 사람이 원문을 열어 확인해야 합니다.',
     '- 자동 조사는 `recentActivity`·`ageRating`·`basicConditions` 를 덮어쓰지 않습니다(`--apply` 로만 반영).',
     '',
@@ -409,6 +428,18 @@ export function renderReportMarkdown(report) {
     lines.push(`## 최근 ${report.windowDays}일 뉴스가 없는 후보 (${noNews.length}곳)`, '');
     lines.push(noNews.map((r) => `- ${r.name}`).join('\n'), '');
     lines.push('> 뉴스가 없다고 활동이 없는 것은 아닙니다. 공식 공지·SNS·유튜브를 사람이 확인하세요.', '');
+  }
+
+  const resolvedNow = results.filter((r) => r.urlResolution?.url);
+  if (resolvedNow.length) {
+    lines.push(`## 공식 주소를 새로 찾은 후보 (${resolvedNow.length}곳)`, '');
+    lines.push('| 후보 | 분야 | 이전 주소 | 새 주소 | 찾은 곳 | 확인 |');
+    lines.push('|---|---|---|---|---|---|');
+    for (const r of resolvedNow) {
+      const res = r.urlResolution;
+      lines.push(`| ${mdCell(r.name)} | ${mdCell(r.category)} | ${mdCell(res.from || '(없음)')} | ${res.url} | ${RESOLUTION_SOURCE_LABEL[res.source] || res.source} | HTTP ${res.verify?.status ?? '-'} |`);
+    }
+    lines.push('');
   }
 
   lines.push('## 후보별 전체 결과', '');

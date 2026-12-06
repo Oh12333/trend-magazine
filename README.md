@@ -17,7 +17,7 @@
 
 ```bash
 node -v   # v22.x
-npm test  # 108개 테스트
+npm test  # 137개 테스트
 ```
 
 ---
@@ -49,7 +49,7 @@ npm test  # 108개 테스트
 │  ├─ generate-post.mjs       # Section 9 게시물 생성
 │  ├─ recheck.mjs             # 분기 재점검
 │  ├─ import-csv.mjs          # 수동 수집(공식 명단 CSV) 가져오기
-│  └─ lib/                    # 점수·판정·회전·링크·시트 등 순수 모듈
+│  └─ lib/                    # 점수·판정·회전·링크·시트·공식 주소 해석 등 순수 모듈
 ├─ tests/                     # node --test 단위 테스트
 ├─ workflows/                 # GitHub Actions 초안 (아래 7장 참고)
 └─ AUDIT-AND-SOURCES.md       # 공식 주소 19곳 검증 결과와 방법론 점검 보고서
@@ -81,7 +81,7 @@ npm run export-sheet        # 시트로 넘겨 점수·판정 확인
 |---|---|---|
 | `npm run collect` | `sources.json` 중 이번 달 수집 대상에서 후보를 모은다. 이미 소개한 대상은 건너뛴다. | `--dry-run`, `--limit 5`, `--source id1,id2`, `--category 기업` |
 | `npm run screen` | 후보의 공식 URL 응답·제목을 확인하고, 결격 키워드(종교·확률형·유해 등)를 표시하며, 뉴스·공시 확인 링크를 만든다. | `--limit 10`, `--dry-run` |
-| `npm run investigate` | **한 분야만** 골라 1차 자동 조사한다. 공식 페이지 생존·최근 연도 신호, 최근 90일 뉴스 건수와 결격 위험 키워드 적중, 투명성 표기(공시·결산·ESG 등)를 후보의 `investigation` 에 쌓는다. | `--category 기업`, `--limit 10`, `--all`, `--dry-run`, `--force`, `--apply` |
+| `npm run investigate` | **한 분야만** 골라 1차 자동 조사한다. 공식 페이지 생존·최근 연도 신호, 최근 90일 뉴스 건수와 결격 위험 키워드 적중, 투명성 표기(공시·결산·ESG 등)를 후보의 `investigation` 에 쌓는다. 공식 주소가 비었거나 목록 주소면 공식 창구에서 개별 홈페이지를 찾아 HTTP 200 을 확인한 뒤 채택한다. | `--category 기업`, `--limit 10`, `--all`, `--dry-run`, `--force`, `--apply`, `--no-resolve-urls`, `--resolve-urls` |
 | `npm run export-sheet` | CSV(UTF-8 BOM)와 XLSX(수식 포함, 탭 8개)를 만든다. | `--csv` (CSV만), `--out 경로` |
 | `npm run pick` | 그 주 금요일의 순환 분야에서 `후보` 판정 최고 점수를 고른다. 비면 다음 분야로 넘어간다. | `--date 2026-12-11`, `--category 단체`, `--today` |
 | `npm run post` | 게시물 Markdown·JSON을 만든다. 크로스 체크가 다 차면 `ready`, 아니면 `draft`. | `--date`, `--crosscheck 파일`, `--publish`, `--dry-run` |
@@ -98,6 +98,7 @@ npm run export-sheet        # 시트로 넘겨 점수·판정 확인
 npm run investigate -- --category 단체 --limit 30
 npm run investigate -- --category 단체 --limit 5 --dry-run   # 파일 안 쓰고 결과만
 npm run investigate -- --all --limit 100                     # 분야 구분 없이
+npm run investigate -- --category 단체 --limit 10 --no-resolve-urls   # 주소 해석 없이
 ```
 
 후보 1곳마다 세 가지를 확인합니다.
@@ -113,14 +114,37 @@ npm run investigate -- --all --limit 100                     # 분야 구분 없
 - **사람이 채운 값을 덮어쓰지 않습니다.** `recentActivity`·`ageRating`·`basicConditions` 는 그대로 두고, 결과는 `investigation` 객체에만 쌓습니다.
   조사에서 최근 활동 근거가 확인된 후보를 실제로 `recentActivity: true` 로 반영하려면 `--apply` 를 줍니다.
 - **근거가 없으면 `false` 로 단정하지 않습니다.** 최근 활동 초안은 근거가 있을 때만 `Y`, 없으면 `미확인`(`null`)입니다.
-- **URL 을 만들지 않습니다.** `officialUrl` 이 없거나 목록 페이지면 실패·공유 사실을 그대로 적고, 사람에게 넘깁니다.
+- **공식 주소는 확인된 것만 채택합니다.** 아래 “공식 주소 자동 해석” 참고. 해석하지 못하면 목록 주소·실패 사실을 그대로 적고 사람에게 넘깁니다(`--no-resolve-urls` 로 해석 자체를 끌 수 있음).
 - `--force` 는 이미 조사한 후보를 다시 조사합니다. 아직 조사 안 한 후보가 먼저 돌기 때문에 `--limit 10` 씩 여러 번 돌리면 분야를 끝까지 훑습니다.
 - 위험 키워드는 오탐 낱말을 거릅니다(`경기소방`·`자기소개` 속의 '기소', `사기 진작`·`사기 충전` 속의 '사기' 등). 그래도 걸린 기사는 `data/investigate-report.md` 에 제목·링크로 남기고 사람이 엽니다.
 
 결과는 `data/investigate-report.json` 과 `data/investigate-report.md` 에 정리됨·유망·확인 필요로 나눠 쌓입니다(같은 후보는 최신 결과로 교체, 분야별 실행 기록 누적).
 시트에서는 `1차 조사일`·`최근 활동(초안)`·`위험 뉴스 건수`·`투명성 힌트`·`조사 메모` 열과 `전체 요약` 탭으로 보입니다.
 
-> 알아 둘 점: 지금 명단 상당수(단체 120곳·기업 113곳 등)의 `officialUrl` 이 **수상 명단 페이지**를 가리킵니다. 이 경우 도구는 그 목록 페이지가 살아 있는지만 확인하고, 개별 기관 사이트가 아니라는 사실을 `조사 메모` 에 적습니다. 개별 사이트 주소를 알면 `candidates.json` 의 `officialUrl` 을 고쳐 주세요 — 그때부터 투명성·연도 신호가 의미를 갖습니다.
+> 알아 둘 점: 지금 명단 상당수(단체 120곳·기업 113곳 등)의 `officialUrl` 이 **수상 명단 페이지**를 가리킵니다. 개별 사이트가 확인된 곳은 이미 개별 주소로 바뀌어 있고, 나머지는 공식 주소 자동 해석이 시도됩니다. 해석되지 않은 곳은 `조사 메모` 에 `공식 주소가 후보 N곳이 함께 쓰는 목록 페이지` 또는 `공식 주소 자동 해석 실패: …` 로 남습니다. 개별 사이트 주소를 알면 `candidates.json` 의 `officialUrl` 을 고쳐 주세요 — 그때부터 투명성·연도 신호가 의미를 갖습니다.
+
+### 공식 주소 자동 해석 (`scripts/lib/resolve-url.mjs`)
+
+후보의 `officialUrl` 이 **비었거나**, **공용 목록 주소**이거나, **후보 두 곳 이상이 같은 주소를 쓰는데 아직 해석된 적이 없을 때** 개별 홈페이지를 찾아봅니다. `investigate` 를 돌리면 기본으로 켜지고, `--no-resolve-urls` 로 끄며 `--resolve-urls` 로 (주소가 멀쩡해도) 강제로 다시 찾습니다. `--dry-run` 은 찾아보기만 하고 `candidates.json` 은 바꾸지 않습니다.
+
+| 출처 | 찾는 곳 | 채택 조건 |
+|---|---|---|
+| `guidestar-star` | 가이드스타 검색 API → 법인 상세 API 의 `homepage` | 법인명 일치 + 홈페이지 HTTP 200 |
+| 기업 인증(`bcorp-kr`·`good-company-gg`·`social-enterprise`·`family-friendly`) | 사람인 기업정보 JSON-LD `sameAs` | 기업명 일치 + 홈페이지 HTTP 200 |
+| `gplay-best` | 구글 플레이 검색 → 앱 상세 `og:title` | 상세 페이지 앱 이름이 후보 이름과 **같을 것**(비슷한 다른 앱 배제) |
+
+공용 목록 주소로 보는 곳: `guidestar.or.kr/web/star/list`, `ffsb.kr`, `gg.go.kr`, `mois.go.kr`, `mohw.go.kr`, `kosaf.go.kr`, `sanghun.go.kr`, `korea.kr/briefing`, `blog.google`(플레이 수상 공지), `mpm.go.kr`, `v1365.or.kr/honor`.
+
+지키는 선:
+
+- **이름이 맞아야 합니다.** 법인 격자·괄호 별칭을 걷어낸 뒤 정확히 같거나, 짧은 쪽이 4글자 이상이면서 긴 이름의 75% 이상일 때만 채택합니다(`푸디스트` ↔ `사조푸디스트` 같은 계열사 혼동 방지).
+- **플레이는 한국어 이름으로 검색된 앱만 봅니다.** 영어 별칭만으로 찾으면 `Save.`·`E-Score` 처럼 철자가 같은 외국 앱이 걸리고, 상세 페이지 이름이 후보 이름과 같아도 채택하지 않습니다(가까운 후보만 실패 기록에 남김).
+- **HTTP 200(2xx·3xx) + HTML 만 채택합니다.** https 가 막히면 http 로 한 번 더 봅니다. 403(봇 차단)·죽은 도메인은 `조사 메모` 에 실패로 남기고 사람이 브라우저로 확인합니다.
+- **같은 호스트는 간격을 두고(rate limit), 동시 3곳까지만 요청합니다.**
+- 채택하면 `officialUrl`·`officialUrlSource`(guidestar·saramin·play-store)·`officialUrlCheckedAt` 을 남기고, **그 실행에서 바로 새 주소로** 공식 페이지 확인을 이어갑니다.
+- 이미 해석해 둔 주소(`officialUrlSource` 있음)는 같은 주소를 쓰는 후보가 있어도 다시 찾지 않습니다.
+
+결과는 보고서 첫머리에 `공식 주소 자동 해석: 새로 찾음 N곳 (가이드스타 a · 사람인 b) · 시도 X · 실패 Y` 로, 아래에 `## 공식 주소를 새로 찾은 후보` 표로 남습니다. 실패는 `lastRun.urlResolution.failures`(`data/investigate-report.json`)에 이유와 함께 최대 20건 기록됩니다.
 
 ---
 
@@ -252,6 +276,7 @@ python3 scripts/verify-sheet.py data/candidates-sheet.xlsx
 |---|---|
 | `category` | `기업` · `단체` · `사이트·앱` · `방송·콘텐츠` · `인물` 중 하나(필수) |
 | `limit` | 이번에 조사할 최대 후보 수(기본 `30`) |
+| `resolve_urls` | 공식 주소 자동 해석 `켜기`/`끄기`(기본 켜기). 끄면 `--no-resolve-urls` 로 돕니다 |
 
 네이버 뉴스 API 를 쓰고 싶으면 저장소 Settings → Secrets 에 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` 을 넣습니다. 없으면 구글 뉴스 RSS 로 돌아갑니다.
 
@@ -272,6 +297,8 @@ python3 scripts/verify-sheet.py data/candidates-sheet.xlsx
   "name": "대상 이름",
   "category": "기업 | 단체 | 사이트·앱 | 방송·콘텐츠 | 인물",
   "officialUrl": "https://…",
+  "officialUrlSource": "guidestar | saramin | play-store",
+  "officialUrlCheckedAt": "2026-12-07",
   "sourceUrl": "https://…(수집해 온 명단의 링크)",
   "summary": "한 줄 설명(캡션형 출처에서 받은 경우)",
   "evidence": [

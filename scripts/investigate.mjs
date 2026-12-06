@@ -7,6 +7,8 @@
  *
  * 결과는 후보의 `investigation` 객체에만 쌓이고, 사람이 채운 recentActivity·ageRating·
  * basicConditions 는 `--apply` 를 줄 때만 recentActivity 에 반영한다.
+ * 공식 주소(officialUrl)가 비었거나 목록 주소면 출처별 공식 창구에서 개별 홈페이지를 찾아
+ * HTTP 200 을 확인한 뒤 그 실행부터 바로 쓴다(`--no-resolve-urls` 로 끔).
  */
 import { join } from 'node:path';
 import { readJson, writeJson, writeText, todayKST, parseArgs } from './lib/util.mjs';
@@ -17,6 +19,10 @@ import {
   parseRssItems, parseNaverItems, splitByWindow, buildInvestigation,
   selectTargets, buildReport, renderReportMarkdown,
 } from './lib/investigate.mjs';
+import {
+  resolutionNeed, resolveOfficialUrl, applyResolution, createPoliteFetch,
+  summarizeResolutions, sharedUrlCounts, RESOLVE_SOURCE_LABEL,
+} from './lib/resolve-url.mjs';
 
 const ROOT = process.cwd();
 const DEFAULT_LIMIT = 30;
@@ -24,6 +30,11 @@ const NEWS_WINDOW_DAYS = Number(process.env.INVESTIGATE_WINDOW_DAYS || 90);
 const OFFICIAL_TIMEOUT = 15000;
 const NEWS_TIMEOUT = 20000;
 const NEWS_GAP_MS = Number(process.env.INVESTIGATE_GAP_MS || 900);
+const RESOLVE_TIMEOUT = Number(process.env.INVESTIGATE_RESOLVE_TIMEOUT_MS || 15000);
+const RESOLVE_GAP_MS = Number(process.env.INVESTIGATE_RESOLVE_GAP_MS || 450);
+const RESOLVE_CONCURRENCY = Number(process.env.INVESTIGATE_RESOLVE_CONCURRENCY || 3);
+// 같은 사이트를 연달아 두드리지 않도록 호스트별 간격을 둔다.
+const RESOLVE_GAPS = { 'www.guidestar.or.kr': 500, 'www.saramin.co.kr': 900, 'play.google.com': 600 };
 
 function usage() {
   return [
@@ -37,7 +48,25 @@ function usage() {
     '  --force     이미 조사한 후보도 다시 조사',
     '  --apply     조사에서 최근 활동 근거가 확인된 후보의 recentActivity 를 Y 로 반영(사람이 확인한 뒤 쓰는 옵션)',
     '  --include-samples  [샘플] 후보까지 포함',
+    '  --resolve-urls     공식 주소가 멀쩡해도 다시 찾아본다',
+    '  --no-resolve-urls  공식 주소 자동 해석을 끈다 (기본: officialUrl 이 없거나 목록 주소일 때 해석)',
   ].join('\n');
+}
+
+/** 저장할 해석 결과만 추린다(페이지 본문은 빼고) */
+function compactResolution(r) {
+  if (!r) return null;
+  return {
+    attempted: Boolean(r.attempted),
+    reason: r.reason || '',
+    source: r.source || '',
+    from: r.from || '',
+    url: r.url || '',
+    error: r.error || '',
+    matchedName: r.matchedName || '',
+    verify: r.verify ? { ok: Boolean(r.verify.ok), status: r.verify.status || 0, finalUrl: r.verify.finalUrl || '', title: r.verify.title || '' } : null,
+    matchedApp: r.matchedApp || null,
+  };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -144,27 +173,64 @@ async function main() {
     return;
   }
 
-  const urlCounts = new Map();
-  for (const c of all_) {
-    if (!c.officialUrl) continue;
-    urlCounts.set(c.officialUrl, (urlCounts.get(c.officialUrl) || 0) + 1);
-  }
+  const dryRun = args['dry-run'] === true;
+  const resolveEnabled = args['no-resolve-urls'] !== true;
+  const resolveForce = args['resolve-urls'] === true;
+  const politeFetch = createPoliteFetch({ fetchImpl: globalThis.fetch, defaultGapMs: RESOLVE_GAP_MS, gaps: RESOLVE_GAPS });
+
+  const urlCounts = sharedUrlCounts(all_);
 
   const officialCache = new Map();
   const results = [];
   const touched = [];
+  const resolutionLog = [];
+  const resolutions = new Map();
 
+  // 1) 공식 주소 해석 — 빈 주소·목록 주소인 후보만. 호스트별 간격은 politeFetch 가 지킨다.
+  if (resolveEnabled) {
+    const queue = targets
+      .map((c) => ({ c, sharedBy: urlCounts.get(c.officialUrl || '') || 0 }))
+      .filter(({ c, sharedBy }) => resolveForce || resolutionNeed(c, { sharedBy }).needed);
+    if (queue.length) {
+      console.log(`[investigate] 공식 주소 해석 대상 ${queue.length}곳 (동시 ${RESOLVE_CONCURRENCY})`);
+      let cursor = 0;
+      const workers = Array.from({ length: Math.min(RESOLVE_CONCURRENCY, queue.length) }, async () => {
+        while (cursor < queue.length) {
+          const { c, sharedBy } = queue[cursor];
+          cursor += 1;
+          const resolution = await resolveOfficialUrl(c, { fetch: politeFetch, sharedBy, timeoutMs: RESOLVE_TIMEOUT, force: resolveForce });
+          resolutionLog.push({ ...resolution, id: c.id, name: c.name });
+          if (resolution.url && !dryRun && applyResolution(c, resolution, { asOf })) {
+            if (resolution.from) urlCounts.set(resolution.from, Math.max(0, (urlCounts.get(resolution.from) || 1) - 1));
+            urlCounts.set(resolution.url, (urlCounts.get(resolution.url) || 0) + 1);
+          }
+          resolutions.set(c.id, resolution);
+          console.log(`  ${resolution.url ? '↳' : '×'} ${c.name} — ${resolution.url
+            ? `${resolution.url} (${RESOLVE_SOURCE_LABEL[resolution.source] || resolution.source}, HTTP ${resolution.verify?.status ?? '-'})`
+            : resolution.error}`);
+        }
+      });
+      await Promise.all(workers);
+    }
+  }
+
+  // 2) 조사 — 해석한 주소를 바로 쓴다.
   for (const [i, c] of targets.entries()) {
     const label = `(${i + 1}/${targets.length}) ${c.name}`;
-    const url = c.officialUrl || '';
-    let official = officialCache.get(url);
+    const resolution = resolutions.get(c.id) || null;
+    // --dry-run 은 후보를 바꾸지 않으므로 해석 결과의 주소를 이 실행에서만 쓴다.
+    const url = resolution?.url || c.officialUrl || '';
+    const preloaded = resolution?.page || null;
+
+    const sharedNow = urlCounts.get(url) || 0;
+    let official = preloaded || officialCache.get(url);
     if (!official) {
       official = await fetchOfficial(url);
       if (url) officialCache.set(url, official);
     }
     const news = await fetchNews(c.name, { asOf });
     const investigation = buildInvestigation(c, {
-      official, news, asOf, windowDays: NEWS_WINDOW_DAYS, sharedUrlCount: urlCounts.get(url) || 0,
+      official, news, asOf, windowDays: NEWS_WINDOW_DAYS, sharedUrlCount: sharedNow, resolution,
     });
 
     console.log(`${label} → ${investigation.status} · 공식 ${investigation.official?.ok ? investigation.official.status : '실패'} · 뉴스 ${investigation.news.recentCount}건 · 위험 ${investigation.news.riskNewsCount}건`);
@@ -173,10 +239,11 @@ async function main() {
       name: c.name,
       category: c.category,
       officialUrl: url,
+      urlResolution: compactResolution(resolution),
       ...investigation,
     });
 
-    if (args['dry-run'] !== true) {
+    if (!dryRun) {
       c.investigation = investigation;
       if (args.apply === true && investigation.activityDraft === true) {
         c.recentActivity = true;
@@ -187,15 +254,17 @@ async function main() {
     if (i < targets.length - 1) await sleep(NEWS_GAP_MS);
   }
 
+  const urlResolution = summarizeResolutions(resolutionLog);
   const report = buildReport({
     results,
     asOf,
     category: all ? '전체' : category,
     limit,
     windowDays: NEWS_WINDOW_DAYS,
+    urlResolution,
   });
 
-  if (args['dry-run'] === true) {
+  if (dryRun) {
     console.log(renderReportMarkdown(report));
     console.log('[investigate] --dry-run — 파일을 쓰지 않았습니다.');
     return;
@@ -210,16 +279,27 @@ async function main() {
   const merged = new Map((prev?.results || []).map((r) => [r.id, r]));
   for (const r of results) merged.set(r.id, r);
   const mergedResults = [...merged.values()];
-  const runs = [...(prev?.runs || []), { at: asOf, category: all ? '전체' : category, investigated: results.length }].slice(-30);
+  const runs = [...(prev?.runs || []), {
+    at: asOf,
+    category: all ? '전체' : category,
+    investigated: results.length,
+    resolvedUrls: urlResolution.resolved,
+  }].slice(-30);
   const mergedReport = {
-    ...buildReport({ results: mergedResults, asOf, category: all ? '전체' : category, limit, windowDays: NEWS_WINDOW_DAYS }),
+    ...buildReport({ results: mergedResults, asOf, category: all ? '전체' : category, limit, windowDays: NEWS_WINDOW_DAYS, urlResolution }),
     totals: {
       investigated: mergedResults.length,
       clean: mergedResults.filter((r) => r.status === 'clean').length,
       promising: mergedResults.filter((r) => r.status === 'promising').length,
       flagged: mergedResults.filter((r) => r.status === 'flagged').length,
     },
-    lastRun: { at: asOf, category: all ? '전체' : category, investigated: results.length, ids: touched },
+    lastRun: {
+      at: asOf,
+      category: all ? '전체' : category,
+      investigated: results.length,
+      ids: touched,
+      urlResolution,
+    },
     runs,
   };
   await writeJson(reportPath, mergedReport);
@@ -245,6 +325,10 @@ async function main() {
 
   console.log(`\n[investigate] 저장 완료 — data/candidates.json, data/investigate-report.{json,md}`);
   console.log(`정리됨 ${report.totals.clean} · 유망 ${report.totals.promising} · 확인 필요 ${report.totals.flagged}`);
+  if (urlResolution.attempted || urlResolution.resolved) {
+    const bySource = Object.entries(urlResolution.bySource).map(([k, n]) => `${RESOLVE_SOURCE_LABEL[k] || k} ${n}`).join(' · ');
+    console.log(`공식 주소 새로 찾음 ${urlResolution.resolved}곳${bySource ? ` (${bySource})` : ''} · 시도 ${urlResolution.attempted} · 실패 ${urlResolution.failed}`);
+  }
 }
 
 main().catch((err) => { console.error('[investigate] 실패:', err.message); process.exit(1); });

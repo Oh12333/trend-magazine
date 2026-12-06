@@ -21,6 +21,14 @@ on:
         required: true
         default: '30'
         type: string
+      resolve_urls:
+        description: '공식 주소 자동 해석 (목록 주소·빈 주소를 개별 홈페이지로)'
+        required: true
+        default: '켜기'
+        type: choice
+        options:
+          - 켜기
+          - 끄기
 
 permissions:
   contents: write
@@ -42,7 +50,7 @@ jobs:
       - name: 테스트
         run: npm test
       - name: 1차 조사
-        run: node scripts/investigate.mjs --category "$CATEGORY" --limit "$LIMIT"
+        run: node scripts/investigate.mjs --category "$CATEGORY" --limit "$LIMIT" ${{ inputs.resolve_urls == '끄기' && '--no-resolve-urls' || '' }}
       - name: 시트 갱신
         run: npm run export-sheet
       - name: 결과 요약
