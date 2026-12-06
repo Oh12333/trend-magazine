@@ -9002,7 +9002,7 @@
       "id": "jtbc-<서울-자가에-대기업-다니는-김부장-이야기>-2026-12-06",
       "name": "JTBC <서울 자가에 대기업 다니는 김부장 이야기>",
       "category": "방송·콘텐츠",
-      "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791435",
+      "officialUrl": "https://tv.jtbc.co.kr/thedreamlifeofmrkim",
       "evidence": [
         {
           "sourceId": "broadcast-award",
@@ -9022,7 +9022,9 @@
       "disqualifyReason": "",
       "timely": false,
       "verifiedDate": "2026-12-06",
-      "memo": "2026 방송미디어통신위원회 방송대상 대상(드라마) · 2025년 방송작품 185편 응모, 총 15점 시상"
+      "memo": "2026 방송미디어통신위원회 방송대상 대상(드라마) · 2025년 방송작품 185편 응모, 총 15점 시상",
+      "officialUrlSource": "broadcaster",
+      "officialUrlCheckedAt": "2026-12-06"
     },
     {
       "id": "국악방송-tv-<배리어프리-다큐멘터리-나는-예술가>-2026-12-06",
@@ -9054,7 +9056,7 @@
       "id": "kbs-1tv-<다큐인사이트-인재전쟁-2부작>-2026-12-06",
       "name": "KBS 1TV <다큐인사이트 - 인재전쟁 2부작>",
       "category": "방송·콘텐츠",
-      "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791435",
+      "officialUrl": "https://program.kbs.co.kr/1tv/culture/docuinsight/pc/index.html",
       "evidence": [
         {
           "sourceId": "broadcast-award",
@@ -9074,7 +9076,9 @@
       "disqualifyReason": "",
       "timely": false,
       "verifiedDate": "2026-12-06",
-      "memo": "2026 방송미디어통신위원회 방송대상 우수상 · 사회문화발전 부문(다큐멘터리) · 2025년 방송작품 185편 응모, 총 15점 시상"
+      "memo": "2026 방송미디어통신위원회 방송대상 우수상 · 사회문화발전 부문(다큐멘터리) · 2025년 방송작품 185편 응모, 총 15점 시상",
+      "officialUrlSource": "broadcaster",
+      "officialUrlCheckedAt": "2026-12-06"
     },
     {
       "id": "ytn-fm-<100년의-인연-지금-만나러-갑니다>-2026-12-06",
