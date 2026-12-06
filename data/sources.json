@@ -27,7 +27,7 @@
       "url": "https://bcorporation.kr/BCorp-korea",
       "listUrl": "https://bcorporation.kr/BCorp-korea",
       "schedule": "always",
-      "strategy": { "kind": "html-links", "linkPattern": "BCorp|bcorp", "nameFrom": "anchorText", "maxItems": 200 },
+      "strategy": { "kind": "html-links", "linkPattern": "find-a-b-corp/company", "nameFrom": "caption", "maxItems": 200, "note": "갤러리 카드의 <div id=\"caption_N\"><h4>이름</h4><p>설명</p></div> 에서 이름만 취하고 설명은 summary로 둔다. 링크는 비콥 글로벌 기업 프로필(find-a-b-corp/company)만 고르므로 메뉴·인터뷰 카드가 섞이지 않는다." },
       "verified": { "checkedAt": "2026-12-06", "httpStatus": 200, "method": "curl" },
       "notes": "한국 비콥 디렉토리. 인증 유효기간(3~5년 재인증)은 개별 기업 페이지에서 확인. 화석연료·도박·담배·무기 등 매출 1% 초과 업종은 인증 자체에서 배제된다.",
       "religiousFilter": false

@@ -40,6 +40,61 @@ function absolutize(href, base) {
   try { return new URL(decodeEntities(href), base).href; } catch { return null; }
 }
 
+function firstHref(segment = '') {
+  const a = /<a\b([^>]*)>/i.exec(segment);
+  if (!a) return null;
+  const m = /href\s*=\s*["']([^"']+)["']/i.exec(a[1]);
+  return m ? m[1] : null;
+}
+
+function lastHref(segment = '') {
+  const all = [...segment.matchAll(/<a\b([^>]*)>/gi)];
+  for (let i = all.length - 1; i >= 0; i -= 1) {
+    const m = /href\s*=\s*["']([^"']+)["']/i.exec(all[i][1]);
+    if (m) return m[1];
+  }
+  return null;
+}
+
+/**
+ * 캡션 상자형 목록(예: 비랩 코리아 갤러리)을 뽑는다.
+ * `<div id="caption_123"><h4>이름</h4><p>설명</p></div>` 다음에 오는 `<a href>` 를 짝지어
+ * 이름은 제목(h4)만, 설명은 따로 돌려준다. 링크가 없거나 패턴에 맞지 않으면 버린다.
+ * @returns {{href:string, name:string, summary:string}[]}
+ */
+export function extractCaptionItems(html, baseUrl, { pattern, maxItems = 300 } = {}) {
+  const out = [];
+  const seen = new Set();
+  const re = /<div\b[^>]*\bid=["']caption_[^"']*["'][^>]*>([\s\S]*?)<\/div>/gi;
+  const ptn = pattern ? (pattern instanceof RegExp ? pattern : new RegExp(pattern, 'i')) : null;
+  let m;
+  while ((m = re.exec(html)) && out.length < maxItems) {
+    const inner = m[1];
+    const h4 = /<h4\b[^>]*>([\s\S]*?)<\/h4>/i.exec(inner);
+    const p = /<p\b[^>]*>([\s\S]*?)<\/p>/i.exec(inner);
+    const name = h4 ? stripTags(h4[1]).replace(/\s+/g, ' ').trim() : '';
+    const summary = p ? stripTags(p[1]).replace(/\s+/g, ' ').trim() : '';
+    if (!name) continue;
+    // 캡션 뒤쪽(다음 캡션 전까지)에서 링크를 찾고, 없으면 앞쪽 마지막 링크를 쓴다
+    let tail = html.slice(re.lastIndex, re.lastIndex + 4000);
+    const nextCaption = tail.search(/<div\b[^>]*\bid=["']caption_/i);
+    if (nextCaption >= 0) tail = tail.slice(0, nextCaption);
+    let raw = firstHref(tail);
+    if (!raw) {
+      const head = html.slice(Math.max(0, m.index - 4000), m.index);
+      raw = lastHref(head);
+    }
+    if (!raw) continue;
+    const href = absolutize(raw, baseUrl);
+    if (!href || href.startsWith('javascript:') || href.startsWith('mailto:')) continue;
+    if (ptn && !ptn.test(href) && !ptn.test(name)) continue;
+    if (seen.has(href)) continue;
+    seen.add(href);
+    out.push({ href, name, summary });
+  }
+  return out;
+}
+
 /**
  * <a> 태그를 뽑는다.
  * @param {string} html
@@ -96,12 +151,55 @@ export const KEYWORD_GROUPS = {
   },
 };
 
+/**
+ * 같은 글자열이 다른 낱말의 일부로 쓰인 경우(예: 접근성인증 → 성인, 정보통신부 → 신부).
+ * 이 낱말에 덮인 적중은 결격 키워드로 세지 않는다.
+ */
+export const INNOCENT_COMPOUNDS = {
+  '성인': ['접근성인증', '접근성 인증', '접근성인증마크', '성인지', '성인식', '재생성인'],
+  '신부': ['정보통신부', '과학기술정보통신부', '방송통신부', '방송미디어통신부', '통신부', '신부전'],
+  '정당': ['정당한', '정당성', '정당화', '정당방위', '부당정당'],
+  '교단': ['교단가', '교단색'],
+};
+
+function coveredBy(phrases, haystack, index, length) {
+  for (const phrase of phrases) {
+    const needle = String(phrase).toLowerCase();
+    if (!needle) continue;
+    let from = 0;
+    for (;;) {
+      const at = haystack.indexOf(needle, from);
+      if (at === -1) break;
+      if (at <= index && index + length <= at + needle.length) return true;
+      from = at + 1;
+    }
+  }
+  return false;
+}
+
+/** 키워드 하나의 실제 적중 여부(오탐 낱말에 덮인 곳은 제외) */
+export function keywordHits(word, haystack = '', innocent = INNOCENT_COMPOUNDS) {
+  const needle = String(word).toLowerCase();
+  if (!needle) return 0;
+  const guards = innocent[word] || innocent[needle] || [];
+  let count = 0;
+  const text = haystack.toLowerCase();
+  let from = 0;
+  for (;;) {
+    const at = text.indexOf(needle, from);
+    if (at === -1) break;
+    if (!coveredBy(guards, text, at, needle.length)) count += 1;
+    from = at + needle.length;
+  }
+  return count;
+}
+
 /** 텍스트에서 키워드 그룹별 적중을 찾는다. 적중어를 그대로 돌려주어 운영자가 판단하게 한다. */
 export function findFlags(text = '', groups = KEYWORD_GROUPS) {
-  const haystack = text.toLowerCase();
+  const haystack = String(text).toLowerCase();
   const flags = [];
   for (const [key, group] of Object.entries(groups)) {
-    const hits = group.words.filter((w) => haystack.includes(w.toLowerCase()));
+    const hits = group.words.filter((w) => keywordHits(w, haystack) > 0);
     if (hits.length) flags.push({ key, label: group.label, hits: [...new Set(hits)] });
   }
   return flags;

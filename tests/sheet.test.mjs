@@ -38,6 +38,32 @@ test('시트 행: 점수·판정·관문이 계산되어 있다', () => {
   assert.equal(row.recency, '유효 중');
 });
 
+test('시트 행: 자동 수집 근거(유효기간 없음)는 근거 시점이 \'기간 확인 필요\', 최신성 0', () => {
+  const auto = [{
+    name: '자동 수집 기업', category: '기업',
+    evidence: [{ sourceId: 'bcorp-kr', tier: 1, type: '인증', primary: true, status: 'valid', note: '자동 수집 2026-12-06' }],
+    consecutive: false, ageRating: null, recentActivity: null, basicConditions: null, disqualified: false,
+  }];
+  const [row] = sheetRows(auto, catalog, { asOf });
+  assert.equal(row.certScore, 50);
+  assert.equal(row.recencyScore, 0);
+  assert.equal(row.total, 50);
+  assert.equal(row.recency, '기간 확인 필요');
+
+  const csv = sheetCsv(auto, catalog, { asOf });
+  assert.match(csv, /기간 확인 필요/);
+  assert.match(buildCandidatesXlsx(auto, catalog, { asOf }).toString('utf8'), /기간 확인 필요/);
+});
+
+test('시트 행: 수집한 한 줄 설명(summary)이 따로 보인다', () => {
+  const [row] = sheetRows([{ ...sample[0], summary: '숲 조성 프로젝트 운영' }], catalog, { asOf });
+  assert.equal(row.summary, '숲 조성 프로젝트 운영');
+  const csv = sheetCsv([{ ...sample[0], summary: '숲 조성 프로젝트 운영' }], catalog, { asOf });
+  const rows = parseCsv(csv);
+  assert.equal(rows[0].at(-1), '한 줄 설명(수집)');
+  assert.equal(rows[1].at(-1), '숲 조성 프로젝트 운영');
+});
+
 test('시트 CSV: 헤더 순서와 이스케이프', () => {
   const csv = sheetCsv(sample, catalog, { asOf });
   const rows = parseCsv(csv);

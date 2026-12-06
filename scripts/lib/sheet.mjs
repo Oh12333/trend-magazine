@@ -23,15 +23,17 @@ export const COLUMNS = [
   { key: 'verifiedDate', header: '확인일', width: 12 },
   { key: 'sourceUrl', header: '출처', width: 46 },
   { key: 'memo', header: '메모', width: 40 },
+  { key: 'summary', header: '한 줄 설명(수집)', width: 34 },
 ];
 
-export const RECENCY_OPTIONS = ['유효 중', '1년 이내', '3년 이내', '만료·3년 넘음'];
+export const RECENCY_OPTIONS = ['유효 중', '1년 이내', '3년 이내', '기간 확인 필요', '만료·3년 넘음'];
 
 function yn(v) { return v === true ? 'Y' : 'N'; }
 function recencyLabel(score) {
   if (score.hasValidEvidence) {
     if (score.recencyScore === 30) return score.primary?.type === '인증' ? '유효 중' : '1년 이내';
     if (score.recencyScore === 15) return '3년 이내';
+    return '기간 확인 필요'; // 근거는 있지만 유효기간·수상일이 확인되지 않음
   }
   return '만료·3년 넘음';
 }
@@ -60,6 +62,7 @@ export function sheetRows(candidates, catalog, { asOf }) {
       verifiedDate: c.verifiedDate || '',
       sourceUrl: c.officialUrl || '',
       memo: c.memo || '',
+      summary: c.summary || '',
     };
   });
 }
@@ -243,7 +246,7 @@ export function buildCandidatesXlsx(candidates, catalog, { asOf } = {}) {
   rows.push([]);
   rows.push(['※ 입력 규칙', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']);
   rows.push(['1) 주 인증·수상은 기준표 시트의 이름을 그대로 선택(붙여넣기)하세요.', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']);
-  rows.push(['2) 근거 시점: 유효 중(인증) / 1년 이내(수상) / 3년 이내(수상) / 만료·3년 넘음', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']);
+  rows.push(['2) 근거 시점: 유효 중(인증, 유효기간 확인) / 1년 이내·3년 이내(수상일 확인) / 기간 확인 필요 / 만료·3년 넘음', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']);
   rows.push(['3) 판정 순서: 결격 → 15세 초과 → 유효 근거 없음 → 최근 활동 → 기본 조건 → 후보', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']);
   rows.push(['4) 점수는 내부 순위용이며 게시물에는 절대 쓰지 않습니다.', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']);
 

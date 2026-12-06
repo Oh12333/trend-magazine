@@ -95,3 +95,28 @@ test('인증과 수상이 함께 있으면 최신성은 30', () => {
   ]), catalog, { asOf });
   assert.equal(s.recencyScore, 30);
 });
+
+test('유효기간을 확인하지 못한 인증은 최신성 0 (자동 수집 근거)', () => {
+  const s = scoreCandidate(cand([{ sourceId: 'bcorp-kr', tier: 1, type: '인증', primary: true, status: 'valid' }]), catalog, { asOf });
+  assert.equal(s.hasValidEvidence, true); // 근거 자체는 유효
+  assert.equal(s.certScore, 50);
+  assert.equal(s.recencyScore, 0); // 날짜 없이 30을 주지 않는다
+  assert.equal(s.total, 50);
+  assert.equal(s.recencyLabel, '기간 확인 필요');
+});
+
+test('수상일을 확인하지 못한 수상도 최신성 0', () => {
+  const s = scoreCandidate(cand([{ sourceId: 'guidestar-star', tier: 1, type: '수상', primary: true, status: 'valid' }]), catalog, { asOf });
+  assert.equal(s.certScore, 50);
+  assert.equal(s.recencyScore, 0);
+  assert.equal(s.recencyLabel, '기간 확인 필요');
+});
+
+test('날짜 없는 근거 때문에 다른 유효 근거의 날짜 점수를 잃지는 않는다', () => {
+  const s = scoreCandidate(cand([
+    { sourceId: 'bcorp-kr', tier: 1, type: '인증', primary: true, status: 'valid' },
+    { sourceId: 'guidestar-star', tier: 1, type: '수상', primary: false, status: 'valid', awardedAt: '2026-05-29' },
+  ]), catalog, { asOf });
+  assert.equal(s.recencyScore, 30);
+  assert.equal(s.recencyLabel, '1년 이내 수상');
+});

@@ -52,12 +52,15 @@ export function scoreCandidate(candidate, catalog, { asOf = candidate.asOf } = {
   const rawCert = primaryPoints + extrasPoints + bonus;
   const certScore = primary ? Math.min(catalog.rules.certCap ?? 70, rawCert) : 0;
 
-  // 최신성: 유효 인증이 있으면 30, 수상이면 1년 이내 30 / 3년 이내 15
+  // 최신성: 실제 날짜가 확인된 근거에만 준다.
+  //  - 인증: 유효기간(expiresAt)이 확인되어야 '유효 중' 30
+  //  - 수상: 받은 날(awardedAt)이 확인되어야 1년 이내 30 / 3년 이내 15
+  //  - 자동 수집만 된 근거처럼 날짜가 없으면 0 (확인 전에 30을 주지 않는다)
   let recencyScore = 0;
   let recencyLabel = '해당 없음';
-  const validCert = valid.find((e) => e.type === '인증');
+  const validCert = valid.find((e) => e.type === '인증' && e.expiresAt);
   const awardWithin1y = valid.find((e) => e.type === '수상' && e.awardedAt && yearsBetween(e.awardedAt, asOf) <= 1);
-  const awardWithin3y = valid.find((e) => e.type === '수상');
+  const awardWithin3y = valid.find((e) => e.type === '수상' && e.awardedAt);
   if (primary && validCert) { recencyScore = catalog.rules.recency.validCertification; recencyLabel = '유효 중인 인증'; }
   else if (primary && awardWithin1y) { recencyScore = catalog.rules.recency.awardWithin1Year; recencyLabel = '1년 이내 수상'; }
   else if (primary && awardWithin3y) { recencyScore = catalog.rules.recency.awardWithin3Years; recencyLabel = '3년 이내 수상'; }

@@ -3,13 +3,15 @@
 import { join } from 'node:path';
 import { loadCatalog } from './lib/catalog.mjs';
 import { fetchPage } from './lib/http.mjs';
-import { extractAnchors, extractTitle } from './lib/html.mjs';
+import { extractAnchors, extractCaptionItems, extractTitle } from './lib/html.mjs';
 import { readJson, writeJson, writeText, todayKST, parseArgs, slugifyId } from './lib/util.mjs';
 import { findDuplicate } from './lib/normalize.mjs';
-import { dueNow, cleanLabel, looksLikeItem } from './lib/collect-utils.mjs';
+import { dueNow, cleanLabel, selectCollectItems } from './lib/collect-utils.mjs';
 
 const ROOT = process.cwd();
 const args = parseArgs();
+
+const EMPTY_WARNING = '수집 0건 — JS 렌더링 또는 구조 변경 의심';
 
 async function main() {
   const today = args.date || todayKST();
@@ -25,24 +27,27 @@ async function main() {
   const report = { generatedAt: new Date().toISOString(), asOf: today, sources: [], added: 0, merged: 0, skippedPublished: 0 };
 
   for (const source of targets) {
+    const strategy = source.strategy || {};
     const entry = {
       id: source.id,
       name: source.name,
       schedule: source.schedule,
-      strategy: source.strategy?.kind || 'manual',
-      url: source.strategy?.listUrl || source.listUrl || source.url,
+      strategy: strategy.kind || 'manual',
+      url: strategy.listUrl || source.listUrl || source.url,
       ok: false,
       status: 0,
       found: 0,
       added: 0,
       merged: 0,
       skipped: 0,
+      filtered: 0,
+      warning: '',
       notes: [],
     };
-    if (source.strategy?.kind !== 'html-links') {
+    if (strategy.kind !== 'html-links') {
       entry.ok = null;
       entry.status = '수동';
-      entry.notes.push(source.strategy?.reason || '수동 수집 대상');
+      entry.notes.push(strategy.reason || '수동 수집 대상');
       report.sources.push(entry);
       continue;
     }
@@ -56,17 +61,32 @@ async function main() {
     }
     const title = extractTitle(res.text);
     entry.pageTitle = title;
-    const maxItems = Math.min(Number(args.limit || source.strategy.maxItems || 30), 60);
-    const anchors = extractAnchors(res.text, res.finalUrl, { pattern: source.strategy.linkPattern, maxItems: maxItems * 3 })
-      .filter((a) => looksLikeItem(cleanLabel(a.label)))
-      .slice(0, maxItems);
-    entry.found = anchors.length;
+    const maxItems = Math.max(1, Math.min(Number(args.limit || strategy.maxItems || 30), 1000));
+    // 캡션 상자형 목록은 이름(h4)과 설명(p)을 나눠 받는다
+    const rawLinks = strategy.nameFrom === 'caption'
+      ? extractCaptionItems(res.text, res.finalUrl, { pattern: strategy.linkPattern, maxItems: 3000 })
+      : extractAnchors(res.text, res.finalUrl, { pattern: strategy.linkPattern, maxItems: 3000 });
+    // 메뉴·바로가기·로그인·약관 링크를 먼저 걷어낸 뒤 상한을 적용한다.
+    // 캡션 상자형은 구조에서 이름을 받으므로 '닷' 같은 한 글자 이름을 살린다.
+    const { items, filtered } = selectCollectItems(rawLinks, {
+      baseUrl: res.finalUrl,
+      maxItems,
+      minLabelLength: strategy.nameFrom === 'caption' ? 1 : 2,
+    });
+    entry.found = items.length;
+    entry.filtered = filtered;
+    if (filtered > 0) entry.notes.push(`메뉴·바로가기 링크 ${filtered}개 제외`);
+    if (!items.length) {
+      entry.warning = 'js_rendered_or_empty';
+      entry.notes.push(EMPTY_WARNING);
+    }
 
-    for (const a of anchors) {
-      const name = cleanLabel(a.label).replace(/\s*[-–]\s*$/, '');
+    for (const a of items) {
+      const name = cleanLabel(a.name || a.label).replace(/\s*[-–]\s*$/, '').trim();
       if (!name) continue;
-      if (findDuplicate(name, published)) { entry.skipped += 1; report.skippedPublished += 1; continue; }
-      const existing = findDuplicate(name, candidates);
+      const summary = cleanLabel(a.summary || '');
+      if (findDuplicate(name, published, { url: a.href })) { entry.skipped += 1; report.skippedPublished += 1; continue; }
+      const existing = findDuplicate(name, candidates, { url: a.href });
       if (existing) {
         const has = (existing.evidence || []).some((e) => e.sourceId === source.id);
         if (!has) {
@@ -85,6 +105,7 @@ async function main() {
         officialUrl: '',
         sourceUrl: a.href,
         sourceId: source.id,
+        summary,
         evidence: [{ sourceId: source.id, tier: source.tier, type: source.type, primary: true, status: 'valid', note: `자동 수집 ${today}` }],
         consecutive: false,
         ageRating: null,
@@ -112,10 +133,11 @@ async function main() {
     `# collect ${today}`,
     '',
     `- 확인한 출처: ${report.sources.length}곳 · 새 후보: ${report.added} · 기존 후보에 근거 추가: ${report.merged} · 이미 소개한 대상 건너뜀: ${report.skippedPublished}`,
+    `- 수집 0건 경고: ${report.sources.filter((s) => s.warning).length}곳`,
     '',
     '| 출처 | 방식 | 상태 | 찾음 | 추가 | 비고 |',
     '|---|---|---|---|---|---|',
-    ...report.sources.map((s) => `| ${s.id} | ${s.strategy} | ${s.ok ? s.status : (s.ok === null ? '수동' : (s.status || '실패'))} | ${s.found} | ${s.added} | ${s.notes.join(' ') || ''} |`),
+    ...report.sources.map((s) => `| ${s.id} | ${s.strategy} | ${s.ok ? s.status : (s.ok === null ? '수동' : (s.status || '실패'))} | ${s.found} | ${s.added} | ${[s.warning ? `⚠ ${s.warning}` : '', ...s.notes].filter(Boolean).join(' ') || ''} |`),
   ];
   await writeText(join(ROOT, 'data/collect-report.md'), `${lines.join('\n')}\n`);
   console.log(lines.join('\n'));

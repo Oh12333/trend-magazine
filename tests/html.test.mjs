@@ -44,6 +44,18 @@ test('깨끗한 소개글에는 플래그가 없다', () => {
   assert.deepEqual(findFlags('지역 아동에게 책을 나눠 주는 도서관 프로그램입니다.'), []);
 });
 
+test('결격 키워드 오탑: 접근성인증·정보통신부는 성인·신부로 보지 않는다', () => {
+  const nav = findFlags('과학기술정보통신부 지정 인증기관 — 웹접근성 품질인증(WA)');
+  assert.deepEqual(nav.map((f) => f.key), []);
+  assert.deepEqual(findFlags('웹사이트 접근성인증을 받았습니다.'), []);
+  assert.deepEqual(findFlags('정보통신부 장관 표창'), []);
+  // 낱말이 그대로 쓰인 경우는 그대로 잡는다
+  assert.ok(findFlags('성인 전용 콘텐츠').some((f) => f.key === 'adult'));
+  assert.ok(findFlags('문화재단을 운영하는 성당, 신부 인터뷰').some((f) => f.key === 'religion'));
+  assert.deepEqual(findFlags('정당한 절차를 거친 선정').map((f) => f.key), []);
+  assert.ok(findFlags('특정 정당의 선거 지원').some((f) => f.key === 'politics'));
+});
+
 test('수집 라벨 정리와 항목 판별', () => {
   assert.equal(cleanLabel('새글 2026년 9월 시상식 조회수 1,234'), '2026년 9월 시상식');
   assert.equal(looksLikeItem('더보기'), false);
