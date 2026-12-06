@@ -25,7 +25,7 @@ async function main() {
     const buf = buildCandidatesXlsx(candidates, catalog, { asOf: today });
     await writeFile(xlsxPath, buf);
   }
-  console.log(`내보냈습니다: ${csvPath}${xlsxPath ? `, ${xlsxPath}` : ''} (후보 ${candidates.length}곳)`);
+  console.log(`내보냈습니다: ${csvPath}${xlsxPath ? `, ${xlsxPath}` : ''} (후보 ${candidates.length}곳${xlsxPath ? ', 탭 8개' : ''})`);
 }
 
 main().catch((err) => { console.error('[export-sheet] 실패:', err.message); process.exit(1); });

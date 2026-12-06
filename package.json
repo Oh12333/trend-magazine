@@ -8,6 +8,7 @@
   "scripts": {
     "collect": "node scripts/collect.mjs",
     "screen": "node scripts/screen.mjs",
+    "investigate": "node scripts/investigate.mjs",
     "export-sheet": "node scripts/export-sheet.mjs",
     "pick": "node scripts/pick-weekly.mjs",
     "post": "node scripts/generate-post.mjs",

@@ -17,7 +17,7 @@
 
 ```bash
 node -v   # v22.x
-npm test  # 83개 테스트
+npm test  # 108개 테스트
 ```
 
 ---
@@ -36,12 +36,14 @@ npm test  # 83개 테스트
 │  ├─ crosscheck.example.json # 작성 예시
 │  ├─ collect-report.*        # 수집 결과
 │  ├─ screen-report.*         # 1차 스크리닝 결과 + 확인 링크
+│  ├─ investigate-report.*    # 분야별 1차 자동 조사 결과 (뉴스 위험·최근 활동 초안)
 │  ├─ pick.json               # 이번 주 선정 결과
 │  └─ recheck-YYYY-MM-DD.*    # 분기 재점검 결과
 ├─ posts/                     # 게시물 (YYYY-MM-DD.md / .json)
 ├─ scripts/
 │  ├─ collect.mjs             # 공식 명단에서 후보 수집
 │  ├─ screen.mjs              # URL 상태 + 결격 키워드 + 확인 링크
+│  ├─ investigate.mjs         # 분야 하나만 골라 1차 자동 조사(공식 페이지·뉴스·투명성)
 │  ├─ export-sheet.mjs        # CSV·XLSX 내보내기
 │  ├─ pick-weekly.mjs         # 그 주 분야에서 최고 점수 후보 선택
 │  ├─ generate-post.mjs       # Section 9 게시물 생성
@@ -79,7 +81,8 @@ npm run export-sheet        # 시트로 넘겨 점수·판정 확인
 |---|---|---|
 | `npm run collect` | `sources.json` 중 이번 달 수집 대상에서 후보를 모은다. 이미 소개한 대상은 건너뛴다. | `--dry-run`, `--limit 5`, `--source id1,id2`, `--category 기업` |
 | `npm run screen` | 후보의 공식 URL 응답·제목을 확인하고, 결격 키워드(종교·확률형·유해 등)를 표시하며, 뉴스·공시 확인 링크를 만든다. | `--limit 10`, `--dry-run` |
-| `npm run export-sheet` | CSV(UTF-8 BOM)와 XLSX(수식 포함)를 만든다. | `--csv` (CSV만), `--out 경로` |
+| `npm run investigate` | **한 분야만** 골라 1차 자동 조사한다. 공식 페이지 생존·최근 연도 신호, 최근 90일 뉴스 건수와 결격 위험 키워드 적중, 투명성 표기(공시·결산·ESG 등)를 후보의 `investigation` 에 쌓는다. | `--category 기업`, `--limit 10`, `--all`, `--dry-run`, `--force`, `--apply` |
+| `npm run export-sheet` | CSV(UTF-8 BOM)와 XLSX(수식 포함, 탭 8개)를 만든다. | `--csv` (CSV만), `--out 경로` |
 | `npm run pick` | 그 주 금요일의 순환 분야에서 `후보` 판정 최고 점수를 고른다. 비면 다음 분야로 넘어간다. | `--date 2026-12-11`, `--category 단체`, `--today` |
 | `npm run post` | 게시물 Markdown·JSON을 만든다. 크로스 체크가 다 차면 `ready`, 아니면 `draft`. | `--date`, `--crosscheck 파일`, `--publish`, `--dry-run` |
 | `npm run recheck` | 소개한 대상의 인증 만료·URL 상태를 점검하고 새 뉴스 링크를 만든다. | `--date`, `--dry-run` |
@@ -88,6 +91,36 @@ npm run export-sheet        # 시트로 넘겨 점수·판정 확인
 
 `--dry-run` 은 화면에만 보여 주고 파일을 바꾸지 않습니다.
 `npm run post -- --publish` 는 `ready` 게시물을 `published.json` 에 자동으로 기록해 다음 주에 다시 뽑히지 않게 합니다(초안에는 적용되지 않음).
+
+### 분야별 1차 자동 조사 (`investigate`) — 계획서 4장의 20~30분 조사를 기계가 절반쯤 해 둔다
+
+```bash
+npm run investigate -- --category 단체 --limit 30
+npm run investigate -- --category 단체 --limit 5 --dry-run   # 파일 안 쓰고 결과만
+npm run investigate -- --all --limit 100                     # 분야 구분 없이
+```
+
+후보 1곳마다 세 가지를 확인합니다.
+
+| 확인 | 내용 | 후보에 쌓이는 값 |
+|---|---|---|
+| 공식 페이지 | HTTP 상태·제목·최종 주소, 본문의 `2026`/`2025` 표기와 날짜, RSS 피드 | `official`, `yearSignals`, `dateSignals`, `feeds` |
+| 뉴스 | 구글 뉴스 RSS(네이버 키가 있으면 네이버 뉴스 API)에서 최근 90일 기사 수, 최신 기사 날짜, 결격 위험 키워드(사기·횡령·배임·압수수색·과징금·뒷광고·폐업·파산·성범죄·폭행·고발·기소·불법) 적중 기사 | `news.recentCount`, `news.latestDate`, `news.riskNewsCount`, `news.riskSamples` |
+| 투명성 | 공식 페이지의 `공시`·`사업보고`·`결산`·`기부금`·`투명성`·`ESG`·`사회공헌`·`지속가능` 표기 | `transparencyHints` |
+
+지키는 선:
+
+- **사람이 채운 값을 덮어쓰지 않습니다.** `recentActivity`·`ageRating`·`basicConditions` 는 그대로 두고, 결과는 `investigation` 객체에만 쌓습니다.
+  조사에서 최근 활동 근거가 확인된 후보를 실제로 `recentActivity: true` 로 반영하려면 `--apply` 를 줍니다.
+- **근거가 없으면 `false` 로 단정하지 않습니다.** 최근 활동 초안은 근거가 있을 때만 `Y`, 없으면 `미확인`(`null`)입니다.
+- **URL 을 만들지 않습니다.** `officialUrl` 이 없거나 목록 페이지면 실패·공유 사실을 그대로 적고, 사람에게 넘깁니다.
+- `--force` 는 이미 조사한 후보를 다시 조사합니다. 아직 조사 안 한 후보가 먼저 돌기 때문에 `--limit 10` 씩 여러 번 돌리면 분야를 끝까지 훑습니다.
+- 위험 키워드는 오탐 낱말을 거릅니다(`경기소방`·`자기소개` 속의 '기소', `사기 진작`·`사기 충전` 속의 '사기' 등). 그래도 걸린 기사는 `data/investigate-report.md` 에 제목·링크로 남기고 사람이 엽니다.
+
+결과는 `data/investigate-report.json` 과 `data/investigate-report.md` 에 정리됨·유망·확인 필요로 나눠 쌓입니다(같은 후보는 최신 결과로 교체, 분야별 실행 기록 누적).
+시트에서는 `1차 조사일`·`최근 활동(초안)`·`위험 뉴스 건수`·`투명성 힌트`·`조사 메모` 열과 `전체 요약` 탭으로 보입니다.
+
+> 알아 둘 점: 지금 명단 상당수(단체 120곳·기업 113곳 등)의 `officialUrl` 이 **수상 명단 페이지**를 가리킵니다. 이 경우 도구는 그 목록 페이지가 살아 있는지만 확인하고, 개별 기관 사이트가 아니라는 사실을 `조사 메모` 에 적습니다. 개별 사이트 주소를 알면 `candidates.json` 의 `officialUrl` 을 고쳐 주세요 — 그때부터 투명성·연도 신호가 의미를 갖습니다.
 
 ---
 
@@ -99,6 +132,7 @@ npm run export-sheet        # 시트로 넘겨 점수·판정 확인
 npm run collect          # 이번 달 공개된 공식 명단 수집
 npm run import -- 이번달_명단.csv   # 자동 수집이 막힌 사이트는 CSV로
 npm run screen           # URL·키워드 1차 확인
+npm run investigate -- --category 단체 --limit 30   # 이번 주 분야만 1차 자동 조사
 npm run export-sheet     # 시트에서 점수·판정 확인
 ```
 
@@ -180,21 +214,46 @@ npm run recheck
 
 ### 시트의 수식
 
-`data/candidates-sheet.xlsx` 의 `후보` 시트는 `기준표` 시트를 `VLOOKUP` 으로 참조합니다.
-`주 인증·수상` 칸에 `기준표` 의 이름을 그대로 넣으면 `인증 점수·최신성·총점·판정` 이 자동 계산됩니다.
-(파일을 열면 Excel이 수식을 다시 계산합니다.)
+`data/candidates-sheet.xlsx` 는 **탭 8개**입니다.
+
+| 탭 | 내용 |
+|---|---|
+| `전체 요약` | 분야별 후보 수·1차 조사 수·위험 0건·확인 필요·판정 보류/후보·최고 점수·상위 3곳, 그리고 분야별 상위 후보 표(샘플 제외) |
+| `전체 후보` | 441곳 전부 + 조사 열(1차 조사일·최근 활동(초안)·위험 뉴스 건수·투명성 힌트·조사 메모) |
+| `기업` · `단체` · `사이트·앱` · `방송·콘텐츠` · `인물` | 그 분야 후보만 (수식 그대로) |
+| `출처·기준표` | 인증·수상 28곳의 분야·등급·점수 |
+
+후보 시트는 모두 `출처·기준표` 시트를 `VLOOKUP` 으로 참조합니다.
+`주 인증·수상` 칸에 `출처·기준표` 의 이름을 그대로 넣으면 `인증 점수·최신성·총점·판정` 이 자동 계산됩니다.
+(파일을 열면 Excel이 수식을 다시 계산합니다. Numbers·구글시트에서도 바로 보이도록 계산값을 함께 넣어둡니다.)
 
 `근거 시점` 은 `유효 중` · `1년 이내` · `3년 이내` · `기간 확인 필요` · `만료·3년 넘음` 중에서 고릅니다.
 `기간 확인 필요` 는 근거는 있지만 유효기간·수상일을 아직 못 채운 상태이며, 최신성 0점으로 계산됩니다.
+
+탭 8개·수식·분야 분리가 온전한지 확인하려면(선택, `pip install openpyxl` 필요):
+
+```bash
+python3 scripts/verify-sheet.py data/candidates-sheet.xlsx
+```
 
 ---
 
 ## 7. GitHub Actions
 
-`workflows/` 에 두 개의 초안이 있습니다.
+`workflows/` 에 세 개의 초안이 있습니다.
 
 - `collect.yml` — 매월 1일 09:00(KST) 수집·스크리닝·시트 갱신 후 커밋
+- `investigate.yml` — **손으로 실행**(Actions → investigate → Run workflow). 분야와 후보 수를 고르면 그 분야만 1차 자동 조사하고 시트를 갱신한 뒤 커밋
 - `quarterly-recheck.yml` — 1·4·7·10월 1일 분기 재점검 후 커밋
+
+`investigate.yml` 입력:
+
+| 입력 | 값 |
+|---|---|
+| `category` | `기업` · `단체` · `사이트·앱` · `방송·콘텐츠` · `인물` 중 하나(필수) |
+| `limit` | 이번에 조사할 최대 후보 수(기본 `30`) |
+
+네이버 뉴스 API 를 쓰고 싶으면 저장소 Settings → Secrets 에 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` 을 넣습니다. 없으면 구글 뉴스 RSS 로 돌아갑니다.
 
 저장소에 `.github/workflows/` 로 올리면 자동 실행됩니다.
 토큰 권한(`workflows` scope) 때문에 푸시가 거부되면 GitHub 웹 UI에서
@@ -229,9 +288,23 @@ npm run recheck
   "verifiedDate": "2026-12-06",
   "reason": [{ "type": "사회 기여", "text": "…" }],
   "disqualifierNotes": { "legal": true, "controversy": true, "religion": true },
-  "memo": ""
+  "memo": "",
+  "investigation": {
+    "investigatedAt": "2026-12-06",
+    "official": { "url": "https://…", "status": 200, "ok": true, "title": "…", "thin": false, "sharedBy": 1 },
+    "activityDraft": true,
+    "activityBasis": ["최근 90일 뉴스 8건(최신 2026-12-03)"],
+    "news": { "query": "\"이름\" when:90d", "source": "google-news-rss", "recentCount": 8, "latestDate": "2026-12-03",
+              "riskNewsCount": 0, "riskKeywords": {}, "riskSamples": [] },
+    "transparencyHints": [{ "word": "공시", "count": 3 }],
+    "status": "clean",
+    "memo": "공식 페이지 HTTP 200 …"
+  }
 }
 ```
+
+- `investigation` 은 `npm run investigate` 만 쓰는 자리입니다. 사람이 채운 `recentActivity`·`ageRating`·`basicConditions` 와 섮이지 않습니다.
+- `investigation.status` 는 `clean`(위험 0건 + 최근 활동 근거) · `promising`(위험 0건, 근거 없음) · `flagged`(위험 뉴스 또는 공식 페이지 실패) 중 하나입니다.
 
 - `ageRating` · `recentActivity` · `basicConditions` 는 **모르면 `null`** 로 둡니다(확인 전).
 - `evidence[].sourceId` 는 `sources.json` 의 id 입니다.

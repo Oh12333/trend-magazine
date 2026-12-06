@@ -1,0 +1,892 @@
+{
+  "generatedAt": "2026-12-06T12:47:10.533Z",
+  "asOf": "2026-12-06",
+  "category": "단체",
+  "limit": 10,
+  "windowDays": 90,
+  "totals": {
+    "investigated": 20,
+    "clean": 19,
+    "promising": 1,
+    "flagged": 0
+  },
+  "clean": [
+    "재단법인-하나금융나눔재단-2026-12-06",
+    "재단법인-아름다운가게-2026-12-06",
+    "사단법인-굿네이버스-인터내셔날-2026-12-06",
+    "재단법인-아산나눔재단-2026-12-06",
+    "사단법인-희망을나누는사람들-2026-12-06",
+    "사회복지법인-따뜻한-동행-2026-12-06",
+    "재-한국로타리장학문화재단-2026-12-06",
+    "사회복지법인아이들과미래재단-2026-12-06",
+    "재단법인-우리다문화장학재단-2026-12-06",
+    "사단법인-다사랑공동체-2026-12-06",
+    "재단법인-스마일게이트희망스튜디오-2026-12-06",
+    "사-전국재해구호협회-2026-12-06",
+    "사단법인-함께만드는세상-2026-12-06",
+    "사회복지법인-어린이재단-2026-12-06",
+    "사회복지법인엔젤스헤이븐-2026-12-06",
+    "재-한국소아암재단-2026-12-06",
+    "재단법인-한국사회투자-2026-12-06",
+    "사회복지법인-대한사회복지회-2026-12-06",
+    "사단법인-한국국제기아대책기구-2026-12-06"
+  ],
+  "promising": [
+    "재단법인-아이비케이행복나눔재단-2026-12-06"
+  ],
+  "flagged": [],
+  "results": [
+    {
+      "id": "재단법인-하나금융나눔재단-2026-12-06",
+      "name": "재단법인 하나금융나눔재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 9건(최신 2026-12-03)"
+      ],
+      "news": {
+        "query": "\"하나금융나눔재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 9,
+        "olderCount": 0,
+        "latestDate": "2026-12-03",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "재단법인-아름다운가게-2026-12-06",
+      "name": "재단법인 아름다운가게",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 100건(최신 2026-12-05)"
+      ],
+      "news": {
+        "query": "\"아름다운가게\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 100,
+        "olderCount": 0,
+        "latestDate": "2026-12-05",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인 · 뉴스 100건(검색 상한) — 이름이 일반 명사면 무관 기사가 섞일 수 있음"
+    },
+    {
+      "id": "재단법인-아이비케이행복나눔재단-2026-12-06",
+      "name": "재단법인 아이비케이행복나눔재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": null,
+      "activityBasis": [],
+      "news": {
+        "query": "\"아이비케이행복나눔재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 0,
+        "olderCount": 0,
+        "latestDate": "",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "promising",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인 · 최근 90일 뉴스 0건 — 다른 채널(SNS·공지) 확인"
+    },
+    {
+      "id": "사단법인-굿네이버스-인터내셔날-2026-12-06",
+      "name": "사단법인 굿네이버스 인터내셔날",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 9건(최신 2026-12-03)"
+      ],
+      "news": {
+        "query": "\"굿네이버스 인터내셔날\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 9,
+        "olderCount": 0,
+        "latestDate": "2026-12-03",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "재단법인-아산나눔재단-2026-12-06",
+      "name": "재단법인 아산나눔재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 52건(최신 2026-11-27)"
+      ],
+      "news": {
+        "query": "\"아산나눔재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 52,
+        "olderCount": 0,
+        "latestDate": "2026-11-27",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사단법인-희망을나누는사람들-2026-12-06",
+      "name": "사단법인 희망을나누는사람들",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 39건(최신 2026-12-06)"
+      ],
+      "news": {
+        "query": "\"희망을나누는사람들\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 39,
+        "olderCount": 0,
+        "latestDate": "2026-12-06",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사회복지법인-따뜻한-동행-2026-12-06",
+      "name": "사회복지법인 따뜻한 동행",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 100건(최신 2026-12-06)"
+      ],
+      "news": {
+        "query": "\"따뜻한 동행\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 100,
+        "olderCount": 0,
+        "latestDate": "2026-12-06",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인 · 뉴스 100건(검색 상한) — 이름이 일반 명사면 무관 기사가 섞일 수 있음"
+    },
+    {
+      "id": "재-한국로타리장학문화재단-2026-12-06",
+      "name": "(재)한국로타리장학문화재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 8건(최신 2026-12-05)"
+      ],
+      "news": {
+        "query": "\"한국로타리장학문화재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 8,
+        "olderCount": 0,
+        "latestDate": "2026-12-05",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사회복지법인아이들과미래재단-2026-12-06",
+      "name": "사회복지법인아이들과미래재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 31건(최신 2026-10-29)"
+      ],
+      "news": {
+        "query": "\"아이들과미래재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 31,
+        "olderCount": 0,
+        "latestDate": "2026-10-29",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "재단법인-우리다문화장학재단-2026-12-06",
+      "name": "재단법인 우리다문화장학재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 849
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 64건(최신 2026-12-01)"
+      ],
+      "news": {
+        "query": "\"우리다문화장학재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 64,
+        "olderCount": 0,
+        "latestDate": "2026-12-01",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사단법인-다사랑공동체-2026-12-06",
+      "name": "사단법인 다사랑공동체",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 2건(최신 2026-12-03)"
+      ],
+      "news": {
+        "query": "\"다사랑공동체\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 2,
+        "olderCount": 0,
+        "latestDate": "2026-12-03",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "재단법인-스마일게이트희망스튜디오-2026-12-06",
+      "name": "재단법인 스마일게이트희망스튜디오",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 100건(최신 2026-12-04)"
+      ],
+      "news": {
+        "query": "\"스마일게이트희망스튜디오\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 100,
+        "olderCount": 0,
+        "latestDate": "2026-12-04",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인 · 뉴스 100건(검색 상한) — 이름이 일반 명사면 무관 기사가 섞일 수 있음"
+    },
+    {
+      "id": "사-전국재해구호협회-2026-12-06",
+      "name": "（사）전국재해구호협회",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 100건(최신 2026-12-02)"
+      ],
+      "news": {
+        "query": "\"전국재해구호협회\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 100,
+        "olderCount": 0,
+        "latestDate": "2026-12-02",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인 · 뉴스 100건(검색 상한) — 이름이 일반 명사면 무관 기사가 섞일 수 있음"
+    },
+    {
+      "id": "사단법인-함께만드는세상-2026-12-06",
+      "name": "사단법인 함께만드는세상",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 15건(최신 2026-12-01)"
+      ],
+      "news": {
+        "query": "\"함께만드는세상\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 15,
+        "olderCount": 0,
+        "latestDate": "2026-12-01",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사회복지법인-어린이재단-2026-12-06",
+      "name": "사회복지법인 어린이재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 84건(최신 2026-12-06)"
+      ],
+      "news": {
+        "query": "\"어린이재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 84,
+        "olderCount": 0,
+        "latestDate": "2026-12-06",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사회복지법인엔젤스헤이븐-2026-12-06",
+      "name": "사회복지법인엔젤스헤이븐",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 15건(최신 2026-11-19)"
+      ],
+      "news": {
+        "query": "\"엔젤스헤이븐\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 15,
+        "olderCount": 0,
+        "latestDate": "2026-11-19",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "재-한국소아암재단-2026-12-06",
+      "name": "（재）한국소아암재단",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 23건(최신 2026-12-04)"
+      ],
+      "news": {
+        "query": "\"한국소아암재단\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 23,
+        "olderCount": 0,
+        "latestDate": "2026-12-04",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "재단법인-한국사회투자-2026-12-06",
+      "name": "재단법인 한국사회투자",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 8건(최신 2026-12-01)"
+      ],
+      "news": {
+        "query": "\"한국사회투자\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 8,
+        "olderCount": 0,
+        "latestDate": "2026-12-01",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사회복지법인-대한사회복지회-2026-12-06",
+      "name": "사회복지법인 대한사회복지회",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 17건(최신 2026-12-04)"
+      ],
+      "news": {
+        "query": "\"대한사회복지회\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 17,
+        "olderCount": 0,
+        "latestDate": "2026-12-04",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    },
+    {
+      "id": "사단법인-한국국제기아대책기구-2026-12-06",
+      "name": "사단법인 한국국제기아대책기구",
+      "category": "단체",
+      "officialUrl": "https://www.guidestar.or.kr/web/star/list",
+      "investigatedAt": "2026-12-06",
+      "official": {
+        "url": "https://www.guidestar.or.kr/web/star/list",
+        "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+        "status": 200,
+        "ok": true,
+        "title": "한국가이드스타 홈페이지",
+        "error": "",
+        "thin": true,
+        "sharedBy": 120,
+        "elapsedMs": 481
+      },
+      "activityDraft": true,
+      "activityBasis": [
+        "최근 90일 뉴스 21건(최신 2026-12-04)"
+      ],
+      "news": {
+        "query": "\"한국국제기아대책기구\" when:90d",
+        "source": "google-news-rss",
+        "windowDays": 90,
+        "recentCount": 21,
+        "olderCount": 0,
+        "latestDate": "2026-12-04",
+        "riskNewsCount": 0,
+        "riskKeywords": {},
+        "riskSamples": [],
+        "error": ""
+      },
+      "transparencyHints": [],
+      "feeds": [],
+      "yearSignals": [],
+      "dateSignals": [],
+      "hintFlags": [],
+      "status": "clean",
+      "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인"
+    }
+  ],
+  "lastRun": {
+    "at": "2026-12-06",
+    "category": "단체",
+    "investigated": 10,
+    "ids": [
+      "사단법인-다사랑공동체-2026-12-06",
+      "재단법인-스마일게이트희망스튜디오-2026-12-06",
+      "사-전국재해구호협회-2026-12-06",
+      "사단법인-함께만드는세상-2026-12-06",
+      "사회복지법인-어린이재단-2026-12-06",
+      "사회복지법인엔젤스헤이븐-2026-12-06",
+      "재-한국소아암재단-2026-12-06",
+      "재단법인-한국사회투자-2026-12-06",
+      "사회복지법인-대한사회복지회-2026-12-06",
+      "사단법인-한국국제기아대책기구-2026-12-06"
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-06",
+      "category": "단체",
+      "investigated": 10
+    },
+    {
+      "at": "2026-12-06",
+      "category": "단체",
+      "investigated": 10
+    },
+    {
+      "at": "2026-12-06",
+      "category": "단체",
+      "investigated": 10
+    }
+  ]
+}
