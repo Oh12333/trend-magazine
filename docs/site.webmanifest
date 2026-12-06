@@ -1,0 +1,15 @@
+{
+  "name": "빛나는 이웃",
+  "short_name": "빛나는 이웃",
+  "description": "온라인으로 확인한 착한 곳들의 투명한 아카이브",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#FAF8F5",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" },
+    { "src": "assets/img/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}

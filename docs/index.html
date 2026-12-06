@@ -1,282 +1,449 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026년 12월 6일 (일) — 만물 트렌드 매거진</title>
-<meta name="description" content="2026년 12월 6일 (일) 트렌드 매거진 — 20개 이야기, 256건의 기사">
-<link rel="canonical" href="https://oh12333.github.io/trend-magazine/">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="robots" content="index,follow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src https: data:; base-uri 'none'; form-action 'none'">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="만물 트렌드 매거진">
-<meta property="og:title" content="2026년 12월 6일 (일) — 만물 트렌드 매거진">
-<meta property="og:description" content="2026년 12월 6일 (일) 트렌드 매거진 — 20개 이야기, 256건의 기사">
-<meta property="og:url" content="https://oh12333.github.io/trend-magazine/">
-<style>
-:root{
-  --ink:#17150f; --ink-soft:#565044; --paper:#faf6ec; --card:#fffdf7;
-  --line:#e3dccb; --accent:#b23a2b; --accent-soft:#f4e4d9; --gold:#8a6d3b;
-  --shadow:0 1px 0 rgba(0,0,0,.03), 0 10px 30px -18px rgba(0,0,0,.25);
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --ink:#f1ebdd; --ink-soft:#b4ab99; --paper:#131210; --card:#1b1916;
-    --line:#332f27; --accent:#e2795f; --accent-soft:#33231d; --gold:#c8a15f;
-    --shadow:0 1px 0 rgba(255,255,255,.02), 0 10px 30px -18px rgba(0,0,0,.8);
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>빛나는 이웃 — 온라인으로 확인한 착한 곳들의 투명한 아카이브</title>
+  <meta name="description" content="공식 인증 명단·공시 자료·보도처럼 온라인에서 누구나 다시 확인할 수 있는 근거만으로 기업·단체·웹사이트·개인 방송인을 골라 소개합니다. 선정 기준과 결격 사유까지 모두 공개하는 1인 운영 아카이브." />
+  <meta name="keywords" content="빛나는 이웃, 착한 기업, 투명 기부 단체, 웹접근성 인증 사이트, 방심위 좋은 프로그램, B Corp, 한국가이드스타" />
+  <meta name="author" content="빛나는 이웃" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#FAF8F5" />
+  <link rel="canonical" href="https://oh12333.github.io/trend-magazine/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="빛나는 이웃" />
+  <meta property="og:title" content="빛나는 이웃 — 온라인으로 확인한 착한 곳들의 투명한 아카이브" />
+  <meta property="og:description" content="아이부터 어른까지 안심하고 만나는, 온라인 근거로 검증한 기업·단체·사이트·방송인. 선정 기준 12곳과 결격 사유를 모두 공개합니다." />
+  <meta property="og:url" content="https://oh12333.github.io/trend-magazine/" />
+  <meta property="og:image" content="https://oh12333.github.io/trend-magazine/assets/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="동네 베이커리·책방·마을 정원에서 사람들이 어울리는 따뜻한 일러스트" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="빛나는 이웃 — 온라인으로 확인한 착한 곳들" />
+  <meta name="twitter:description" content="공식 인증·공시 자료 등 온라인에서 재확인 가능한 근거로만 고른 8곳과, 선정 기준 12곳을 투명하게 공개합니다." />
+  <meta name="twitter:image" content="https://oh12333.github.io/trend-magazine/assets/img/og-cover.jpg" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "빛나는 이웃",
+    "alternateName": "Shining Neighbor",
+    "url": "https://oh12333.github.io/trend-magazine/",
+    "description": "공식 인증·공시 자료 등 온라인 공개 자료로 검증한 기업·단체·웹사이트·개인 방송인을 소개하고 선정 기준을 공개하는 아카이브.",
+    "inLanguage": "ko-KR",
+    "publisher": {
+      "@type": "Organization",
+      "name": "빛나는 이웃",
+      "url": "https://oh12333.github.io/trend-magazine/"
+    }
   }
-}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.62;
-  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;
-  -webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:3px}
-.wrap{max-width:720px;margin:0 auto;padding:0 20px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:8px;top:8px;background:var(--card);padding:8px 12px;z-index:9}
-.preview-banner{background:var(--accent-soft);color:var(--accent);text-align:center;
-  font-size:12px;font-weight:700;letter-spacing:.04em;padding:8px 12px}
-.masthead{padding:26px 0 0;border-bottom:3px double var(--line)}
-.kicker{margin:0;font-size:11px;font-weight:800;letter-spacing:.2em;color:var(--accent);text-transform:uppercase}
-.brand{font-family:"Nanum Myeongjo","Apple SD Gothic Neo","Noto Serif KR",serif;
-  font-size:clamp(28px,7vw,38px);line-height:1.14;letter-spacing:-.02em;margin:8px 0 8px}
-.brand a:hover{text-decoration:none}
-.tagline{margin:0;color:var(--ink-soft);font-size:14px}
-.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin-top:16px;
-  padding:9px 0 10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-soft);
-  font-variant-numeric:tabular-nums}
-main{padding:24px 0 44px}
-.eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:11.5px;font-weight:800;
-  letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
-.eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
-.hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px 18px;
-  box-shadow:var(--shadow);margin-bottom:26px}
-.hero h2{font-size:clamp(22px,5.6vw,28px);line-height:1.32;letter-spacing:-.015em;margin:0 0 10px}
-.hero .lead{font-size:15.5px}
-.lead{margin:0 0 12px;color:var(--ink-soft);font-size:15px}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:12px;color:var(--ink-soft)}
-.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;
-  padding:2px 9px;font-weight:700;letter-spacing:.02em}
-.score{font-variant-numeric:tabular-nums;font-weight:700;color:var(--gold)}
-.dot{width:3px;height:3px;border-radius:50%;background:var(--line)}
-.sources{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0}
-.sources a,.sources span{display:inline-block;border:1px solid var(--line);border-radius:999px;
-  padding:2px 10px;font-size:12px;color:var(--ink-soft);background:transparent}
-.sources a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
-.section-title{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.16em;
-  color:var(--ink-soft);text-transform:uppercase}
-.stories{list-style:none;margin:0;padding:0;counter-reset:none}
-.story{padding:18px 0;border-bottom:1px solid var(--line)}
-.story:last-child{border-bottom:0}
-.story .head{display:flex;gap:12px;align-items:baseline}
-.rank{flex:0 0 34px;font-family:"Nanum Myeongjo",serif;font-size:16px;font-weight:800;color:var(--accent);
-  font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.story h3{margin:0;font-size:18px;line-height:1.42;font-weight:700;letter-spacing:-.01em}
-.story .lead{font-size:14.5px;margin:8px 0 10px;padding-left:46px}
-.story .meta{padding-left:46px}
-.story .sources{padding-left:46px}
-.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;
-  color:var(--ink-soft)}
-footer{border-top:3px double var(--line);padding:22px 0 46px;font-size:12.5px;color:var(--ink-soft)}
-footer p{margin:0 0 8px}
-footer nav{margin:14px 0 0;font-size:13px}
-footer nav a{font-weight:700;color:var(--ink)}
-.fine{font-size:11.5px;color:var(--ink-soft);opacity:.85}
-.archive{margin:0;padding:0;list-style:none}
-.archive li{border-bottom:1px solid var(--line)}
-.archive a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:14px 0}
-.archive .date{font-weight:700}
-.archive .count{color:var(--ink-soft);font-size:13px;font-variant-numeric:tabular-nums}
-@media (max-width:520px){
-  .story .lead,.story .meta,.story .sources{padding-left:0}
-  .story .head{display:block}
-  .rank{display:block;margin-bottom:2px}
-  .hero{padding:18px 16px 16px;border-radius:14px}
-}
-@media print{
-  .preview-banner,footer nav{display:none}
-  body{background:#fff}
-}
-</style>
+  </script>
 </head>
 <body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol>
+  <symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m9 12 2 2 4-4" /></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" /></symbol>
+  <symbol id="i-bookmark-check" viewBox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z" /> <path d="m9 10 2 2 4-4" /></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol>
+  <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+  <symbol id="i-file-check" viewBox="0 0 24 24"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="m3 15 2 2 4-4" /></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></symbol>
+  <symbol id="i-book-open-check" viewBox="0 0 24 24"><path d="M12 21V7" /> <path d="m16 12 2 2 4-4" /> <path d="M22 6V4a1 1 0 0 0-1-1h-5a4 4 0 0 0-4 4 4 4 0 0 0-4-4H3a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6a1 1 0 0 0 1-1v-1.3" /></symbol>
+  <symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /> <circle cx="12" cy="12" r="10" /></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /> <path d="m21.854 2.147-10.94 10.939" /></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></symbol>
+  <symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /> <path d="M13 6h8" /> <path d="M13 12h8" /> <path d="M13 18h8" /></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+  <symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6" /> <path d="M10 14 21 3" /> <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /> <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /> <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /> <path d="M10 6h4" /> <path d="M10 10h4" /> <path d="M10 14h4" /> <path d="M10 18h4" /></symbol>
+  <symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /> <path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66" /> <path d="m18 15-2-2" /> <path d="m15 18-2-2" /></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2" ry="2" /> <polyline points="17 2 12 7 7 2" /></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18" /> <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" /> <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" /> <line x1="10" x2="10" y1="11" y2="17" /> <line x1="14" x2="14" y1="11" y2="17" /></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <polyline points="7 10 12 15 17 10" /> <line x1="12" x2="12" y1="15" y2="3" /></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M9 17H7A5 5 0 0 1 7 7h2" /> <path d="M15 7h2a5 5 0 1 1 0 10h-2" /> <line x1="8" x2="16" y1="12" y2="12" /></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4" /> <path d="M16 2v4" /> <rect width="18" height="18" x="3" y="4" rx="2" /> <path d="M3 10h18" /> <path d="M8 14h.01" /> <path d="M12 14h.01" /> <path d="M16 14h.01" /> <path d="M8 18h.01" /> <path d="M12 18h.01" /> <path d="M16 18h.01" /></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol>
+  <symbol id="i-loader" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol>
+  <symbol id="i-file-json" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1" /> <path d="M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1" /></symbol>
+  <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></symbol>
+  <symbol id="i-circle-check-bold" viewBox="0 0 24 24"><path d="M21.801 10A10 10 0 1 1 17 3.335" /> <path d="m9 11 3 3L22 4" /></symbol>
+  <symbol id="i-square-check" viewBox="0 0 24 24"><path d="M21 10.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.5" /> <path d="m9 11 3 3L22 4" /></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></symbol>
+  <symbol id="i-hand-heart" viewBox="0 0 24 24"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16" /> <path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9" /> <path d="m2 15 6 6" /> <path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z" /></symbol>
+</svg>
 
-<a class="skip" href="#main">본문으로</a>
-<header class="masthead"><div class="wrap">
-  <p class="kicker">Trend Magazine · 매일 아침</p>
-  <p class="brand"><a href="index.html">만물 트렌드 매거진</a></p>
-  <p class="tagline">여러 언론이 함께 다룬 이야기를 모아, 매일 아침 한 장으로</p>
-  <div class="dateline"><time datetime="2026-12-06">2026년 12월 6일 (일)</time><span>자동 수집·집계 · AI 요약 없음</span></div>
-</div></header>
-<main id="main"><div class="wrap">
-<section class="hero" aria-labelledby="top-story">
-  <p class="eyebrow">오늘의 첫 이야기</p>
-  <div class="head" id="top-story"><h2><a href="https://www.yna.co.kr/view/AKR20261205054452005" target="_blank" rel="noopener noreferrer">60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)</a></h2></div>
-  <p class="lead">생애 마지막 출연작 ‘안트로폴리스V’ (안티고네/에필로그)에서 연기하고 있는 원로배우 이호재. 60여년간 한국 연극 무대를 지켜온 원로배우 이호재가 5일 별세했다.</p>
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 44.4</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205054452005" target="_blank" rel="noopener noreferrer">연합뉴스</a></li><li><a href="https://www.khan.co.kr/article/202612060317001" target="_blank" rel="noopener noreferrer">경향신문</a></li></ul>
-</section><h2 class="section-title">이어지는 이야기</h2><ol class="stories"><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="2위">02</span>
-    <h3><a href="https://www.khan.co.kr/article/202612051455001" target="_blank" rel="noopener noreferrer">“기억 안 나” 138번, “모른다” 122번…젠슨 황, 청문회서 ‘모르쇠’</a></h3>
+  <a class="skip-link" href="#neighbors">본문으로 바로 가기</a>
+
+  <!-- 상단 네비게이션 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="빛나는 이웃 홈">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg></span>
+        <span class="brand-line">
+          <span class="brand-name">빛나는 이웃</span>
+          <span class="brand-tag">전 연령 · 투명 검증</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="주요 섹션">
+        <a href="#neighbors">이웃 둘러보기</a>
+        <a href="#criteria">선정 기준 공개</a>
+        <a href="#simulator">셀프 점검</a>
+        <a href="#principle">1인 운영 원칙·제보</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="openStampModalBtn" type="button" class="btn btn--white" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+          <span data-label>이웃 스탬프</span>
+          <span id="headerStampCount" class="count-pill">0/4</span>
+        </button>
+        <button id="openSavedModalBtn" type="button" class="btn btn--sage" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#i-bookmark"></use></svg>
+          <span data-label>관심 이웃</span>
+          <span id="headerSavedCount" class="count-pill">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 & 순환 캘린더 -->
+    <section class="wrap hero" aria-labelledby="heroTitle">
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div>
+            <span class="eyebrow">
+              <svg class="icon" aria-hidden="true"><use href="#i-shield-check"></use></svg>
+              온라인 공개 자료 기반 · 1인 운영 큐레이션
+            </span>
+            <h1 class="hero-title" id="heroTitle">
+              아이부터 어른까지,<br />안심하고 만나는 <em>빛나는 이웃</em>
+            </h1>
+            <p class="hero-lead">
+              공식 인증과 공시 자료 등 <strong>누구나 온라인에서 직접 확인할 수 있는 근거</strong>만으로
+              도덕적이고 건전한 기업·단체·웹사이트·개인 방송인을 골라 소개합니다.
+              선정 기준과 결격 사유까지 숨김없이 공개합니다.
+            </p>
+          </div>
+
+          <div class="rotation">
+            <div class="rotation-head">
+              <span class="rotation-note">
+                <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+                매주 순환 소개 사이클
+              </span>
+              <span id="nextRotationCountdown" class="countdown">
+                <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+                <span>다음 순환까지 계산 중...</span>
+              </span>
+            </div>
+            <div class="rotation-grid" id="rotationSteps"></div>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <figure class="hero-photo">
+            <picture>
+              <source srcset="assets/img/hero-neighborhood.webp" type="image/webp" />
+              <img src="assets/img/hero-neighborhood.jpg" width="1100" height="613"
+                   alt="동네 베이커리와 작은 책방, 마을 정원에서 이웃들이 어울리는 따뜻한 풍경 일러스트" />
+            </picture>
+            <figcaption class="hero-photo__overlay">
+              <span class="tip-label">오늘의 한 줄 감별 팁</span>
+              <p class="tip-text" id="dailyTipText">팁을 불러오는 중입니다.</p>
+              <button id="nextTipBtn" type="button" class="tip-next">
+                <svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg> 다른 팁 보기
+              </button>
+            </figcaption>
+          </figure>
+
+          <div class="promise-grid">
+            <div class="promise promise--safe">
+              <div class="promise__title">
+                <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg> 전 연령 안전
+              </div>
+              <p class="promise__desc">선정·폭력·사행성 요소를 배제한 건전한 곳만 소개</p>
+            </div>
+            <div class="promise promise--open">
+              <div class="promise__title">
+                <svg class="icon" aria-hidden="true"><use href="#i-file-check"></use></svg> 기준 100% 공개
+              </div>
+              <p class="promise__desc">12개 공인 기관 지표와 결격 기준을 그대로 공개</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 1: 이웃 둘러보기 -->
+    <section id="neighbors" class="wrap section" aria-labelledby="neighborsTitle">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="neighborsTitle">온라인 검증을 통과한 빛나는 이웃</h2>
+          <p class="section-desc">
+            카드의 <strong>'왜 골랐나요?'</strong>를 누르면 실제 확인한 체크리스트와 공식 출처를 볼 수 있습니다.
+          </p>
+        </div>
+        <div class="search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input id="neighborSearchInput" type="search" placeholder="이름, 인증 기관, 키워드 검색"
+                 aria-label="이웃 검색" autocomplete="off" />
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="tabs" id="categoryTabs" role="tablist" aria-label="분야 필터"></div>
+      </div>
+
+      <div id="neighborsGrid" class="cards" aria-live="polite"></div>
+      <div id="neighborsEmpty" class="empty-state" hidden>
+        검색 조건에 맞는 이웃이 없습니다. 다른 키워드나 전체 분야를 선택해 보세요.
+      </div>
+      <noscript>
+        <div class="empty-state">이웃 목록을 보려면 브라우저의 자바스크립트를 켜 주세요.</div>
+      </noscript>
+    </section>
+
+    <!-- 섹션 2: 선정 기준 -->
+    <section id="criteria" class="wrap section" aria-labelledby="criteriaTitle">
+      <div class="criteria-panel">
+        <div class="crit-header">
+          <div>
+            <span class="eyebrow" style="background:var(--sage-50);border-color:var(--sage-200);color:var(--sage-700)">
+              <svg class="icon" aria-hidden="true"><use href="#i-book-open-check"></use></svg> 투명성 보고서
+            </span>
+            <h2 class="section-title" id="criteriaTitle" style="margin-top:8px">선정 기준 &amp; 참고 공인 기관 12곳 전체 공개</h2>
+            <p class="section-desc">
+              운영자의 주관적 감이 아니라, 아래 공인 기관의 공개 심사·결격 기준을 참고해 후보를 검증합니다.
+            </p>
+          </div>
+          <div class="crit-filters" id="criteriaFilterBar" role="tablist" aria-label="기관 분야 필터"></div>
+        </div>
+        <div id="criteriaList" class="crit-list"></div>
+      </div>
+    </section>
+
+    <!-- 섹션 3: 셀프 점검 시뮬레이터 -->
+    <section id="simulator" class="wrap section" aria-labelledby="simTitle">
+      <div class="sim">
+        <div class="sim-grid">
+          <div>
+            <span class="sim-pill">
+              <svg class="icon" aria-hidden="true"><use href="#i-clipboard-check"></use></svg> 직접 해보는 투명 검증
+            </span>
+            <h2 class="sim-title" id="simTitle">후보 점검 체크리스트 시뮬레이터</h2>
+            <p class="sim-desc">
+              운영자가 새 이웃을 고를 때 실제로 사용하는 <strong>온라인 확인 체크리스트</strong>입니다.
+              관심 있는 곳이나 추천하고 싶은 곳을 떠올리며 직접 체크해 보세요.
+            </p>
+
+            <div class="sim-progress-card">
+              <div class="sim-progress-head">
+                <span>검증 진행도</span>
+                <span id="simScoreText">0 / 5 통과</span>
+              </div>
+              <div class="bar" role="progressbar" aria-labelledby="simScoreText" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="simBar">
+                <div id="simProgressBar" class="bar__fill" style="width:0%"></div>
+              </div>
+              <p id="simVerdictText" class="sim-verdict" aria-live="polite">
+                항목을 체크하면 온라인 검증 통과 여부를 바로 판정해 드립니다.
+              </p>
+              <button id="simResetBtn" type="button" class="sim-reset">체크 초기화</button>
+            </div>
+          </div>
+
+          <div class="sim-right">
+            <div class="sim-tabs" id="simCategoryTabs" role="tablist" aria-label="분야별 점검 기준"></div>
+            <div id="simChecklistItems" class="sim-items"></div>
+
+            <label class="sim-danger" for="simDisqualifyCheck">
+              <input id="simDisqualifyCheck" type="checkbox" />
+              <span>
+                <span class="sim-danger__title">결격 사유 발견됨 (최근 2~3년 법령 위반·사회적 물의·선정적/비윤리적 콘텐츠)</span>
+                <span class="sim-danger__desc">해당 사항이 온라인에서 확인되면 다른 점수가 높아도 소개 대상에서 제외합니다.</span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 4: 1인 운영 원칙 & 제보 -->
+    <section id="principle" class="wrap section" aria-labelledby="principleTitle">
+      <div class="principle-grid">
+        <div class="panel">
+          <span class="eyebrow">
+            <svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg> 지속 가능한 운영 약속
+          </span>
+          <h2 class="section-title" id="principleTitle" style="margin-top:10px">개인이 지킬 수 있는 선만 약속합니다</h2>
+          <ul class="check-list">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
+              <span><strong>온라인 공개 범위 한정:</strong> 현장 방문, 비공개 인터뷰, 사적 뒷조사는 하지 않습니다. 공식 인증 명단·공시 자료·언론 보도 등 온라인으로 누구나 재확인할 수 있는 사실만 다룹니다.</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
+              <span><strong>무리하지 않는 순환 속도:</strong> 기업 → 단체 → 사이트·앱 → 개인 방송인을 한 번에 다 채우지 않고, 1주에 한 분야씩 천천히 순환하며 정확도를 유지합니다.</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
+              <span><strong>확인일과 출처 명시:</strong> 모든 소개 글에는 최종 온라인 확인일과 근거 링크를 남겨, 시간이 지나 기준이 달라져도 바로 알 수 있게 합니다.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h2 class="section-title">온라인 근거와 함께 이웃 제보하기</h2>
+          <p class="section-desc">
+            1인 운영자가 빠르게 사실 여부를 확인할 수 있도록 <strong>온라인 확인 주소(URL)</strong>를 꼭 함께 남겨주세요.
+          </p>
+
+          <form id="nominationForm" class="form-grid" novalidate>
+            <div class="field">
+              <label for="nomCategory">분야</label>
+              <select id="nomCategory" name="category">
+                <option value="기업">① 기업</option>
+                <option value="단체">② 단체</option>
+                <option value="사이트·앱">③ 사이트·앱</option>
+                <option value="개인 방송인">④ 개인 방송인</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nomName">이름 / 채널명</label>
+              <input id="nomName" name="name" type="text" required placeholder="예: ○○사회적협동조합" />
+            </div>
+            <div class="field field--wide">
+              <label for="nomUrl">온라인 확인 근거 URL <span class="hint">(필수)</span></label>
+              <input id="nomUrl" name="url" type="url" required placeholder="https:// (인증 목록, 공시 페이지, 수상 기사 등)" />
+            </div>
+            <div class="field field--wide">
+              <label for="nomReason">추천 이유 <span class="hint">(전 연령에게 좋은 점)</span></label>
+              <textarea id="nomReason" name="reason" rows="2" required
+                placeholder="어떤 공익적 활동이나 투명한 운영이 인상 깊었는지 간단히 적어주세요."></textarea>
+            </div>
+            <div class="field--wide form-foot">
+              <span class="form-note">제보 내역은 이 브라우저에만 저장됩니다. 아래 버튼으로 JSON을 복사해 보내 주세요.</span>
+              <button type="submit" class="btn btn--dark">
+                <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg> 제보 등록하기
+              </button>
+            </div>
+          </form>
+
+          <div id="userNominationsBox" class="nom-box" hidden>
+            <div class="nom-box__head">
+              <h3 class="nom-box__title">방금 내가 제보한 후보 <span id="nomCount" class="count-pill">0</span></h3>
+              <div class="detail-foot__actions">
+                <button id="copyNominationsBtn" type="button" class="btn btn--ghost btn--sm">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg> JSON 복사
+                </button>
+                <button id="downloadNominationsBtn" type="button" class="btn btn--ghost btn--sm">
+                  <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> 내려받기
+                </button>
+                <a id="issueNominationsLink" class="btn btn--ghost btn--sm" href="#" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-external-link"></use></svg> GitHub 이슈로 보내기
+                </a>
+              </div>
+            </div>
+            <div id="userNominationsList" class="nom-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <b>빛나는 이웃</b>
+        <span>·</span>
+        <span>온라인 공개 자료 기반 · 전 연령 안심 큐레이션</span>
+      </div>
+      <div class="footer-links">
+        <a href="#criteria">선정 기준</a>
+        <a href="#principle">제보하기</a>
+        <a href="https://github.com/Oh12333/trend-magazine" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">맨 위로</a>
+      </div>
+      <div>최종 기준 정비일: <span id="footerReviewed">2026-12-06</span> · 1인 운영</div>
+    </div>
+  </footer>
+
+  <!-- 상세 검증 체크리스트 모달 -->
+  <div id="detailModal" class="modal" hidden>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="detailModalHeading" tabindex="-1">
+      <button id="closeDetailModalBtn" type="button" class="modal__close" aria-label="닫기">
+        <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+      <h2 class="sr-only" id="detailModalHeading">이웃 상세 검증 내역</h2>
+      <div id="detailModalBody"></div>
+    </div>
   </div>
-  <p class="lead">젠슨 황 엔비디아 최고경영자(CEO)가 미 연방 하원 비공개 청문회에서 “기억나지 않는다”와 “모른다”는 답변을 260번 반복한 것으로 드러났다.</p>
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 42.6</span></div>
-  <ul class="sources"><li><a href="https://www.khan.co.kr/article/202612051455001" target="_blank" rel="noopener noreferrer">경향신문</a></li><li><a href="https://www.hani.co.kr/arti/international/america/1290657.html" target="_blank" rel="noopener noreferrer">한겨레</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="3위">03</span>
-    <h3><a href="https://www.khan.co.kr/article/202612051741001" target="_blank" rel="noopener noreferrer">“더러운 인종”…한준호 싱가포르 비하 발언, 현지 매체들도 보도</a></h3>
+
+  <!-- 스탬프 북 모달 -->
+  <div id="stampModal" class="modal" hidden>
+    <div class="modal__dialog modal__dialog--sm" role="dialog" aria-modal="true" aria-labelledby="stampModalHeading" tabindex="-1">
+      <button id="closeStampModalBtn" type="button" class="modal__close" aria-label="닫기">
+        <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+      <h2 class="modal-title" id="stampModalHeading">
+        <svg class="icon" aria-hidden="true" style="color:var(--amber-600)"><use href="#i-award"></use></svg>
+        이웃 발자국 스탬프 북
+      </h2>
+      <p class="modal-sub">
+        4개 순환 분야의 <strong>'왜 골랐나요?'</strong> 검증 체크리스트를 열어보거나 응원하면 스탬프가 찍힙니다.
+        매주 새로운 순환 회차마다 들러 스탬프를 채워보세요!
+      </p>
+      <div id="stampGrid" class="stamp-grid"></div>
+    </div>
   </div>
-  <p class="lead">싱가포르 현지 언론들이 5일 한준호 행정안전부 장관 후보자가 과거 인터뷰에서 한 “싱가포르는 세상에서 가장 더러운 인종들이 모여 사는 나라” 발언을 보도했다.</p>
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 42.6</span></div>
-  <ul class="sources"><li><a href="https://www.khan.co.kr/article/202612051741001" target="_blank" rel="noopener noreferrer">경향신문</a></li><li><a href="https://www.hani.co.kr/arti/politics/politics_general/1290670.html" target="_blank" rel="noopener noreferrer">한겨레</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="4위">04</span>
-    <h3><a href="https://www.khan.co.kr/article/202612051848001" target="_blank" rel="noopener noreferrer">11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다</a></h3>
+
+  <!-- 관심 이웃 보관함 모달 -->
+  <div id="savedModal" class="modal" hidden>
+    <div class="modal__dialog modal__dialog--sm" role="dialog" aria-modal="true" aria-labelledby="savedModalHeading" tabindex="-1">
+      <button id="closeSavedModalBtn" type="button" class="modal__close" aria-label="닫기">
+        <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+      <h2 class="modal-title" id="savedModalHeading" style="color:var(--sage-700)">
+        <svg class="icon" aria-hidden="true"><use href="#i-bookmark"></use></svg> 내가 담은 관심 이웃
+      </h2>
+      <p class="modal-sub">다시 찾아보고 싶은 곳을 모아둘 수 있습니다.</p>
+      <div id="savedList" class="saved-list"></div>
+    </div>
   </div>
-  <p class="lead">11번가에서 7000여명 고객의 개인정보가 유출됐다. 11번가는 지난 3일 외부의 비정상적 시스템 접근이 확인돼 해당 접근 경로를 차단했다고 5일 밝혔다.</p>
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 42.6</span></div>
-  <ul class="sources"><li><a href="https://www.khan.co.kr/article/202612051848001" target="_blank" rel="noopener noreferrer">경향신문</a></li><li><a href="https://www.hani.co.kr/arti/economy/consumer/1290673.html" target="_blank" rel="noopener noreferrer">한겨레</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="5위">05</span>
-    <h3><a href="https://www.hani.co.kr/arti/culture/culture_general/1290653.html" target="_blank" rel="noopener noreferrer">구독자 92만 ‘머니그라피’, 민희진 출연 방송 통째로 폐지…“사업적 관계 고려”</a></h3>
+
+  <!-- 토스트 알림 -->
+  <div id="toastBox" class="toast" role="status" aria-live="polite" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg>
+    <span id="toastMsg"></span>
   </div>
-  
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 42.6</span></div>
-  <ul class="sources"><li><a href="https://www.khan.co.kr/article/202612051553001" target="_blank" rel="noopener noreferrer">경향신문</a></li><li><a href="https://www.hani.co.kr/arti/culture/culture_general/1290653.html" target="_blank" rel="noopener noreferrer">한겨레</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="6위">06</span>
-    <h3><a href="https://www.khan.co.kr/article/202612051824001" target="_blank" rel="noopener noreferrer">뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져</a></h3>
-  </div>
-  <p class="lead">미국 뉴욕시 지하철에서 10대들에게 집단폭행당한 중국계 40대 남성이 4일(현지시간) 숨졌다. CNN은 지난달 25일 오후 브루클린 지하철 열차 안에서 집단폭행을 당한 요리사 지에 차이 량(42)이 이날 오후 숨졌다는 사실을 뉴욕 경찰과 피해자 유족들이 밝혔다고 보도했다.</p>
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 42.6</span></div>
-  <ul class="sources"><li><a href="https://www.khan.co.kr/article/202612051824001" target="_blank" rel="noopener noreferrer">경향신문</a></li><li><a href="https://www.hani.co.kr/arti/international/international_general/1290671.html" target="_blank" rel="noopener noreferrer">한겨레</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="7위">07</span>
-    <h3><a href="https://www.hani.co.kr/arti/politics/bluehouse/1290656.html" target="_blank" rel="noopener noreferrer">이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각”</a></h3>
-  </div>
-  <p class="lead">이재명 대통령은 5일 “사욕을 좌파 또는 우파의 가치로 포장하고 극좌적 선동이 극우선동과 만나 사익연합을 시도하는 것이 가장 심각한 문제”라며 “경계심을 가지고 국민주권 민주공화정을 지켜내야 한다”고 말했다. 이 대통령은 이날 X에 “극과 극은 통한다”며 이같이 적었다.</p>
-  <div class="meta"><span class="badge">종합</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 42.6</span></div>
-  <ul class="sources"><li><a href="https://www.khan.co.kr/article/202612051530001" target="_blank" rel="noopener noreferrer">경향신문</a></li><li><a href="https://www.hani.co.kr/arti/politics/bluehouse/1290656.html" target="_blank" rel="noopener noreferrer">한겨레</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="8위">08</span>
-    <h3><a href="https://www.hankyung.com/article/2026120408677" target="_blank" rel="noopener noreferrer">[속보] &quot;SK하이닉스, 美 450억달러 &#39;낸드 공장 계획&#39; 철회&quot;</a></h3>
-  </div>
-  <p class="lead">SK하이닉스가 미국 뉴욕주에 추진하던 450억달러(약 59조원) 규모의 낸드플래시 메모리 공장 건설 계획을 철회했다. 중국 공장의 생산능력 확대에 필요한 미국산 반도체 제조 장비 반입 승인이 지연된 것이 주요 원인으로, 미국의 중국 반도체 수출 규제가 자국 내 생산시설 투자에도 악영향을 미친 셈이다.</p>
-  <div class="meta"><span class="badge">경제</span><span>2개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 41.8</span></div>
-  <ul class="sources"><li><a href="https://www.hankyung.com/article/2026120408677" target="_blank" rel="noopener noreferrer">한국경제</a></li><li><a href="https://www.aitimes.com/news/articleView.html?idxno=218126" target="_blank" rel="noopener noreferrer">AI타임스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="9위">09</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261205055200527" target="_blank" rel="noopener noreferrer">경북 경주중북부에 호우주의보…울릉도·독도에 호우주의보 유지</a></h3>
-  </div>
-  <p class="lead">기상청은 5일 오후 11시 55분을 기해 경주중북부에 호우주의보를 발효한다고 밝혔다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 30.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205055200527" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="10위">10</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261206000200527" target="_blank" rel="noopener noreferrer">전북 무주에 6일 0시 호우주의보 해제…장수에 호우주의보 유지</a></h3>
-  </div>
-  <p class="lead">기상청은 무주에 발령했던 호우주의보를 6일 0시 10분을 기해 해제한다고 밝혔다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 30.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205055100527" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="11위">11</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261205054500527" target="_blank" rel="noopener noreferrer">경남 거창남부에 호우주의보…하동남부에 호우주의보 해제</a></h3>
-  </div>
-  <p class="lead">기상청은 거창남부·거창북부·함양중부에 발령했던 호우주의보를 6일 오전 1시를 기해 해제한다고 밝혔다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 28.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205054500527" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="12위">12</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261206000300085" target="_blank" rel="noopener noreferrer">MI6 국장 &quot;AI 악용될 위험 실재…광범위한 사이버 혼란 온다&quot;</a></h3>
-  </div>
-  <p class="lead">영국 해외 담당 정보기관 비밀정보국(MI6)의 블레이즈 메트러웰리 국장이 5일(현지시간) 인공지능(AI)을 ...</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 28.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261206000300085" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="13위">13</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261205054200007" target="_blank" rel="noopener noreferrer">&#39;엄지성 유럽 첫 멀티골&#39; 스완지, 브리스틀에 4-2 승리</a></h3>
-  </div>
-  <p class="lead">잉글랜드 프로축구 챔피언십(2부) 스완지시티에서 뛰는 국가대표 공격수 엄지성이 유럽 무대 첫 멀티골을 쐈다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205054200007" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="14위">14</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261206000100011" target="_blank" rel="noopener noreferrer">[알림] 연합뉴스 콘텐츠 저작권 고지</a></h3>
-  </div>
-  <p class="lead">하는 기사, 사진, 그래픽, 영상 등 모든 콘텐츠는 관련 법의 보호를 받습니다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261206000100011" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="15위">15</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261205053900530" target="_blank" rel="noopener noreferrer">기상청 &quot;북한 함경북도 길주 북쪽서 2.5 지진…자연지진&quot;</a></h3>
-  </div>
-  <p class="lead">5일 오후 10시 15분 3초 북한 함경북도 길주 북쪽 31km 지역에서 규모 2.5의 지진이 발생했다고 기상청이 밝혔다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205053900530" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="16위">16</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261205053700053" target="_blank" rel="noopener noreferrer">대구서 빗길 교통사고 잇달아…신천대로 가로등 전도로 정체</a></h3>
-  </div>
-  <p class="lead">대구에 5일 오후 비가 내리는 가운데 빗길 교통사고가 잇달았다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205053700053" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="17위">17</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261206000900099" target="_blank" rel="noopener noreferrer">러 북극항로 운영사 &quot;인도와 500만t 운송 합의…한국과도 협상&quot;</a></h3>
-  </div>
-  <p class="lead">러시아의 북극항로 운영사가 올해 북극항로 화물 운송량이 4천400만t에 이를 것이라며 한국과도 관련 ...</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261206000900099" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="18위">18</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261206001000072" target="_blank" rel="noopener noreferrer">美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도</a></h3>
-  </div>
-  <p class="lead">미국의 고용지표 부진과 인공지능(AI) 관련주를 중심으로 한 뉴욕증시 급락에도 미 연방준비제도(Fed·연준)...</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261206001000072" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="19위">19</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261206000400071" target="_blank" rel="noopener noreferrer">엔비디아 사태에 美의회 &#39;대중 강경론&#39; 부상…미중 휴전 시험대</a></h3>
-  </div>
-  <p class="lead">젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 국가안보 논란을 계기로 미국 의회에서 대중국 강경론이 힘을 ...</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261206000400071" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li><li class="story">
-  <div class="head">
-    <span class="rank" aria-label="20위">20</span>
-    <h3><a href="https://www.yna.co.kr/view/AKR20261205054400005" target="_blank" rel="noopener noreferrer">원로 연극배우 이호재 별세…&#39;햄릿&#39;·&#39;에쿠우스&#39; 출연</a></h3>
-  </div>
-  <p class="lead">원로 연극배우 이호재가 5일 오후 7시 39분께 별세했다고 국립극단이 밝혔다.</p>
-  <div class="meta"><span class="badge">종합</span><span>1개 매체</span><span class="dot" aria-hidden="true"></span><span>2개 시간대</span><span class="dot" aria-hidden="true"></span><span class="score">점수 27.6</span></div>
-  <ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261205054400005" target="_blank" rel="noopener noreferrer">연합뉴스</a></li></ul>
-</li></ol>
-</div></main>
-<footer><div class="wrap">
-  <p>여러 언론의 RSS 제목과 설명을 그대로 모으고, 같은 이야기를 다룬 매체 수와 시간대, 매체 가중치로 순위를 매깁니다. 문장은 AI가 쓰지 않습니다.</p>
-  <p>기사 256건 · 이야기 20개 · 매체 10곳 · 시간대 2개</p>
-  <nav><a href="archive.html">지난 호 보기 →</a></nav>
-  <p class="fine">2026년 12월 6일 (일) 03:50 KST 생성 · GitHub Actions 자동 발행</p>
-</div></footer>
+
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>
