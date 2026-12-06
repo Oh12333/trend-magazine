@@ -86,6 +86,8 @@ body {
   font-family: var(--font);
   font-size: 16px;
   line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -156,7 +158,12 @@ strong {
   width: 1em;
   height: 1em;
   flex: none;
+  fill: none;
+  stroke: currentColor;
   stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.14em;
 }
 
 .sr-only {
@@ -1544,6 +1551,7 @@ strong {
   flex: none;
   font-weight: 700;
   font-size: 0.74rem;
+  overflow-wrap: anywhere;
 }
 
 .nom-empty {
