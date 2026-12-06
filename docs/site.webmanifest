@@ -1,7 +1,7 @@
 {
   "name": "빛나는 이웃",
   "short_name": "빛나는 이웃",
-  "description": "온라인으로 확인한 착한 곳들의 투명한 아카이브",
+  "description": "전 연령이 안심하고 만나는 곳, 기준과 근거를 그대로 공개",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
