@@ -5,44 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>페이지를 찾을 수 없습니다 — 빛나는 이웃</title>
   <meta name="robots" content="noindex" />
-  <meta name="theme-color" content="#FAF8F5" />
+  <meta name="theme-color" content="#FBFAF7" />
   <link rel="icon" href="/trend-magazine/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="/trend-magazine/assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="/trend-magazine/assets/css/style.css?v=2026-12-06-12" />
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol>
-    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
-    <symbol id="i-compass" viewBox="0 0 24 24"><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z" /><circle cx="12" cy="12" r="10" /></symbol>
   </svg>
 
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/trend-magazine/" aria-label="빛나는 이웃 홈">
         <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg></span>
-        <span class="brand-line"><span class="brand-name">빛나는 이웃</span></span>
+        <span class="brand-name">빛나는 이웃</span>
       </a>
+      <nav class="nav" aria-label="주요 섹션">
+        <a href="/trend-magazine/#neighbors">이웃 목록</a>
+        <a href="/trend-magazine/#criteria">선정 기준</a>
+      </nav>
     </div>
   </header>
 
-  <main class="wrap section" style="max-width:720px">
-    <div class="panel" style="text-align:center;padding:46px 24px">
-      <span class="eyebrow">
-        <svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg> 404 · 길을 잃었어요
-      </span>
-      <h1 class="section-title" style="margin-top:14px;font-size:1.6rem">페이지를 찾을 수 없습니다</h1>
-      <p class="section-desc" style="margin:10px auto 0;max-width:44ch">
-        주소가 바뀌었거나 오래된 링크일 수 있습니다. 홈으로 돌아가면 공식 근거로 확인한 이웃들을 다시 볼 수 있어요.
-      </p>
-      <p style="margin-top:22px">
-        <a class="btn btn--sage" href="/trend-magazine/">
-          빛나는 이웃 홈으로 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-        </a>
-      </p>
-      <p class="empty-note" style="margin-top:18px;text-align:left">
-        찾던 주소: <code id="missingPath">/</code>
-      </p>
-    </div>
+  <main class="wrap" style="max-width:640px;padding-block:60px">
+    <h1 class="masthead-title" style="font-size:1.5rem">페이지를 찾을 수 없습니다</h1>
+    <p class="section-desc" style="margin-top:8px">
+      주소가 바뀌었거나 오래된 링크일 수 있습니다. 홈으로 돌아가면 이웃 목록과 선정 기준을 볼 수 있습니다.
+    </p>
+    <p style="margin-top:22px">
+      <a class="btn btn--solid" href="/trend-magazine/">빛나는 이웃 홈으로</a>
+    </p>
+    <p style="margin-top:26px;font-size:0.78rem;color:var(--faint)">
+      찾던 주소 <code id="missingPath" style="font-family:inherit">/</code>
+    </p>
   </main>
 
   <script>

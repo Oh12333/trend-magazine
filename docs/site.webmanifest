@@ -1,15 +1,24 @@
 {
   "name": "빛나는 이웃",
   "short_name": "빛나는 이웃",
-  "description": "전 연령이 안심하고 만나는 곳, 기준과 근거를 그대로 공개",
+  "description": "공식 인증과 공개 기록으로 확인한 좋은 기업·단체·사이트·크리에이터 아카이브",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FAF8F5",
-  "theme_color": "#FAF8F5",
+  "background_color": "#FBFAF7",
+  "theme_color": "#FBFAF7",
   "icons": [
-    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" },
-    { "src": "assets/img/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    }
   ]
 }

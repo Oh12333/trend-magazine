@@ -1,6 +1,6 @@
 /* ==========================================================================
    빛나는 이웃 — app.js
-   data/*.json 을 읽어 목록·기준·셀프 점검을 그리고, 카드의 검증 내역 모달을 엽니다.
+   data/*.json 을 읽어 이웃 목록과 선정 기준을 그리고, 카드의 선정 근거 모달을 엽니다.
    저장소·로그인 없이 동작하는 바닐라 JS 한 파일입니다.
    ========================================================================== */
 (function () {
@@ -15,10 +15,7 @@
   var state = {
     activeCategory: 'all',
     searchQuery: '',
-    criteriaFilter: 'all',
-    simCategory: '',
-    simChecked: [],
-    simDisqualified: false
+    criteriaFilter: 'all'
   };
 
   var CAT_CLASS = {
@@ -26,6 +23,13 @@
     '단체': 'cat--group',
     '사이트·앱': 'cat--site',
     '개인 방송인': 'cat--broadcaster'
+  };
+
+  var CAT_ICON = {
+    '기업': 'building',
+    '단체': 'heart-handshake',
+    '사이트·앱': 'globe',
+    '개인 방송인': 'tv'
   };
 
   var $ = function (sel, root) {
@@ -68,24 +72,16 @@
       if (seen.indexOf(n.category) === -1) seen.push(n.category);
     });
     return seen.map(function (key) {
-      return { key: key, mark: '', icon: 'globe', desc: '' };
+      return { key: key, icon: '', desc: '' };
     });
   }
 
-  function categoryMeta(key) {
+  function categoryIcon(key) {
     var list = categories();
     for (var i = 0; i < list.length; i++) {
-      if (list[i].key === key) return list[i];
+      if (list[i].key === key && list[i].icon) return list[i].icon;
     }
-    return { key: key, mark: '', icon: 'globe', desc: '' };
-  }
-
-  function tips() {
-    return (DATA.site && Array.isArray(DATA.site.tips)) ? DATA.site.tips : [];
-  }
-
-  function simChecklists() {
-    return (DATA.site && DATA.site.simChecklists) ? DATA.site.simChecklists : {};
+    return CAT_ICON[key] || 'globe';
   }
 
   function loadAll() {
@@ -99,7 +95,6 @@
       DATA.criteria = asItems(res[2]);
       if (!DATA.neighbors.length) throw new Error('neighbors.json 에 소개할 이웃이 없습니다.');
       if (!DATA.criteria.length) throw new Error('criteria.json 에 선정 기준이 없습니다.');
-      state.simCategory = categories()[0].key;
     });
   }
 
@@ -114,7 +109,7 @@
     text.textContent = message;
     box.hidden = false;
     if (toastTimer) clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { box.hidden = true; }, 2600);
+    toastTimer = setTimeout(function () { box.hidden = true; }, 2400);
   }
 
   /* ---------------------------------------------------------- 이웃 카드 */
@@ -135,11 +130,13 @@
     var bar = $('#categoryTabs');
     if (!bar) return;
     var total = DATA.neighbors.length;
-    var html = '<button type="button" class="tab' + (state.activeCategory === 'all' ? ' is-active' : '') + '" data-cat="all" aria-pressed="' + (state.activeCategory === 'all') + '">전체 <span class="tab__n">(' + total + ')</span></button>';
+    var html = '<button type="button" class="tab' + (state.activeCategory === 'all' ? ' is-active' : '') +
+      '" data-cat="all" aria-pressed="' + (state.activeCategory === 'all') + '">전체 <span class="tab__n">' + total + '</span></button>';
     categories().forEach(function (meta) {
       var count = DATA.neighbors.filter(function (n) { return n.category === meta.key; }).length;
-      html += '<button type="button" class="tab' + (state.activeCategory === meta.key ? ' is-active' : '') + '" data-cat="' + esc(meta.key) + '" aria-pressed="' + (state.activeCategory === meta.key) + '">' +
-        esc((meta.mark ? meta.mark + ' ' : '') + meta.key) + ' <span class="tab__n">(' + count + ')</span></button>';
+      var active = state.activeCategory === meta.key;
+      html += '<button type="button" class="tab' + (active ? ' is-active' : '') + '" data-cat="' + esc(meta.key) +
+        '" aria-pressed="' + active + '">' + esc(meta.key) + ' <span class="tab__n">' + count + '</span></button>';
     });
     bar.innerHTML = html;
   }
@@ -147,23 +144,22 @@
   function neighborCard(item) {
     var cls = CAT_CLASS[item.category] || '';
     var source = item.sourceUrl
-      ? '<a class="btn btn--ghost btn--sm" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' +
+      ? '<a class="btn btn--quiet btn--sm" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' +
           icon('external-link') + ' 공식 출처</a>'
       : '';
     return '<article class="neighbor-card">' +
-      '<div class="card-body">' +
-        '<div class="card-top">' +
-          '<span class="cat-badge ' + cls + '">' + icon(categoryMeta(item.category).icon) + esc(item.category) + '</span>' +
-          '<span class="card-date">확인 ' + esc(item.verifiedDate) + '</span>' +
-        '</div>' +
-        '<h3 class="neighbor-name">' + esc(item.name) + '</h3>' +
-        '<p class="neighbor-badge">' + icon('badge-check') + '<span>' + esc(item.badge) + '</span></p>' +
-        '<p class="neighbor-tagline">' + esc(item.tagline) + '</p>' +
-        '<p class="card-age">' + esc(item.ageNote) + '</p>' +
-      '</div>' +
+      '<span class="cat-badge ' + cls + '">' + icon(categoryIcon(item.category)) + esc(item.category) + '</span>' +
+      '<h3 class="neighbor-name">' + esc(item.name) + '</h3>' +
+      '<p class="neighbor-badge">' + icon('badge-check') + '<span>' + esc(item.badge) + '</span></p>' +
+      '<p class="neighbor-tagline">' + esc(item.tagline) + '</p>' +
+      '<p class="card-meta">' +
+        '<span>' + esc(item.ageNote) + '</span>' +
+        '<span class="sep" aria-hidden="true">·</span>' +
+        '<span>확인 ' + esc(item.verifiedDate) + '</span>' +
+      '</p>' +
       '<div class="card-actions">' +
-        '<button type="button" class="btn btn--dark btn--sm" data-detail-id="' + esc(item.id) + '">' +
-          icon('list-checks') + ' 왜 골랐나요?</button>' +
+        '<button type="button" class="btn btn--sm" data-detail-id="' + esc(item.id) + '">' +
+          icon('list-checks') + ' 선정 근거</button>' +
         source +
       '</div>' +
       '</article>';
@@ -175,6 +171,10 @@
     if (!grid) return;
     var list = DATA.neighbors.filter(neighborMatches);
     renderCategoryTabs();
+
+    var counter = $('#listCount');
+    if (counter) counter.textContent = list.length + '곳';
+
     if (!list.length) {
       grid.innerHTML = '';
       if (empty) empty.hidden = false;
@@ -197,13 +197,32 @@
   function renderCriteriaFilters() {
     var bar = $('#criteriaFilterBar');
     if (!bar) return;
-    var html = '<button type="button" class="chip' + (state.criteriaFilter === 'all' ? ' is-active' : '') + '" data-crit="all" aria-pressed="' + (state.criteriaFilter === 'all') + '">전체 (' + DATA.criteria.length + ')</button>';
+    var html = '<button type="button" class="chip' + (state.criteriaFilter === 'all' ? ' is-active' : '') +
+      '" data-crit="all" aria-pressed="' + (state.criteriaFilter === 'all') + '">전체 ' + DATA.criteria.length + '</button>';
     criteriaCategories().forEach(function (cat) {
       var count = DATA.criteria.filter(function (c) { return c.category === cat; }).length;
-      html += '<button type="button" class="chip' + (state.criteriaFilter === cat ? ' is-active' : '') + '" data-crit="' + esc(cat) + '" aria-pressed="' + (state.criteriaFilter === cat) + '">' +
-        esc(cat) + ' (' + count + ')</button>';
+      var active = state.criteriaFilter === cat;
+      html += '<button type="button" class="chip' + (active ? ' is-active' : '') + '" data-crit="' + esc(cat) +
+        '" aria-pressed="' + active + '">' + esc(cat) + ' ' + count + '</button>';
     });
     bar.innerHTML = html;
+  }
+
+  function criteriaRow(c) {
+    var link = c.url
+      ? '<a class="crit-link" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">기준 원문 ' + icon('external-link') + '</a>'
+      : '<span class="crit-note">지자체별 공고문 참고</span>';
+    return '<li class="crit-row">' +
+      '<div class="crit-meta">' +
+        '<div class="crit-org"><span class="crit-cat">' + esc(c.category) + '</span>' + esc(c.org) + '</div>' +
+        '<p class="crit-sub">' + esc(c.cycle) + ' · 대상 ' + esc(c.target) + '</p>' +
+        link +
+      '</div>' +
+      '<div class="crit-body">' +
+        '<p class="crit-line"><span class="crit-label">선정</span><span>' + esc(c.criteria) + '</span></p>' +
+        '<p class="crit-line crit-line--warn"><span class="crit-label">결격</span><span>' + esc(c.disqualify) + '</span></p>' +
+      '</div>' +
+      '</li>';
   }
 
   function renderCriteria() {
@@ -213,98 +232,7 @@
     var list = DATA.criteria.filter(function (c) {
       return state.criteriaFilter === 'all' || c.category === state.criteriaFilter;
     });
-    box.innerHTML = list.map(function (c) {
-      var link = c.url
-        ? '<a class="crit-link" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">공식 기준 확인하기 ' + icon('external-link') + '</a>'
-        : '<span class="crit-note">지자체별 공고문 참고</span>';
-      return '<div class="crit-card">' +
-        '<div>' +
-          '<div class="crit-top">' +
-            '<span class="crit-cat">' + esc(c.category) + '</span>' +
-            '<span class="crit-cycle">' + esc(c.cycle) + '</span>' +
-          '</div>' +
-          '<h3 class="crit-org">' + esc(c.org) + '</h3>' +
-          '<p class="crit-target">대상: ' + esc(c.target) + '</p>' +
-          '<div class="crit-rows">' +
-            '<div class="is-good"><b>선정 기준:</b> ' + esc(c.criteria) + '</div>' +
-            '<div class="is-warn"><b>결격·보류:</b> ' + esc(c.disqualify) + '</div>' +
-          '</div>' +
-        '</div>' +
-        link +
-        '</div>';
-    }).join('');
-  }
-
-  /* -------------------------------------------------------- 시뮬레이터 */
-
-  function simItems() {
-    var map = simChecklists();
-    return map[state.simCategory] || [];
-  }
-
-  function renderSimTabs() {
-    var bar = $('#simCategoryTabs');
-    if (!bar) return;
-    bar.innerHTML = categories().map(function (meta) {
-      var active = meta.key === state.simCategory;
-      return '<button type="button" class="sim-tab' + (active ? ' is-active' : '') + '" data-simcat="' + esc(meta.key) + '" ' +
-        'role="tab" aria-selected="' + (active ? 'true' : 'false') + '">' + esc(meta.key) + ' 기준</button>';
-    }).join('');
-  }
-
-  function renderSimulator() {
-    var box = $('#simChecklistItems');
-    if (!box) return;
-    renderSimTabs();
-
-    var items = simItems();
-    box.innerHTML = items.map(function (label, idx) {
-      return '<label class="sim-item">' +
-        '<input type="checkbox" data-sim-idx="' + idx + '"' + (state.simChecked[idx] ? ' checked' : '') + ' />' +
-        '<span>' + esc(label) + '</span>' +
-        '</label>';
-    }).join('');
-
-    var passed = items.filter(function (_, idx) { return state.simChecked[idx]; }).length;
-    var total = items.length || 1;
-    var pct = Math.round((passed / total) * 100);
-
-    var score = $('#simScoreText');
-    if (score) score.textContent = passed + ' / ' + items.length + ' 통과';
-
-    var fill = $('#simProgressBar');
-    if (fill) {
-      fill.style.width = (state.simDisqualified ? 100 : pct) + '%';
-      fill.classList.toggle('is-danger', !!state.simDisqualified);
-    }
-    var bar = $('#simBar');
-    if (bar) bar.setAttribute('aria-valuenow', String(state.simDisqualified ? 100 : pct));
-
-    var verdict = $('#simVerdictText');
-    if (!verdict) return;
-    verdict.className = 'sim-verdict';
-    if (state.simDisqualified) {
-      verdict.textContent = '결격 사유가 확인되어 빛나는 이웃 소개 기준에 맞지 않습니다.';
-      verdict.classList.add('is-danger');
-    } else if (items.length && passed === items.length) {
-      verdict.textContent = '모든 확인 항목을 통과했습니다. 공식 근거로 확인 가능한 후보입니다.';
-      verdict.classList.add('is-good');
-    } else if (passed >= 3) {
-      verdict.textContent = '유망한 후보입니다. 남은 항목까지 공식 자료로 확인되면 소개할 수 있습니다.';
-      verdict.classList.add('is-warn');
-    } else {
-      verdict.textContent = '항목을 체크하면 바로 판정해 드립니다.';
-    }
-  }
-
-  /* ------------------------------------------------------------- 팁 */
-
-  function renderTips() {
-    var list = $('#tipList');
-    if (!list) return;
-    list.innerHTML = tips().map(function (t) {
-      return '<li>' + icon('check') + '<span>' + esc(t) + '</span></li>';
-    }).join('');
+    box.innerHTML = list.map(criteriaRow).join('');
   }
 
   /* ------------------------------------------------------------- 모달 */
@@ -347,8 +275,6 @@
     }
   }
 
-  /* ------------------------------------------------------- 상세 모달 */
-
   function findNeighbor(id) {
     for (var i = 0; i < DATA.neighbors.length; i++) {
       if (DATA.neighbors[i].id === id) return DATA.neighbors[i];
@@ -366,19 +292,19 @@
       '<h3 class="detail-name">' + esc(item.name) + '</h3>' +
       '<p class="detail-tagline">' + esc(item.tagline) + '</p>' +
       '<div class="detail-box">' +
-        '<div class="detail-box__title">' + icon('square-check') + '확인한 체크리스트</div>' +
+        '<div class="detail-box__title">' + icon('square-check') + '확인한 항목</div>' +
         '<ul class="detail-checks">' +
           (item.checklist || []).map(function (c) {
             return '<li>' + icon('check') + '<span>' + esc(c) + '</span></li>';
           }).join('') +
         '</ul>' +
-        '<div class="detail-disq"><strong>결격 사유 점검:</strong> ' + esc(item.disqualifyNote) + '</div>' +
-        '<div class="detail-disq"><strong>대상:</strong> ' + esc(item.ageNote) + '</div>' +
+        '<div class="detail-disq"><strong>결격 사유 점검</strong> · ' + esc(item.disqualifyNote) + '</div>' +
+        '<div class="detail-disq"><strong>대상</strong> · ' + esc(item.ageNote) + '</div>' +
       '</div>' +
       '<div class="detail-foot">' +
-        '<span>최종 확인일: <strong>' + esc(item.verifiedDate) + '</strong></span>' +
+        '<span>최종 확인일 <strong>' + esc(item.verifiedDate) + '</strong></span>' +
         '<div class="detail-foot__actions">' +
-          '<button type="button" class="btn btn--ghost btn--sm" data-copy-source="' + esc(item.id) + '">' + icon('link') + '근거 링크 복사</button>' +
+          '<button type="button" class="btn btn--sm" data-copy-source="' + esc(item.id) + '">' + icon('link') + '근거 링크 복사</button>' +
           (item.sourceUrl
             ? '<a class="btn btn--sage btn--sm" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' +
                 esc(item.sourceName) + ' ' + icon('external-link') + '</a>'
@@ -450,47 +376,6 @@
       });
     }
 
-    var simTabs = $('#simCategoryTabs');
-    if (simTabs) {
-      simTabs.addEventListener('click', function (e) {
-        var btn = e.target.closest('[data-simcat]');
-        if (!btn) return;
-        state.simCategory = btn.dataset.simcat;
-        state.simChecked = [];
-        state.simDisqualified = false;
-        var disq = $('#simDisqualifyCheck');
-        if (disq) disq.checked = false;
-        renderSimulator();
-      });
-    }
-
-    var simList = $('#simChecklistItems');
-    if (simList) {
-      simList.addEventListener('change', function (e) {
-        if (!e.target.matches('[data-sim-idx]')) return;
-        state.simChecked[Number(e.target.dataset.simIdx)] = e.target.checked;
-        renderSimulator();
-      });
-    }
-
-    var disqCheck = $('#simDisqualifyCheck');
-    if (disqCheck) {
-      disqCheck.addEventListener('change', function (e) {
-        state.simDisqualified = e.target.checked;
-        renderSimulator();
-      });
-    }
-
-    var resetBtn = $('#simResetBtn');
-    if (resetBtn) {
-      resetBtn.addEventListener('click', function () {
-        state.simChecked = [];
-        state.simDisqualified = false;
-        if (disqCheck) disqCheck.checked = false;
-        renderSimulator();
-      });
-    }
-
     var detailModal = $('#detailModal');
     var closeDetail = $('#closeDetailModalBtn');
     if (closeDetail) closeDetail.addEventListener('click', function () { closeModal(detailModal); });
@@ -531,8 +416,8 @@
       ? 'index.html을 파일로 직접 열면 데이터를 읽을 수 없습니다. 같은 폴더에서 <code>python3 -m http.server 8000</code>을 실행한 뒤 <code>http://localhost:8000</code>으로 열어 주세요.'
       : '잠시 후 다시 시도해 주세요. 계속되면 <code>data/*.json</code> 파일의 형식(쉼표·따옴표)을 확인해 주세요.';
     var box = '<div class="state-box state-box--error">' +
-      '<strong>데이터를 불러오지 못했습니다.</strong><br />' + hint +
-      '<br /><button type="button" class="btn btn--white btn--sm" id="retryLoadBtn">' + icon('rotate') + ' 다시 시도</button>' +
+      '<strong>목록을 불러오지 못했습니다.</strong><br />' + hint +
+      '<br /><button type="button" class="btn btn--sm" id="retryLoadBtn">' + icon('rotate') + ' 다시 시도</button>' +
       '</div>';
     if (grid) grid.innerHTML = box;
     if (crit) crit.innerHTML = '';
@@ -541,7 +426,7 @@
     var retry = $('#retryLoadBtn');
     if (retry) {
       retry.addEventListener('click', function () {
-        boot(true);
+        boot();
       });
     }
     if (window.console && console.warn) console.warn('[빛나는 이웃] 데이터 로드 실패:', error);
@@ -552,22 +437,24 @@
   function applySiteMeta() {
     var site = (DATA.site && DATA.site.site) || {};
     var reviewed = site.lastReviewed || (DATA.site && DATA.site.lastReviewed);
-    var el = $('#footerReviewed');
-    if (el && reviewed) el.textContent = reviewed;
+
+    var count = $('#metaNeighborCount');
+    if (count) count.textContent = DATA.neighbors.length;
+
+    var total = $('#metaCriteriaCount');
+    if (total) total.textContent = DATA.criteria.length;
+
+    ['#footerReviewed', '#footerReviewedNote'].forEach(function (sel) {
+      var el = $(sel);
+      if (el && reviewed) el.textContent = reviewed;
+    });
   }
 
-  function boot(isRetry) {
-    if (isRetry) {
-      renderNeighbors();
-      renderCriteria();
-      renderSimulator();
-    }
+  function boot() {
     loadAll().then(function () {
       applySiteMeta();
       renderNeighbors();
       renderCriteria();
-      renderSimulator();
-      renderTips();
       document.documentElement.dataset.snReady = 'true';
     }).catch(function (err) {
       renderDataError(err);
@@ -575,9 +462,9 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { boot(false); });
+    document.addEventListener('DOMContentLoaded', boot);
   } else {
-    boot(false);
+    boot();
   }
 
   bindEvents();
