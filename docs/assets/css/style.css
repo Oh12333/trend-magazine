@@ -487,6 +487,7 @@ strong {
 .hero-title em {
   font-style: normal;
   color: var(--sage-600);
+  white-space: nowrap;
 }
 
 .hero-lead {
