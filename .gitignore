@@ -1,5 +1,10 @@
 node_modules/
+data/collect-report.json
+data/collect-report.md
+data/screen-report.json
+data/screen-report.md
+data/pick.json
+data/recheck-*.json
+data/recheck-*.md
+*.tmp-*
 .DS_Store
-*.log
-tmp/
-.preview/

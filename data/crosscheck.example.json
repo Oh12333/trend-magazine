@@ -1,0 +1,11 @@
+{
+  "_안내": "data/crosscheck.json 으로 복사해 날짜(게시일) 또는 후보 id 아래에 확인한 항목만 true로 바꾸세요. 하나라도 비어 있으면 게시물은 draft로 남습니다.",
+  "2026-12-11": {
+    "officialList": false,
+    "twoSources": false,
+    "disqualifierDecisions": false,
+    "ageAndActivity": false,
+    "religion": false,
+    "postRules": false
+  }
+}

@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06",
+  "note": "여기의 후보는 전부 [샘플] 가상 대상입니다. 실제 운영을 시작할 때 지우고 collect/import로 채우세요.",
+  "candidates": [
+    {
+      "id": "sample-company-a",
+      "name": "[샘플] 기업 A",
+      "category": "기업",
+      "officialUrl": "https://example.com/company-a",
+      "evidence": [
+        {
+          "sourceId": "bcorp-kr",
+          "tier": 1,
+          "type": "인증",
+          "primary": true,
+          "status": "valid",
+          "expiresAt": "2028-06-30"
+        },
+        {
+          "sourceId": "family-friendly",
+          "tier": 2,
+          "type": "인증",
+          "primary": false,
+          "status": "valid",
+          "expiresAt": "2027-12-31"
+        }
+      ],
+      "consecutive": true,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "disqualified": false,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "1등급 + 2등급 추가 + 연속 가점 → 인증 70 상한 확인용",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 환경 프로젝트와 취약계층 고용을 꾸준히 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 임팩트 보고서를 공개해 활동을 확인할 수 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)",
+      "screen": {
+        "checkedAt": "2026-12-06",
+        "status": 404,
+        "title": "Example Domain",
+        "flags": []
+      }
+    },
+    {
+      "id": "sample-company-b",
+      "name": "[샘플] 기업 B",
+      "category": "기업",
+      "officialUrl": "https://example.com/company-b",
+      "evidence": [
+        {
+          "sourceId": "social-enterprise",
+          "tier": 2,
+          "type": "인증",
+          "primary": true,
+          "status": "valid",
+          "expiresAt": "2027-08-31"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "2등급 단독 65점",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 환경 프로젝트와 취약계층 고용을 꾸준히 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 임팩트 보고서를 공개해 활동을 확인할 수 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)",
+      "screen": {
+        "checkedAt": "2026-12-06",
+        "status": 404,
+        "title": "Example Domain",
+        "flags": []
+      }
+    },
+    {
+      "id": "sample-company-c",
+      "name": "[샘플] 기업 C",
+      "category": "기업",
+      "officialUrl": "https://example.com/company-c",
+      "evidence": [
+        {
+          "sourceId": "bcorp-kr",
+          "tier": 1,
+          "type": "인증",
+          "primary": true,
+          "status": "expired",
+          "expiresAt": "2025-03-31"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "인증 만료 → 유효 근거 없음",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 환경 프로젝트와 취약계층 고용을 꾸준히 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 임팩트 보고서를 공개해 활동을 확인할 수 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)",
+      "screen": {
+        "checkedAt": "2026-12-06",
+        "status": 404,
+        "title": "Example Domain",
+        "flags": []
+      }
+    },
+    {
+      "id": "sample-company-d",
+      "name": "[샘플] 기업 D",
+      "category": "기업",
+      "officialUrl": "https://example.com/company-d",
+      "evidence": [
+        {
+          "sourceId": "bcorp-kr",
+          "tier": 1,
+          "type": "인증",
+          "primary": true,
+          "status": "valid",
+          "expiresAt": "2028-01-31"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "disqualified": true,
+      "disqualifyReason": "최근 3년 내 미해결 소비자 피해 논란(샘플)",
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "결격 우선순위 확인용",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 환경 프로젝트와 취약계층 고용을 꾸준히 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 임팩트 보고서를 공개해 활동을 확인할 수 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)",
+      "screen": {
+        "checkedAt": "2026-12-06",
+        "status": 404,
+        "title": "Example Domain",
+        "flags": []
+      }
+    },
+    {
+      "id": "sample-group-a",
+      "name": "[샘플] 단체 A",
+      "category": "단체",
+      "officialUrl": "https://example.com/group-a",
+      "evidence": [
+        {
+          "sourceId": "guidestar-star",
+          "tier": 1,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2024-05-29"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "3년 이내 수상 → 최신성 15",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 아동과 가정을 위한 지원 사업을 10년 넘게 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 결산과 활동 보고서를 공개해 왔습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)",
+      "screen": {
+        "checkedAt": "2026-12-06",
+        "status": 404,
+        "title": "Example Domain",
+        "flags": []
+      }
+    },
+    {
+      "id": "sample-group-b",
+      "name": "[샘플] 단체 B",
+      "category": "단체",
+      "officialUrl": "https://example.com/group-b",
+      "evidence": [
+        {
+          "sourceId": "guidestar-star",
+          "tier": 1,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2021-05-28"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "3년 초과 수상 → 유효 근거 없음",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 아동과 가정을 위한 지원 사업을 10년 넘게 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 결산과 활동 보고서를 공개해 왔습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)",
+      "screen": {
+        "checkedAt": "2026-12-06",
+        "status": 404,
+        "title": "Example Domain",
+        "flags": []
+      }
+    },
+    {
+      "id": "sample-group-c",
+      "name": "[샘플] 단체 C",
+      "category": "단체",
+      "officialUrl": "https://example.com/group-c",
+      "evidence": [
+        {
+          "sourceId": "guidestar-star",
+          "tier": 1,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2026-05-29"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": false,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "최근 활동 미확인",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 아동과 가정을 위한 지원 사업을 10년 넘게 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 결산과 활동 보고서를 공개해 왔습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-group-d",
+      "name": "[샘플] 단체 D",
+      "category": "단체",
+      "officialUrl": "https://example.com/group-d",
+      "evidence": [
+        {
+          "sourceId": "sharing-national-award",
+          "tier": 1,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2026-11-05"
+        },
+        {
+          "sourceId": "volunteer-award",
+          "tier": 1,
+          "type": "수상",
+          "primary": false,
+          "status": "valid",
+          "awardedAt": "2026-12-05"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 19,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": true,
+      "verifiedDate": "2026-12-06",
+      "memo": "15세 초과 제외 확인용",
+      "reason": [
+        {
+          "type": "사회 기여",
+          "text": "지역 아동과 가정을 위한 지원 사업을 10년 넘게 이어 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "매년 결산과 활동 보고서를 공개해 왔습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-site-a",
+      "name": "[샘플] 사이트 A",
+      "category": "사이트·앱",
+      "officialUrl": "https://example.com/site-a",
+      "evidence": [
+        {
+          "sourceId": "web-accessibility",
+          "tier": 2,
+          "type": "인증",
+          "primary": true,
+          "status": "valid",
+          "expiresAt": "2027-09-30"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": null,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "기본 조건 미확인",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "누구나 무료로 쓸 수 있는 학습 정보를 한곳에 정리해 제공합니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "최근 3개월에도 새로운 내용이 꾸준히 올라오고 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-app-b",
+      "name": "[샘플] 앱 B",
+      "category": "사이트·앱",
+      "officialUrl": "https://example.com/app-b",
+      "evidence": [
+        {
+          "sourceId": "asa-cultural-impact",
+          "tier": 2,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2026-12-03"
+        },
+        {
+          "sourceId": "i-award",
+          "tier": 3,
+          "type": "수상",
+          "primary": false,
+          "status": "valid",
+          "awardedAt": "2026-11-28"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 12,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "2등급 + 3등급 추가 → 45점",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "누구나 무료로 쓸 수 있는 학습 정보를 한곳에 정리해 제공합니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "최근 3개월에도 새로운 내용이 꾸준히 올라오고 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-app-c",
+      "name": "[샘플] 앱 C",
+      "category": "사이트·앱",
+      "officialUrl": "https://example.com/app-c",
+      "evidence": [
+        {
+          "sourceId": "i-award",
+          "tier": 3,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2026-11-28"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "3등급 단독 50점",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "누구나 무료로 쓸 수 있는 학습 정보를 한곳에 정리해 제공합니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "최근 3개월에도 새로운 내용이 꾸준히 올라오고 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-program-a",
+      "name": "[샘플] 프로그램 A",
+      "category": "방송·콘텐츠",
+      "officialUrl": "https://example.com/program-a",
+      "evidence": [
+        {
+          "sourceId": "monthly-good-program",
+          "tier": 1,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2026-09-18"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": true,
+      "verifiedDate": "2026-12-06",
+      "memo": "이달의 좋은 프로그램 1등급",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "사회 문제를 깊이 있게 다룬 공익 프로그램으로 호평을 받았습니다."
+        },
+        {
+          "type": "시의성",
+          "text": "이번 주 관심이 높은 주제를 정면으로 다뤘습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-program-b",
+      "name": "[샘플] 프로그램 B",
+      "category": "방송·콘텐츠",
+      "officialUrl": "https://example.com/program-b",
+      "evidence": [
+        {
+          "sourceId": "creator-support",
+          "tier": 3,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2025-05-07"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "3등급 + 3년 이내 → 35점",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "사회 문제를 깊이 있게 다룬 공익 프로그램으로 호평을 받았습니다."
+        },
+        {
+          "type": "시의성",
+          "text": "이번 주 관심이 높은 주제를 정면으로 다뤘습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-person-a",
+      "name": "[샘플] 인물 A",
+      "category": "인물",
+      "officialUrl": "https://example.com/person-a",
+      "evidence": [
+        {
+          "sourceId": "pop-culture-award",
+          "tier": 1,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2026-10-29"
+        },
+        {
+          "sourceId": "pd-award",
+          "tier": 1,
+          "type": "수상",
+          "primary": false,
+          "status": "valid",
+          "awardedAt": "2026-04-24"
+        }
+      ],
+      "consecutive": true,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": true,
+      "verifiedDate": "2026-12-06",
+      "memo": "1등급 2개 + 연속 → 인증 85 → 70 상한",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "공개 강연과 저술로 과학 지식을 널리 알려 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "20년 넘게 같은 분야에서 활동을 이어 오고 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    },
+    {
+      "id": "sample-person-b",
+      "name": "[샘플] 인물 B",
+      "category": "인물",
+      "officialUrl": "https://example.com/person-b",
+      "evidence": [
+        {
+          "sourceId": "talent-award",
+          "tier": 2,
+          "type": "수상",
+          "primary": true,
+          "status": "valid",
+          "awardedAt": "2021-12-20"
+        }
+      ],
+      "consecutive": false,
+      "ageRating": 15,
+      "recentActivity": true,
+      "basicConditions": true,
+      "timely": false,
+      "verifiedDate": "2026-12-06",
+      "memo": "3년 초과 → 유효 근거 없음",
+      "reason": [
+        {
+          "type": "유익함",
+          "text": "공개 강연과 저술로 과학 지식을 널리 알려 왔습니다."
+        },
+        {
+          "type": "꾸준함",
+          "text": "20년 넘게 같은 분야에서 활동을 이어 오고 있습니다."
+        }
+      ],
+      "disqualifierNotes": {
+        "legal": true,
+        "controversy": true,
+        "hate": true,
+        "sexual": true,
+        "harmful": true,
+        "politics": true,
+        "religion": true,
+        "falseInfo": true,
+        "gacha": true
+      },
+      "activityNote": "공식 채널 최근 게시물 2026-11-28 확인(샘플)"
+    }
+  ]
+}
