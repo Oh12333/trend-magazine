@@ -1256,6 +1256,7 @@ strong {
 }
 
 .sim-danger__title {
+  display: block;
   font-size: 0.78rem;
   font-weight: 700;
   color: var(--rose-800);
@@ -1263,6 +1264,7 @@ strong {
 }
 
 .sim-danger__desc {
+  display: block;
   margin-top: 2px;
   font-size: 0.72rem;
   line-height: 1.5;
