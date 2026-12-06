@@ -5,6 +5,7 @@ import { loadCatalog } from './lib/catalog.mjs';
 import { pickForWeek } from './lib/pick.mjs';
 import { rotationInfo, upcomingFriday } from './lib/rotation.mjs';
 import { buildPost } from './lib/post.mjs';
+import { addToPublished, toPublishedEntry } from './lib/publish.mjs';
 import { readJson, writeJson, writeText, todayKST, parseArgs } from './lib/util.mjs';
 
 const ROOT = process.cwd();
@@ -35,6 +36,25 @@ async function main() {
   if (!args['dry-run']) {
     await writeText(mdPath, post.markdown);
     await writeJson(jsonPath, post.json);
+  }
+
+  if (args.publish) {
+    if (post.status !== 'ready') {
+      console.log('※ --publish 는 크로스 체크가 끝난 ready 게시물에만 쓸 수 있습니다. published.json 은 그대로 둡니다.');
+    } else if (args['dry-run']) {
+      console.log('※ --dry-run 이라 published.json 은 바꾸지 않았습니다.');
+    } else {
+      const pubPath = join(ROOT, 'data/published.json');
+      const pubStore = await readJson(pubPath).catch(() => ({ schemaVersion: 1, items: [] }));
+      const entry = toPublishedEntry(c, { slug: friday, category: pick.category, publishedAt: friday, catalog });
+      const { items, added, reason } = addToPublished(pubStore.items || [], entry);
+      if (added) {
+        await writeJson(pubPath, { ...pubStore, items, updatedAt: today });
+        console.log(`published.json 에 추가했습니다: ${c.name}`);
+      } else {
+        console.log(`published.json 에 추가하지 않았습니다: ${reason}`);
+      }
+    }
   }
 
   console.log(post.markdown);

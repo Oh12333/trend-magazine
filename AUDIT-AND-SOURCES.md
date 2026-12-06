@@ -3,7 +3,7 @@
 - 작성일: 2026-12-06
 - 대상: 「빛나는 이웃 · 선정 방법과 조사 방법」(2026-12-06 정리본) 10장 남은 과제
 - 검증 방법: 각 주소를 실제로 요청해 HTTP 응답과 페이지 제목을 확인(`curl`, 봇 차단 사이트는 실제 브라우저). 기사·보도자료 링크는 공식 누리집·공고·수상자 명단 주소로 교체했다.
-- 결과물: `data/sources.json`(19+ 출처), `data/candidates.json`(모의 후보 15곳), `tests/`(65개 테스트), `data/candidates-sheet.xlsx`(수식 시트)
+- 결과물: `data/sources.json`(19+ 출처), `data/candidates.json`(모의 후보 15곳), `tests/`(69개 테스트), `data/candidates-sheet.xlsx`(수식 시트)
 
 ---
 
@@ -294,5 +294,5 @@
 | `data/candidates-sheet.xlsx` | `후보` 시트(수식) + `기준표` 시트 |
 | `data/candidates-sheet.csv` | 엑셀에서 바로 열리는 계산 완료 시트 |
 | `scripts/*.mjs` | 수집·스크리닝·시트·선정·게시물·재점검 |
-| `tests/*.test.mjs` | 65개 테스트 |
+| `tests/*.test.mjs` | 69개 테스트 |
 | `AUDIT-AND-SOURCES.md` | 이 문서 |

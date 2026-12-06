@@ -17,7 +17,7 @@
 
 ```bash
 node -v   # v22.x
-npm test  # 65개 테스트
+npm test  # 69개 테스트
 ```
 
 ---
@@ -81,12 +81,13 @@ npm run export-sheet        # 시트로 넘겨 점수·판정 확인
 | `npm run screen` | 후보의 공식 URL 응답·제목을 확인하고, 결격 키워드(종교·확률형·유해 등)를 표시하며, 뉴스·공시 확인 링크를 만든다. | `--limit 10`, `--dry-run` |
 | `npm run export-sheet` | CSV(UTF-8 BOM)와 XLSX(수식 포함)를 만든다. | `--csv` (CSV만), `--out 경로` |
 | `npm run pick` | 그 주 금요일의 순환 분야에서 `후보` 판정 최고 점수를 고른다. 비면 다음 분야로 넘어간다. | `--date 2026-12-11`, `--category 단체`, `--today` |
-| `npm run post` | 게시물 Markdown·JSON을 만든다. 크로스 체크가 다 차면 `ready`, 아니면 `draft`. | `--date`, `--crosscheck 파일`, `--dry-run` |
+| `npm run post` | 게시물 Markdown·JSON을 만든다. 크로스 체크가 다 차면 `ready`, 아니면 `draft`. | `--date`, `--crosscheck 파일`, `--publish`, `--dry-run` |
 | `npm run recheck` | 소개한 대상의 인증 만료·URL 상태를 점검하고 새 뉴스 링크를 만든다. | `--date`, `--dry-run` |
 | `npm run import -- 파일.csv` | 공식 명단 CSV를 후보로 합친다. | `--category`, `--date` |
 | `npm test` | 점수·판정·회전·중복·시트·게시물 형식 테스트 | |
 
 `--dry-run` 은 화면에만 보여 주고 파일을 바꾸지 않습니다.
+`npm run post -- --publish` 는 `ready` 게시물을 `published.json` 에 자동으로 기록해 다음 주에 다시 뽑히지 않게 합니다(초안에는 적용되지 않음).
 
 ---
 
