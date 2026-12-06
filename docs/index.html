@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-06-2" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-06-3" />
 
   <script type="application/ld+json">
   {
@@ -219,7 +219,7 @@
       </div>
 
       <div class="toolbar">
-        <div class="tabs" id="categoryTabs" role="tablist" aria-label="분야 필터"></div>
+        <div class="tabs" id="categoryTabs" role="group" aria-label="분야 필터"></div>
       </div>
 
       <div id="neighborsGrid" class="cards" aria-live="polite"></div>
@@ -244,7 +244,7 @@
               운영자의 주관적 감이 아니라, 아래 공인 기관의 공개 심사·결격 기준을 참고해 후보를 검증합니다.
             </p>
           </div>
-          <div class="crit-filters" id="criteriaFilterBar" role="tablist" aria-label="기관 분야 필터"></div>
+          <div class="crit-filters" id="criteriaFilterBar" role="group" aria-label="기관 분야 필터"></div>
         </div>
         <div id="criteriaList" class="crit-list"></div>
       </div>
@@ -254,7 +254,7 @@
     <section id="simulator" class="wrap section" aria-labelledby="simTitle">
       <div class="sim">
         <div class="sim-grid">
-          <div>
+          <div class="sim-aside">
             <span class="sim-pill">
               <svg class="icon" aria-hidden="true"><use href="#i-clipboard-check"></use></svg> 직접 해보는 투명 검증
             </span>
@@ -444,6 +444,6 @@
     <span id="toastMsg"></span>
   </div>
 
-  <script src="assets/js/app.js?v=2026-12-06-2" defer></script>
+  <script src="assets/js/app.js?v=2026-12-06-3" defer></script>
 </body>
 </html>

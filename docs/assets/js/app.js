@@ -203,7 +203,8 @@
     var d = Math.floor(totalMin / 1440);
     var h = Math.floor((totalMin % 1440) / 60);
     var m = totalMin % 60;
-    return d + '일 ' + h + '시간 ' + m + '분';
+    if (d > 0) return d + '일 ' + h + '시간 ' + m + '분';
+    return h + '시간 ' + m + '분';
   }
 
   function renderRotation() {
@@ -246,10 +247,10 @@
     var bar = $('#categoryTabs');
     if (!bar) return;
     var total = DATA.neighbors.length;
-    var html = '<button type="button" class="tab' + (state.activeCategory === 'all' ? ' is-active' : '') + '" data-cat="all">전체 <span class="tab__n">(' + total + ')</span></button>';
+    var html = '<button type="button" class="tab' + (state.activeCategory === 'all' ? ' is-active' : '') + '" data-cat="all" aria-pressed="' + (state.activeCategory === 'all') + '">전체 <span class="tab__n">(' + total + ')</span></button>';
     categories().forEach(function (meta) {
       var count = DATA.neighbors.filter(function (n) { return n.category === meta.key; }).length;
-      html += '<button type="button" class="tab' + (state.activeCategory === meta.key ? ' is-active' : '') + '" data-cat="' + esc(meta.key) + '">' +
+      html += '<button type="button" class="tab' + (state.activeCategory === meta.key ? ' is-active' : '') + '" data-cat="' + esc(meta.key) + '" aria-pressed="' + (state.activeCategory === meta.key) + '">' +
         esc((meta.mark ? meta.mark + ' ' : '') + meta.key) + ' <span class="tab__n">(' + count + ')</span></button>';
     });
     bar.innerHTML = html;
@@ -315,10 +316,10 @@
   function renderCriteriaFilters() {
     var bar = $('#criteriaFilterBar');
     if (!bar) return;
-    var html = '<button type="button" class="chip' + (state.criteriaFilter === 'all' ? ' is-active' : '') + '" data-crit="all">전체 (' + DATA.criteria.length + ')</button>';
+    var html = '<button type="button" class="chip' + (state.criteriaFilter === 'all' ? ' is-active' : '') + '" data-crit="all" aria-pressed="' + (state.criteriaFilter === 'all') + '">전체 (' + DATA.criteria.length + ')</button>';
     criteriaCategories().forEach(function (cat) {
       var count = DATA.criteria.filter(function (c) { return c.category === cat; }).length;
-      html += '<button type="button" class="chip' + (state.criteriaFilter === cat ? ' is-active' : '') + '" data-crit="' + esc(cat) + '">' +
+      html += '<button type="button" class="chip' + (state.criteriaFilter === cat ? ' is-active' : '') + '" data-crit="' + esc(cat) + '" aria-pressed="' + (state.criteriaFilter === cat) + '">' +
         esc(cat) + ' (' + count + ')</button>';
     });
     bar.innerHTML = html;
