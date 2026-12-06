@@ -653,12 +653,13 @@ strong {
 .hero-photo__overlay {
   position: absolute;
   inset: auto 0 0 0;
-  padding: 20px 18px 16px;
+  padding: 56px 18px 16px;
   background: linear-gradient(
     to top,
     rgba(18, 16, 14, 0.96),
-    rgba(24, 21, 19, 0.78) 42%,
-    rgba(28, 25, 23, 0.34) 72%,
+    rgba(22, 19, 17, 0.9) 38%,
+    rgba(28, 25, 23, 0.62) 62%,
+    rgba(28, 25, 23, 0.18) 84%,
     transparent
   );
   color: #fff;
