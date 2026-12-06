@@ -52,6 +52,7 @@
 | `developer.apple.com/app-store-awards/` | 404 | `developer.apple.com/app-store/app-store-awards-2026/` |
 | `play.google.com/store/apps/editorial` | 400 (지원 종료) | 구글코리아 블로그 수상작 글 + 스토어 '올해를 빛낸' |
 | `data.go.kr` (사회적기업) | 파일데이터라 API 키 필요 | 사회적기업 포털 검색 + 고용노동부 사전공표 엑셀 |
+| `kpda.co/new/sub/award/korea2026/awards.html` | 2026년(38회) 수상 페이지가 이 경로에 없음(404) | 공지 게시글(38회 수상작 전체) + 2025년 아카이브 페이지 |
 | 뉴스 기사 링크(이달의 좋은 프로그램, 스타공익법인) | 기사는 사라질 수 있음 | 기관 게시판·수상자 명단 페이지 |
 
 ### 2-2. 기관 명칭 변경(2025 조직개편)
@@ -132,7 +133,7 @@
 
 | id | 기관·제도 | 분야 | 등급 | 주기 | 공식 주소 | HTTP |
 |---|---|---|---|---|---|---|
-| pd-award | 한국PD연합회 — 한국PD대상 | 방송·콘텐츠·인물 | 1 | 연 1회(4월) | https://www.kpda.co/new/sub/award/korea2026/awards.html | 200 |
+| pd-award | 한국PD연합회 — 한국PD대상 | 방송·콘텐츠·인물 | 1 | 연 1회(4월) | https://www.kpda.co/new/gb/bbs/board.php?bo_table=notice&wr_id=875 | 200 |
 | kba-broadcast-award | 한국방송협회 — 한국방송대상 | 방송·콘텐츠·인물 | 1 | 연 1회(9월) | http://www.kba.or.kr/bbs/board.php?bo_table=m05_05&wr_id=95 | 200 |
 | seoul-drama-awards | 서울드라마어워즈 | 방송·콘텐츠·인물 | 2 | 연 1회(9월) | https://www.seouldrama.org/awards/works.php | 200 |
 | baeksang | 백상예술대상 | 방송·콘텐츠·인물 | 2 | 연 1회(5월) | https://baeksangawards.co.kr/ | 200 |
