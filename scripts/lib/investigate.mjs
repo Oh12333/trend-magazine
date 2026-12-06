@@ -371,7 +371,7 @@ export function renderReportMarkdown(report) {
     `- 조사한 후보: **${totals.investigated}곳** · 정리됨 ${totals.clean} · 유망 ${totals.promising} · 확인 필요 ${totals.flagged}`,
     `- 뉴스 조회 구간: 최근 ${report.windowDays}일 (Google 뉴스 RSS${results.some((r) => r.news?.source === 'naver') ? '·네이버 뉴스 API' : ''})`,
     '- 이 보고서는 **1차 초안**입니다. 위험 키워드 적중과 "최근 활동"은 사람이 원문을 열어 확인해야 합니다.',
-    '- 자동 조사는 `recentActivity`·`ageRating`·`basicConditions` 를 덮어쓰지 않습니다(`--force` 제외).',
+    '- 자동 조사는 `recentActivity`·`ageRating`·`basicConditions` 를 덮어쓰지 않습니다(`--apply` 로만 반영).',
     '',
   ];
 

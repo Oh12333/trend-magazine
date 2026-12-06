@@ -225,7 +225,7 @@ async function main() {
   await writeJson(reportPath, mergedReport);
 
   const md = [
-    renderReportMarkdown(report),
+    renderReportMarkdown({ ...mergedReport, category: all ? '전체 누적' : `${category} 누적`, asOf }),
     '',
     '---',
     '',

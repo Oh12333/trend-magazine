@@ -785,7 +785,7 @@
           "error": "",
           "thin": true,
           "sharedBy": 120,
-          "elapsedMs": 849
+          "elapsedMs": 479
         },
         "activityDraft": true,
         "activityBasis": [
@@ -2030,7 +2030,43 @@
       "disqualifyReason": "",
       "timely": false,
       "verifiedDate": "2026-12-06",
-      "memo": "스타공익법인 3개(공시년도 2025) · 가이드스타 스타공익법인 목록 2026-12-06 확인"
+      "memo": "스타공익법인 3개(공시년도 2025) · 가이드스타 스타공익법인 목록 2026-12-06 확인",
+      "investigation": {
+        "investigatedAt": "2026-12-06",
+        "category": "단체",
+        "official": {
+          "url": "https://www.guidestar.or.kr/web/star/list",
+          "finalUrl": "https://www.guidestar.or.kr/web/star/list",
+          "status": 200,
+          "ok": true,
+          "title": "한국가이드스타 홈페이지",
+          "error": "",
+          "thin": true,
+          "sharedBy": 120,
+          "elapsedMs": 480
+        },
+        "activityDraft": null,
+        "activityBasis": [],
+        "news": {
+          "query": "\"더불어하나회\" when:90d",
+          "source": "google-news-rss",
+          "windowDays": 90,
+          "recentCount": 0,
+          "olderCount": 0,
+          "latestDate": "",
+          "riskNewsCount": 0,
+          "riskKeywords": {},
+          "riskSamples": [],
+          "error": ""
+        },
+        "transparencyHints": [],
+        "feeds": [],
+        "yearSignals": [],
+        "dateSignals": [],
+        "hintFlags": [],
+        "status": "promising",
+        "memo": "공식 페이지 HTTP 200 「한국가이드스타 홈페이지」 · 공식 페이지 본문이 거의 비어 있음(JS 렌더링) — 개별 사이트는 사람이 확인 · 공식 주소가 후보 120곳이 함께 쓰는 목록 페이지 — 개별 기관·기업 사이트는 직접 확인 · 최근 90일 뉴스 0건 — 다른 채널(SNS·공지) 확인"
+      }
     },
     {
       "id": "재단법인-바보의나눔-2026-12-06",
