@@ -17,7 +17,7 @@
 
 ```bash
 node -v   # v22.x
-npm test  # 137개 테스트
+npm test  # 138개 테스트
 ```
 
 ---
