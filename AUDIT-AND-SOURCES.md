@@ -238,15 +238,15 @@
 | 출처 | 방식 | 결과 | 비고 |
 |---|---|---|---|
 | bcorp-kr | html-links | 200, 36건(이름 36·설명 분리) | 캡션 상자(`caption_N` 의 `h4`+`p`)에서 이름만 뽑고, 링크는 `find-a-b-corp/company` 만 고른다. 이미 소개한 트리플래닛·닷 2곳을 빼면 34곳이 남는다 |
-| monthly-good-program | html-links | 200, 3건(실제 2건) | 수상작 목록은 JS. 보도자료 목록으로 대체 |
+| monthly-good-program | html-links | 200, 0건 | 보도자료 목록의 앵커가 모두 목록 페이지 자신을 가리켜(JS 클릭) 개별 글 주소가 없다. 대신 `⚠ js_rendered_or_empty` 경고가 남는다. 보도자료를 CSV로 받는 편이 빠르다 |
 | i-award | html-links | 200, 30건 | 메뉴 링크 14개를 먼저 걷어냈고, 남은 링크 중 상당수는 수상작 목록이 아니라 부문 안내 페이지다 |
 | pd-award | html-links | 200, 4건 | 공지 목록 |
 | kba-broadcast-award | html-links | 200, 4건 | 게시판 링크 |
-| volunteer-award | html-links | 200, 3건 | 수상자 페이지 |
-| web-accessibility | html-links | 200, 3건 | 인증현황 |
-| asa-cultural-impact / asa-award | html-links | 200, 2건 / 0건 | 같은 페이지라 이름 중복으로 합쳐짐 |
-| central-best-proposal | html-links | 200, 3건 | 게시판 |
-| good-price-store | html-links | 200, 2건 | 업소 목록 |
+| volunteer-award | html-links | 200, 4건 | 수상자 페이지. 메뉴 링크 3개 제외 |
+| web-accessibility | html-links | 200, 15건 | 인증현황 보드들. 메뉴 링크 7개 제외. 인증을 받은 사이트 이름은 보드 안에서 한 번 더 확인해야 한다 |
+| asa-cultural-impact / asa-award | html-links | 200, 2건 / 2건 | 수상작 카드는 JS, 영문·메뉴 링크 13개는 걷어냄 |
+| central-best-proposal | html-links | 200, 11건 | 연도별 선정 결과 게시물 |
+| good-price-store | html-links | 200, 7건 | 업소 상세는 `javascript:goInfo('…')` 라 긁히지 않는다. 남는 7건은 `지정현황`·`업소혜택` 같은 사이트 안내 페이지이므로 이 출처는 CSV로 받는다 |
 | national-recommend-award | manual | 수동 | 추천·심사 진행형 |
 | family-friendly | manual | 수동 | 검색 폼 |
 | talent-award | manual | 수동 | 연도별 보도자료 |
@@ -264,8 +264,8 @@
 
 | 문제 | 원인 | 수정 |
 |---|---|---|
-| B Corp 후보 이름이 `임팩트 스퀘어 임팩트 비즈니스 컨설팅` 처럼 설명과 붙음 | 카드의 제목·설명을 한 덩아리로 읽음 | `caption_N` 상자의 `h4`(이름)와 `p`(설명)를 나눠 읽고, 설명은 `summary` 로 둠 |
-| `마이페이지`·`로그아웃`·`자주 묻는 질문`·`글쓰기` 가 후보로 들어감 | 앵커 텍스트를 그대로 이름으로 썀 | 메뉴·약관·로그인 링크와 `#` 이동·JS 템플릿 조각을 **먼저** 걷어낸 뒤 `maxItems` 적용 |
+| B Corp 후보 이름이 `임팩트 스퀘어 임팩트 비즈니스 컨설팅` 처럼 설명과 붙음 | 카드의 제목·설명을 한 덩어리로 읽음 | `caption_N` 상자의 `h4`(이름)와 `p`(설명)를 나눠 읽고, 설명은 `summary` 로 둠 |
+| `마이페이지`·`로그아웃`·`자주 묻는 질문`·`글쓰기` 가 후보로 들어감 | 앵커 텍스트를 그대로 이름으로 씀 | 메뉴·약관·로그인 링크와 `#` 이동·JS 템플릿 조각을 **먼저** 걷어낸 뒤 `maxItems` 적용 |
 | B Corp 목록이 60건 상한에 걸려 아로마티카 뒤가 잘림 | 상한을 60으로 고정 | 상한을 1000으로 늘리고, 걸러낸 뒤에 상한 적용 |
 | `닷` 이 `닷 (Dot)` 과 같은 곳으로 안 보여 중복 소개 위험 | 괄호 안 별칭을 지우지 않음 | 괄호 별칭·`aliases`·공식 주소 도메인까지 보고 같은 대상 판단 |
 | `접근성인증`(→성인)·`정보통신부`(→신부) 오탑 | 낱말 일부까지 substring 으로 검사 | 오탑 낱말 목록(`INNOCENT_COMPOUNDS`)에 덮인 적중은 세지 않음 |
