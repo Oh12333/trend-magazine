@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /graphify-out/
+
+Sitemap: https://manmool333.co.kr/sitemap.xml

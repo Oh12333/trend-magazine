@@ -1,0 +1,53 @@
+[
+  {
+    "date": "2026-12-10",
+    "label": "12월 10일 목요일",
+    "label_en": "Thursday 10 December",
+    "items": [
+      { "rank": 1, "title": "한파와 대설", "title_en": "Cold snap and heavy snow", "why": "중부지방을 중심으로 아침 기온이 크게 떨어지고 눈이 예보된 곳이 있습니다. 출근길 빙판과 난방 안전을 함께 살피세요.", "why_en": "Temperatures drop sharply in the central region with snow forecast in places — watch for icy roads and check your heating.", "source": "기상청 날씨누리", "url": "https://www.weather.go.kr/", "delta": "new" },
+      { "rank": 2, "title": "김장철 배추 값", "title_en": "Cabbage prices in kimchi season", "why": "11월 중순부터 12월 초가 김장의 절정입니다. 배추·무 도매가격은 KAMIS에서 매일 확인할 수 있습니다.", "why_en": "Mid-November to early December is peak kimchi-making; daily wholesale prices for cabbage and radish are on KAMIS.", "source": "KAMIS 농산물유통정보", "url": "https://www.kamis.or.kr/", "delta": "▲2" },
+      { "rank": 3, "title": "동지 팥죽", "title_en": "Red-bean porridge for Dongji", "why": "올해 동지는 12월 22일입니다. 밤이 가장 긴 날로, 팥죽을 쑤어 나눠 먹던 풍습이 남아 있습니다.", "why_en": "Dongji falls on 22 December this year — the longest night, still marked with red-bean porridge.", "source": "한국천문연구원", "url": "https://astro.kasi.re.kr/", "delta": "new" },
+      { "rank": 4, "title": "연말정산 미리보기", "title_en": "Year-end tax preview", "why": "국세청 홈택스에서 미리보기 서비스를 운영합니다. 의료비·교육비·연금저축 공제를 미리 점검해 두면 2월이 가벼워집니다.", "why_en": "Hometax runs a preview so you can check medical, education and pension deductions before the February filing.", "source": "국세청 홈택스", "url": "https://www.hometax.go.kr/", "delta": "▲1" },
+      { "rank": 5, "title": "송년회와 연말 모임", "title_en": "Year-end gatherings", "why": "12월 둘째 주부터 모임이 몰립니다. 식당 예약과 이동 시간을 미리 잡아 두세요.", "why_en": "Gatherings crowd into the second half of December — book tables and travel time early.", "source": "한국관광공사", "url": "https://www.visitkorea.or.kr/", "delta": "▲3" },
+      { "rank": 6, "title": "서울 빛초롱축제", "title_en": "Seoul Lantern Festival", "why": "겨울 청계천을 따라 등불이 놓입니다. 해마다 주제가 바뀌고, 저녁 5시 이후가 가장 붐빕니다.", "why_en": "Lanterns line Cheonggyecheon through winter, with a new theme each year; busiest after 5 p.m.", "source": "서울시 문화본부", "url": "https://www.seoul.go.kr/", "delta": "new" },
+      { "rank": 7, "title": "독감 예방접종", "title_en": "Flu vaccination", "why": "12월에도 접종은 의미가 있습니다. 고령자와 어린이는 가까운 지정 의료기관에서 맞을 수 있습니다.", "why_en": "Vaccination still helps in December; older adults and children can go to a designated clinic.", "source": "질병관리청", "url": "https://www.kdca.go.kr/", "delta": "▼1" },
+      { "rank": 8, "title": "연차 소진", "title_en": "Using up annual leave", "why": "올해 남은 연차는 12월 31일로 끝납니다. 회사 규정에 따라 이월 여부가 다르니 인사팀에 확인하세요.", "why_en": "Unused leave expires on 31 December; carry-over depends on company policy, so check with HR.", "source": "고용노동부", "url": "https://www.moel.go.kr/", "delta": "▲2" },
+      { "rank": 9, "title": "겨울 난방 안전", "title_en": "Winter heating safety", "why": "보일러 점검과 가스 누설 경보기 확인은 해가 바뀌기 전에 해 두면 좋습니다.", "why_en": "Check the boiler and the gas alarm before the year turns.", "source": "한국가스안전공사", "url": "https://www.gasafety.or.kr/", "delta": "" },
+      { "rank": 10, "title": "12월 31일 해넘이", "title_en": "The last sunset of the year", "why": "한 해의 마지막 해가 지는 시각은 지역마다 다릅니다. 해넘이 명소는 한 시간 전부터 붐빕니다.", "why_en": "The last sunset comes at a different minute in each region; sunset spots fill an hour ahead.", "source": "한국천문연구원", "url": "https://astro.kasi.re.kr/", "delta": "new" }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "label": "12월 9일 수요일",
+    "label_en": "Wednesday 9 December",
+    "items": [
+      { "rank": 1, "title": "첫눈 소식", "title_en": "First snow", "why": "서울과 중부지방에 첫눈이 관측될 수 있습니다. 눈은 길 위에서 가장 오래 남으니 보행에 주의하세요.", "why_en": "First snow may be recorded in Seoul and the central region; it lingers longest on paths.", "source": "기상청 날씨누리", "url": "https://www.weather.go.kr/", "delta": "new" },
+      { "rank": 2, "title": "겨울 전기요금", "title_en": "Winter electricity bills", "why": "난방 사용이 늘어나는 달입니다. 대기전력 차단과 적정 실내온도(20℃ 안팎)가 요금을 줄입니다.", "why_en": "Heating pushes bills up; cutting standby power and keeping rooms near 20 °C helps.", "source": "한국전력 사이버지점", "url": "https://cyber.kepco.co.kr/", "delta": "▲1" },
+      { "rank": 3, "title": "동지 팥죽 재료", "title_en": "Ingredients for solstice porridge", "why": "동지가 다가오며 팥과 새알심 재료를 찾는 사람이 늘어납니다.", "why_en": "With Dongji approaching, shoppers look for red beans and rice-flour balls.", "source": "KAMIS 농산물유통정보", "url": "https://www.kamis.or.kr/", "delta": "▲2" },
+      { "rank": 4, "title": "온누리상품권", "title_en": "Traditional market gift vouchers", "why": "12월에는 전통시장 사용이 몰립니다. 상품권 할인 판매 일정은 공단 공지에서 확인하세요.", "why_en": "Traditional markets are busiest in December; discount voucher schedules are posted by the agency.", "source": "소상공인시장진흥공단", "url": "https://www.semas.or.kr/", "delta": "new" },
+      { "rank": 5, "title": "전국 눈꽃 명소", "title_en": "Snow-covered trails", "why": "설악산과 오대산은 눈이 쌓인 뒤가 가장 좋습니다. 입산 통제 여부를 먼저 확인하세요.", "why_en": "Seoraksan and Odaesan are best after snow; check trail closures first.", "source": "국립공원공단", "url": "https://www.knps.or.kr/", "delta": "▲4" },
+      { "rank": 6, "title": "연말 문화행사", "title_en": "Year-end culture", "why": "12월에는 박물관 특별전과 송년 음악회가 겹칩니다. 예약이 필요한 행사가 많습니다.", "why_en": "Special exhibitions and year-end concerts overlap in December; many need booking.", "source": "한국관광공사", "url": "https://www.visitkorea.or.kr/", "delta": "" },
+      { "rank": 7, "title": "김장 마무리", "title_en": "Finishing the kimchi", "why": "김장을 늦게 하는 집은 이번 주가 마지막 무렵입니다. 저장 온도는 0~5℃가 좋습니다.", "why_en": "For late kimchi-makers this is the last window; store it at 0–5 °C.", "source": "농림축산식품부", "url": "https://www.mafra.go.kr/", "delta": "▼2" },
+      { "rank": 8, "title": "겨울 독서", "title_en": "Winter reading", "why": "해가 짧아지는 달, 도서관 야간 개장 시간이 늘어나는 곳이 있습니다.", "why_en": "Some libraries extend evening hours as the days shorten.", "source": "국립중앙도서관", "url": "https://www.nl.go.kr/", "delta": "new" },
+      { "rank": 9, "title": "감귤 출하", "title_en": "Tangerine season", "why": "제주 노지 감귤이 가장 단맛이 오르는 시기입니다.", "why_en": "Jeju’s open-field tangerines are at their sweetest.", "source": "제주특별자치도", "url": "https://www.jeju.go.kr/", "delta": "▲1" },
+      { "rank": 10, "title": "연말 도로 상황", "title_en": "Holiday traffic", "why": "금요일 저녁과 주말에 도심 정체가 심해집니다. 대중교통 심야 연장 여부를 확인하세요.", "why_en": "Friday evenings and weekends clog the city; check late-night public transport.", "source": "서울시 교통정보", "url": "https://topis.seoul.go.kr/", "delta": "" }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "label": "12월 8일 화요일",
+    "label_en": "Tuesday 8 December",
+    "items": [
+      { "rank": 1, "title": "대설 절기 지나", "title_en": "Past Daeseol", "why": "12월 7일 대설을 지나 본격적인 겨울로 들어섭니다. 눈이 잦아지는 시기입니다.", "why_en": "Daeseol passed on 7 December; winter proper begins and snow becomes frequent.", "source": "한국천문연구원", "url": "https://astro.kasi.re.kr/", "delta": "new" },
+      { "rank": 2, "title": "난방비 절약", "title_en": "Saving on heating", "why": "보일러 외출 모드와 창문 단열로 같은 온도를 유지하며 요금을 줄일 수 있습니다.", "why_en": "A boiler’s away mode and window insulation hold the same warmth for less.", "source": "한국에너지공단", "url": "https://www.energy.or.kr/", "delta": "▲1" },
+      { "rank": 3, "title": "12월 문화가 있는 날", "title_en": "Culture Day in December", "why": "매달 마지막 수요일은 문화가 있는 날입니다. 궁궐과 미술관 할인에 참여하는 곳이 많습니다.", "why_en": "The last Wednesday of each month is Culture Day, with discounts at palaces and galleries.", "source": "문화체육관광부", "url": "https://www.mcst.go.kr/", "delta": "▲3" },
+      { "rank": 4, "title": "연말정산 서류", "title_en": "Tax paperwork", "why": "의료비·교육비 영수증을 미리 모아 두면 1월이 편합니다. 홈택스에서 조회할 수 있습니다.", "why_en": "Collect medical and education receipts now; Hometax can show them.", "source": "국세청 홈택스", "url": "https://www.hometax.go.kr/", "delta": "▼1" },
+      { "rank": 5, "title": "크리스마스 마켓", "title_en": "Christmas markets", "why": "서울과 부산에서 성탄 시장이 열립니다. 주말 저녁은 대기 줄이 깁니다.", "why_en": "Christmas markets open in Seoul and Busan; weekend evenings bring long queues.", "source": "한국관광공사", "url": "https://www.visitkorea.or.kr/", "delta": "new" },
+      { "rank": 6, "title": "겨울 산불 예방", "title_en": "Winter fire prevention", "why": "건조한 날씨에 산불 위험이 높습니다. 입산 시 인화물질 소지는 금지입니다.", "why_en": "Dry weather raises fire risk; bringing flammables into the hills is prohibited.", "source": "산림청", "url": "https://www.forest.go.kr/", "delta": "▲2" },
+      { "rank": 7, "title": "감기약 복용 주의", "title_en": "Cold medicine caution", "why": "종합감기약에 겹치는 성분이 있습니다. 여러 약을 함께 먹기 전에 성분을 확인하세요.", "why_en": "Cold remedies share ingredients — check labels before combining them.", "source": "식품의약품안전처", "url": "https://www.mfds.go.kr/", "delta": "" },
+      { "rank": 8, "title": "동짓날 팥죽집", "title_en": "Porridge shops at Dongji", "why": "동지 당일에는 팥죽을 파는 식당에 줄이 깁니다. 하루 전에 예약하는 곳도 있습니다.", "why_en": "On Dongji, porridge shops queue out of the door; some take orders a day ahead.", "source": "한국관광공사", "url": "https://www.visitkorea.or.kr/", "delta": "new" },
+      { "rank": 9, "title": "겨울 자전거", "title_en": "Cycling in winter", "why": "한강 자전거길은 눈이 그친 뒤에도 그늘진 구간이 얼어 있습니다. 낮 시간대가 안전합니다.", "why_en": "Shaded stretches of the Han riverside stay icy after snow; ride in daylight.", "source": "서울시", "url": "https://www.seoul.go.kr/", "delta": "" },
+      { "rank": 10, "title": "연말 택배 물량", "title_en": "Year-end parcels", "why": "12월 중순부터 택배 물량이 크게 늘어 배송이 늦어질 수 있습니다. 선물은 미리 보내세요.", "why_en": "Parcel volumes surge from mid-December; send gifts early.", "source": "우정사업본부", "url": "https://www.koreapost.go.kr/", "delta": "▲5" }
+    ]
+  }
+]

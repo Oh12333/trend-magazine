@@ -1,0 +1,43 @@
+[
+  { "region": "sudogwon", "dialect": "밥 먹었어유?", "std": "밥 먹었어요?", "en": "Have you eaten?", "note": "서울·경기에서는 표준어에 ‘-유’를 붙인 말투가 흔합니다.", "note_en": "Around Seoul and Gyeonggi, standard speech often takes a friendly ‘-yu’ ending." },
+  { "region": "sudogwon", "dialect": "그랬구먼", "std": "그랬구나", "en": "So that’s how it was.", "note": "경기 남부에서 들을 수 있는 혼잣말투입니다.", "note_en": "A soft aside heard in southern Gyeonggi." },
+  { "region": "sudogwon", "dialect": "잘 다녀와유", "std": "잘 다녀오세요", "en": "Go and come back safely.", "note": "집을 나서는 사람에게 건네는 인사입니다.", "note_en": "Said to someone leaving the house." },
+  { "region": "sudogwon", "dialect": "맞아유", "std": "맞아요", "en": "That’s right.", "note": "억양이 살짝 올라가면 더 친근하게 들립니다.", "note_en": "A slight lift at the end makes it friendlier." },
+  { "region": "sudogwon", "dialect": "천천히 하세유", "std": "천천히 하세요", "en": "Take your time.", "note": "일을 서두르는 사람에게 건네는 말입니다.", "note_en": "Said to someone rushing." },
+  { "region": "sudogwon", "dialect": "아이고", "std": "아이고", "en": "Oh dear.", "note": "전국에서 쓰지만 서울·경기의 억양이 짧고 가볍습니다.", "note_en": "Used everywhere, but short and light in the capital region." },
+
+  { "region": "gangwon", "dialect": "며시 드세요", "std": "드세요", "en": "Please eat.", "note": "‘먹어’의 강원·영서 표현입니다.", "note_en": "The western Gangwon form of ‘eat’." },
+  { "region": "gangwon", "dialect": "이바 좀 보세요", "std": "이거 좀 보세요", "en": "Look at this.", "note": "‘이거’를 ‘이바’라고 합니다.", "note_en": "‘This’ becomes ‘iba’." },
+  { "region": "gangwon", "dialect": "그려", "std": "그래", "en": "Yes, that’s so.", "note": "짧은 대답으로 자주 씁니다.", "note_en": "A common short answer." },
+  { "region": "gangwon", "dialect": "고생했슈", "std": "고생했어요", "en": "You worked hard.", "note": "‘-슈’는 강원·충청에서 두루 들을 수 있습니다.", "note_en": "The ‘-syu’ ending is heard across Gangwon and Chungcheong." },
+  { "region": "gangwon", "dialect": "어여 와", "std": "빨리 와", "en": "Come quickly.", "note": "‘어여’는 ‘빨리’라는 뜻입니다.", "note_en": "‘Eo-yeo’ means quickly." },
+  { "region": "gangwon", "dialect": "참말로?", "std": "정말로?", "en": "Really?", "note": "믿기지 않을 때 되묻는 말입니다.", "note_en": "Asked back when something is hard to believe." },
+
+  { "region": "chungcheong", "dialect": "바우에 앉아", "std": "바위에 앉아", "en": "Sit on the rock.", "note": "‘바위’를 ‘바우’라고 합니다.", "note_en": "‘Bawi’ (rock) becomes ‘bau’." },
+  { "region": "chungcheong", "dialect": "시방 가는 길이여", "std": "지금 가는 길이에요", "en": "I’m on my way now.", "note": "‘시방’은 ‘지금’입니다.", "note_en": "‘Sibang’ means now." },
+  { "region": "chungcheong", "dialect": "어여 오시여", "std": "빨리 오세요", "en": "Come quickly.", "note": "‘-시여’는 충청의 부드러운 청유형입니다.", "note_en": "A gentle Chungcheong invitation ending." },
+  { "region": "chungcheong", "dialect": "밥 뭇슈?", "std": "밥 먹었어요?", "en": "Have you eaten?", "note": "‘먹었’이 ‘뭇’으로 줄어듭니다.", "note_en": "‘Meogeot’ contracts to ‘mut’." },
+  { "region": "chungcheong", "dialect": "너무 그러지 마시여", "std": "너무 그러지 마세요", "en": "Don’t be like that.", "note": "말끝을 부드럽게 눅이는 표현입니다.", "note_en": "Softens the end of a request." },
+  { "region": "chungcheong", "dialect": "그려유", "std": "그래요", "en": "That’s right.", "note": "짧게 ‘그려’라고도 합니다.", "note_en": "Often shortened to ‘geuryeo’." },
+
+  { "region": "jeolla", "dialect": "거시기 그거 있잖어", "std": "그것 있잖아요", "en": "You know, that thing.", "note": "이름이 바로 떠오르지 않을 때 쓰는 말입니다.", "note_en": "For when the word will not come." },
+  { "region": "jeolla", "dialect": "아따, 좋구마잉", "std": "정말 좋구나", "en": "Well now, that’s good.", "note": "‘아따’는 감탄을 여는 말입니다.", "note_en": "‘Atta’ opens a remark with feeling." },
+  { "region": "jeolla", "dialect": "쪼매 기다려", "std": "조금 기다려", "en": "Wait a moment.", "note": "‘쪼매’는 ‘조금’입니다.", "note_en": "‘Jjomae’ means a little." },
+  { "region": "jeolla", "dialect": "오매, 반갑다", "std": "어머, 반갑다", "en": "Oh my, good to see you.", "note": "반가움을 크게 드러내는 말입니다.", "note_en": "A warm, open greeting." },
+  { "region": "jeolla", "dialect": "허벌라게 예쁘네", "std": "정말 예쁘네", "en": "That’s really pretty.", "note": "‘허벌라게’는 강한 강조입니다.", "note_en": "A strong emphasis." },
+  { "region": "jeolla", "dialect": "밥 뭇냐?", "std": "밥 먹었니?", "en": "Have you eaten?", "note": "식사 인사로 먼저 건네는 말입니다.", "note_en": "Often the first thing said on meeting." },
+
+  { "region": "gyeongsang", "dialect": "와이라노?", "std": "왜 이러니?", "en": "What are you doing?", "note": "당황했을 때 자주 나오는 말입니다.", "note_en": "Said when someone is being difficult." },
+  { "region": "gyeongsang", "dialect": "니 뭐하노?", "std": "너 뭐 하니?", "en": "What are you up to?", "note": "‘-노’는 경상의 의문형입니다.", "note_en": "The ‘-no’ question ending of Gyeongsang." },
+  { "region": "gyeongsang", "dialect": "밥 뭇나?", "std": "밥 먹었니?", "en": "Have you eaten?", "note": "먹었는지 먼저 묻는 인사입니다.", "note_en": "A greeting that asks after your meal." },
+  { "region": "gyeongsang", "dialect": "마이 묵어라", "std": "많이 먹어라", "en": "Eat plenty.", "note": "‘마이’는 ‘많이’입니다.", "note_en": "‘Mai’ means plenty." },
+  { "region": "gyeongsang", "dialect": "똑디 해라", "std": "똑바로 해라", "en": "Do it properly.", "note": "‘똑디’는 ‘똑바로’입니다.", "note_en": "‘Ttokdi’ means properly." },
+  { "region": "gyeongsang", "dialect": "아이고, 무섭다", "std": "아이고, 무섭다", "en": "Oh my, that’s scary.", "note": "억양이 세게 올라가면 더 실감 납니다.", "note_en": "The rising tone does much of the work." },
+
+  { "region": "jeju", "dialect": "혼저 옵서예", "std": "어서 오세요", "en": "Welcome.", "note": "제주에서 가장 널리 알려진 인사입니다.", "note_en": "The best-known Jeju greeting." },
+  { "region": "jeju", "dialect": "하영 드라", "std": "많이 드세요", "en": "Eat plenty.", "note": "‘하영’은 ‘많이’입니다.", "note_en": "‘Hayong’ means plenty." },
+  { "region": "jeju", "dialect": "어멍", "std": "어머니", "en": "Mother.", "note": "가족을 부르는 말이 따로 발달했습니다.", "note_en": "Jeju keeps its own words for family." },
+  { "region": "jeju", "dialect": "빈네", "std": "부모님", "en": "Parents.", "note": "‘빈네’는 부모를 함께 일컫는 말입니다.", "note_en": "‘Binne’ refers to both parents." },
+  { "region": "jeju", "dialect": "강생이", "std": "강아지", "en": "Puppy.", "note": "제주에서는 ‘강생이’라고 합니다.", "note_en": "A puppy is a ‘gangsaeng-i’." },
+  { "region": "jeju", "dialect": "무사 그래?", "std": "왜 그래?", "en": "Why is that?", "note": "‘무사’는 ‘왜’입니다.", "note_en": "‘Musa’ means why." }
+]
